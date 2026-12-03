@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Planificador docente · Hospital Lumina 2027</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #172f35;
+      background: #f2f5f4;
+      --ink: #172f35;
+      --muted: #4b6469;
+      --line: #cad8d6;
+      --dark: #10343c;
+      --action: #05635b;
+      --pale: #e3f0ec;
+      --gold: #fff2d6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .shell { width: min(1152px, calc(100% - 48px)); margin-inline: auto; }
+    .header { padding: 38px 0 36px; color: white; background: var(--dark); border-bottom: 4px solid #52ad98; }
+    .header h1 { margin: 4px 0 10px; font-size: clamp(2rem, 6vw, 3.55rem); line-height: 1.04; letter-spacing: -.05em; }
+    .header p { margin: 0; }
+    .brand { color: #ade5d7; font-size: .8rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    .subtitle { max-width: 44rem; color: #ddedeb; line-height: 1.6; }
+    main { padding-block: 24px 46px; }
+    h2 { margin: 0; font-size: 1.35rem; }
+    button, select, textarea { font: inherit; }
+    button, select {
+      min-height: 40px; padding: 7px 11px; border: 1px solid #99b1ad;
+      border-radius: 7px; color: var(--ink); background: white;
+    }
+    button { cursor: pointer; font-weight: 650; }
+    button:hover, select:hover { background: var(--pale); }
+    .primary { background: var(--action); color: white; border-color: var(--action); }
+    .primary:hover { background: #074d47; }
+    :focus-visible { outline: 3px solid #237969; outline-offset: 3px; }
+    a { color: var(--action); font-weight: 650; }
+    label { font-weight: 650; font-size: .91rem; }
+    .controls {
+      display: flex; justify-content: space-between; gap: 16px; align-items: end;
+      flex-wrap: wrap; padding: 16px; border: 1px solid var(--line);
+      border-radius: 12px; background: white;
+    }
+    .fields, .buttons { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+    .field { display: grid; gap: 5px; min-width: 0; }
+    .field select { width: 100%; min-width: 0; }
+    .schedule {
+      margin-top: 10px; padding: 11px 16px; border: 1px solid var(--line);
+      border-radius: 10px; background: white;
+    }
+    .schedule summary { cursor: pointer; font-weight: 650; }
+    .schedule form { margin-top: 12px; }
+    .schedule .hint { margin-top: 8px; }
+    .summary { margin: 16px 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .summary div {
+      padding: 12px 14px; display: flex; align-items: baseline; flex-wrap: wrap;
+      gap: 2px 8px; background: var(--pale); border-radius: 8px;
+    }
+    .summary dt { order: 2; font-size: .9rem; color: #2c4e51; }
+    .summary dd { margin: 0; font-size: 1.45rem; font-weight: 750; }
+    .notice { min-height: 1.6rem; margin: 0 0 12px; line-height: 1.5; color: var(--muted); }
+    .notice.error { color: #8d3327; }
+    .clipboard {
+      margin-block: 0 16px; padding: 12px; display: grid; gap: 6px;
+      background: white; border: 1px solid var(--line); border-radius: 8px;
+    }
+    .clipboard[hidden] { display: none; }
+    .agenda {
+      display: grid; margin: 0; padding: 0; list-style: none;
+      border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: white;
+    }
+    .week {
+      padding: 13px 16px; display: grid;
+      grid-template-columns: 117px minmax(0, 1fr) 172px auto;
+      align-items: start; gap: 16px; border-bottom: 1px solid var(--line);
+    }
+    .week:last-child { border-bottom: 0; }
+    .week.reserve { background: #fbfcfa; }
+    .week-heading { margin: 0; font-size: 1.06rem; line-height: 1.35; }
+    .week-code { color: var(--action); font-weight: 800; }
+    .week-period, .metadata, .calendar-note { color: var(--muted); font-size: .87rem; line-height: 1.45; }
+    .week-period, .calendar-note { margin: 4px 0 0; }
+    .metadata { margin: 3px 0 0; }
+    .title-line { display: flex; align-items: baseline; gap: 6px 10px; flex-wrap: wrap; }
+    .badge { border-radius: 5px; padding: 2px 6px; font-size: .75rem; font-weight: 650; background: var(--pale); }
+    .badge.reserve-badge { background: var(--gold); }
+    .row-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .row-actions button { font-size: .85rem; }
+    .footer-note { margin: 18px 0 0; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+    dialog {
+      width: min(670px, calc(100vw - 28px)); max-height: calc(100dvh - 32px);
+      border: 1px solid var(--line); border-radius: 12px; padding: 0; color: var(--ink); overflow: hidden;
+    }
+    dialog::backdrop { background: #18383b9e; }
+    .editor {
+      padding: 22px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px;
+      max-height: calc(100dvh - 34px); overflow-y: auto; overflow-x: hidden;
+    }
+    .editor header { display: flex; justify-content: space-between; align-items: start; gap: 10px; }
+    .editor header > div { min-width: 0; overflow-wrap: anywhere; }
+    .editor header p { margin: 4px 0 0; color: var(--muted); line-height: 1.4; }
+    .editor .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+    .editor .plan-details { margin: 0; border-radius: 8px; background: #eef4f2; padding: 13px 15px; }
+    .plan-details dt { font-size: .86rem; font-weight: 730; }
+    .plan-details dd { margin: 3px 0 9px; line-height: 1.4; font-size: .94rem; }
+    .plan-details dd:last-child { margin-bottom: 0; }
+    .hint { margin: 0; color: var(--muted); font-size: .83rem; line-height: 1.45; }
+    textarea {
+      min-height: 68px; width: 100%; resize: vertical; padding: 9px 11px; border-radius: 7px;
+      background: white; border: 1px solid #99b1ad; color: var(--ink);
+    }
+    .editor footer { display: flex; justify-content: end; gap: 8px; }
+    @media (max-width: 900px) {
+      .week { grid-template-columns: 100px minmax(0, 1fr) 150px auto; gap: 11px; }
+      .row-actions { flex-direction: column; }
+    }
+    @media (max-width: 640px) {
+      .shell { width: calc(100% - 28px); }
+      .header { padding-block: 26px; }
+      main { padding-top: 16px; }
+      .controls { align-items: start; }
+      .week { grid-template-columns: minmax(0, 1fr) auto; gap: 9px 7px; padding: 13px; }
+      .week-main { grid-column: 1 / -1; grid-row: 2; }
+      .row-actions { grid-column: 1 / -1; flex-direction: row; }
+      .row-actions button { flex: 1; }
+      .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .summary div { padding: 8px 10px; }
+      .summary dt { font-size: .78rem; }
+      .editor { padding: 15px; }
+      .editor .fields { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="shell">
+      <p class="brand">Hospital Lumina · IV medio · 2027</p>
+      <h1>Planificador docente</h1>
+      <p class="subtitle">Ajusta los bloques de cada curso, cambia la actividad flexible e intercambia episodios cuando se mueva el calendario.</p>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="controls">
+      <div class="fields">
+        <label class="field" for="section">Curso
+          <select id="section">
+            <option value="a">IV A</option>
+            <option value="b">IV B</option>
+          </select>
+        </label>
+        <label class="field" for="term">Período
+          <select id="term">
+            <option value="">Año completo</option>
+            <option value="1">Primer semestre</option>
+            <option value="2">Segundo semestre</option>
+          </select>
+        </label>
+      </div>
+      <div class="buttons">
+        <button id="export" type="button">Exportar copia</button>
+        <button id="import" type="button">Importar copia</button>
+        <input id="file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </div>
+    <details class="schedule" id="schedule">
+      <summary id="schedule-label">Horario habitual</summary>
+      <form class="fields" id="schedule-form">
+        <label class="field" for="day-theory">Día de teoría
+          <select id="day-theory"></select>
+        </label>
+        <label class="field" for="day-case">Día de caso
+          <select id="day-case"></select>
+        </label>
+        <label class="field" for="day-flex">Día flexible
+          <select id="day-flex"></select>
+        </label>
+        <button type="submit">Guardar horario</button>
+      </form>
+      <p class="hint">El cálculo aplica los feriados regionales y los inicios de semestre. Edita una semana para incorporar cambios del colegio.</p>
+    </details>
+    <dl class="summary">
+      <div><dt>Semanas visibles</dt><dd id="visible-count">35</dd></div>
+      <div><dt>Troncales</dt><dd id="core-count">28</dd></div>
+      <div><dt>Reservas</dt><dd id="reserve-count">7</dd></div>
+      <div><dt>Bloques previstos</dt><dd id="blocks-count">—</dd></div>
+    </dl>
+    <p class="notice" id="notice" role="status" aria-live="polite">Tus cambios se guardan en este navegador. Puedes exportar una copia para usarla en otro dispositivo.</p>
+    <div class="clipboard" id="clipboard" hidden>
+      <label for="clip-text">Texto para compartir</label>
+      <textarea id="clip-text" rows="6" readonly></textarea>
+    </div>
+    <ul class="agenda" id="agenda" aria-label="Semanas de la campaña"></ul>
+    <p class="footer-note">Ventanas del calendario regional semestral. Las fechas de cierre y los ajustes de Pumahue Curauma se incorporan cuando estén confirmados.</p>
+  </main>
+
+  <template id="week-template">
+    <li class="week">
+      <div>
+        <span class="week-code"></span>
+        <p class="week-period"></p>
+      </div>
+      <div class="week-main">
+        <div class="title-line">
+          <h2 class="week-heading"></h2>
+          <span class="badge"></span>
+        </div>
+        <p class="metadata week-meta"></p>
+        <p class="calendar-note" hidden></p>
+      </div>
+      <div>
+        <p class="metadata week-blocks"></p>
+        <p class="metadata week-status"></p>
+      </div>
+      <div class="row-actions">
+        <button class="copy-week" type="button">Copiar</button>
+        <button class="edit-week primary" type="button">Editar</button>
+      </div>
+    </li>
+  </template>
+
+  <dialog id="dialog" aria-labelledby="edit-title">
+    <form class="editor" id="editor">
+      <header>
+        <div>
+          <h2 id="edit-title"></h2>
+          <p id="edit-subtitle"></p>
+        </div>
+        <button type="button" data-close aria-label="Cerrar">×</button>
+      </header>
+      <dl class="plan-details">
+        <dt>Bloque 1 · Teoría</dt><dd id="theory"></dd>
+        <dt>Bloque 2 · Caso</dt><dd id="case"></dd>
+        <dt>Bloque 3 · Actividad del plan base</dt><dd id="flex"></dd>
+        <dt>Evidencia de la semana</dt><dd id="evidence"></dd>
+      </dl>
+      <div class="fields">
+        <label class="field" for="blocks">Bloques disponibles
+          <select id="blocks">
+            <option value="">Según el horario habitual</option>
+            <option value="3">3 · semana completa</option>
+            <option value="2">2 · semana reducida</option>
+            <option value="1">1 · guardia breve</option>
+            <option value="0">0 · sin clases</option>
+          </select>
+        </label>
+        <label class="field" for="flex-type">Bloque flexible
+          <select id="flex-type"></select>
+        </label>
+        <label class="field" for="status">Estado de la semana
+          <select id="status">
+            <option>Planificada</option>
+            <option>En curso</option>
+            <option>Cerrada</option>
+          </select>
+        </label>
+      </div>
+      <label class="field" for="note">Aviso o ajuste
+        <textarea id="note" rows="2" maxlength="400" placeholder="Ejemplo. El laboratorio pasa a la próxima semana."></textarea>
+        <small class="hint">Esta indicación aparecerá cuando copies la planificación.</small>
+      </label>
+      <label class="field" for="swap">Intercambiar con otra semana
+        <select id="swap"></select>
+        <small class="hint">Viajan el episodio y su tipo de bloque flexible. Los bloques disponibles, el estado y el aviso siguen en su fecha.</small>
+      </label>
+      <footer>
+        <button type="button" data-close>Cancelar</button>
+        <button class="primary" type="submit">Guardar cambios</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script id="base-data" type="application/json">
+[
+  {
+    "id": "S01",
+    "period": "03–05 mar",
+    "priority": "Troncal",
+    "oa": "OA3",
+    "title": "Credencial de ingreso",
+    "theory": "Salud integral, dato e hipótesis",
+    "case": "Forja y guardia cero. Reconstruir el ingreso de una paciente con antecedentes incompletos",
+    "flexType": "Análisis",
+    "flexActivity": "Comparar dos explicaciones con los mismos datos",
+    "evidence": "Credencial y diagnóstico formativo de tres preguntas",
+    "calendar": "Inicio miércoles 03/03. Inducción disponible en un bloque",
+    "term": 1,
+    "closedDays": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "S02",
+    "period": "08–12 mar",
+    "priority": "Troncal",
+    "oa": "OA3",
+    "title": "Rosa y la energía que falta",
+    "theory": "Metabolismo, ATP y obtención de energía",
+    "case": "Explicar la fatiga de Rosa con un diario ficticio de alimentación, actividad y descanso",
+    "flexType": "Análisis",
+    "flexActivity": "Comparar patrones y proponer un dato adicional",
+    "evidence": "Diagrama nutrientes → energía celular → función",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S03",
+    "period": "15–19 mar",
+    "priority": "Troncal",
+    "oa": "OA3",
+    "title": "El turno nocturno de Mateo",
+    "theory": "Sueño, estrés, regulación nerviosa y endocrina",
+    "case": "Reordenar horarios y síntomas de Mateo para distinguir patrones y coincidencias",
+    "flexType": "Laboratorio",
+    "flexActivity": "Modelar con datos ficticios sueño, tiempo de reacción y una variable de confusión",
+    "evidence": "Gráfico anotado y una limitación",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S04",
+    "period": "22–26 mar",
+    "priority": "Reserva",
+    "oa": "OA3",
+    "title": "Clínica abierta",
+    "theory": "Repasar mecanismos de Rosa y Mateo",
+    "case": "Reabrir un expediente o recuperar pasos de la forja",
+    "flexType": "Recuperación",
+    "flexActivity": "Corregir una hipótesis a partir de retroalimentación",
+    "evidence": "Ficha revisada, si hay clase",
+    "calendar": "Viernes Santo 26/03",
+    "term": 1,
+    "closedDays": [
+      5
+    ]
+  },
+  {
+    "id": "S05",
+    "period": "29 mar–02 abr",
+    "priority": "Troncal",
+    "oa": "OA3",
+    "title": "Rosa vuelve a control",
+    "theory": "Homeostasis, regulación hormonal y glicemia",
+    "case": "Leer dos curvas y escoger la explicación que mejor se sostiene",
+    "flexType": "Acumulativa",
+    "flexActivity": "C1 · Justificar individualmente una inferencia a partir del gráfico",
+    "evidence": "Gráfico interpretado y ficha C1",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S06",
+    "period": "05–09 abr",
+    "priority": "Troncal",
+    "oa": "OA3",
+    "title": "Mateo y la respuesta al esfuerzo",
+    "theory": "Integración nerviosa, cardiovascular y respiratoria",
+    "case": "Comparar registros ficticios de actividad y recuperación",
+    "flexType": "Laboratorio",
+    "flexActivity": "Modelar variabilidad y recuperación con registros ya preparados",
+    "evidence": "Gráfico y explicación mecanismo → dato",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S07",
+    "period": "12–16 abr",
+    "priority": "Troncal",
+    "oa": "OA4",
+    "title": "Lía respira distinto",
+    "theory": "Partículas, vías respiratorias y respuesta del organismo",
+    "case": "Cruzar una serie de calidad del aire con la cronología ficticia de Lía",
+    "flexType": "Acumulativa",
+    "flexActivity": "C2 · Escribir una inferencia y distinguir una explicación alternativa",
+    "evidence": "Comparación de dos días y ficha C2",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S08",
+    "period": "19–23 abr",
+    "priority": "Troncal",
+    "oa": "OA4",
+    "title": "El informe de Martín",
+    "theory": "Calidad de aguas y suelos, vías de exposición y mecanismos",
+    "case": "Comparar informes ficticios de dos sectores y formular una pregunta investigable",
+    "flexType": "Laboratorio",
+    "flexActivity": "Modelar escorrentía con suelo escolar limpio y agua. Contrastar con una tabla de calidad de agua",
+    "evidence": "Tabla, conclusión y límite del modelo",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S09",
+    "period": "26–30 abr",
+    "priority": "Troncal",
+    "oa": "OA3, OA4",
+    "title": "Comité de salud y territorio",
+    "theory": "Repaso de mecanismos, variables y causalidad",
+    "case": "Priorizar evidencia de Rosa, Mateo, Lía y Martín en el comité",
+    "flexType": "Prueba",
+    "flexActivity": "Prueba individual con un expediente nuevo y un conjunto breve de datos",
+    "evidence": "Prueba escrita del primer semestre",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S10",
+    "period": "03–07 may",
+    "priority": "Troncal",
+    "oa": "OA1",
+    "title": "Violeta abre la vigilancia",
+    "theory": "Epidemiología, tasas y determinantes sociales",
+    "case": "Comparar barrios ficticios con poblaciones de distinto tamaño",
+    "flexType": "Análisis",
+    "flexActivity": "Calcular tasas, ajustar la hipótesis y explicar a quién falta observar",
+    "evidence": "Boletín epidemiológico de media página",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S11",
+    "period": "10–14 may",
+    "priority": "Troncal",
+    "oa": "OA1",
+    "title": "Camila y la decisión que pide explicación",
+    "theory": "Infecciones, defensas y diferencias generales entre virus y bacterias",
+    "case": "Abrir la ruta de Camila y preparar una respuesta comprensible para la paciente ficticia",
+    "flexType": "Acumulativa",
+    "flexActivity": "C3 · Justificar una decisión de uso responsable en la simulación",
+    "evidence": "Respuesta escrita y ficha C3",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S12",
+    "period": "17–21 may",
+    "priority": "Reserva",
+    "oa": "OA1",
+    "title": "Pase de guardia",
+    "theory": "Revisar inmunidad y uso responsable",
+    "case": "Recuperar el caso de Camila o comparar dos mensajes de divulgación",
+    "flexType": "Recuperación",
+    "flexActivity": "Recibir un informe pendiente o revisar sus evidencias",
+    "evidence": "Corrección breve, si hay clase",
+    "calendar": "Glorias Navales 21/05",
+    "term": 1,
+    "closedDays": [
+      5
+    ]
+  },
+  {
+    "id": "S13",
+    "period": "24–28 may",
+    "priority": "Troncal",
+    "oa": "OA1",
+    "title": "Valentina y el dato que cambia el caso",
+    "theory": "Selección y resistencia a antimicrobianos como concepto",
+    "case": "Contrastar antecedentes con un informe ficticio de laboratorio",
+    "flexType": "Laboratorio",
+    "flexActivity": "Interpretar tarjetas con resultados simulados y graduar la certeza",
+    "evidence": "Tabla dato, inferencia y límite",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S14",
+    "period": "31 may–04 jun",
+    "priority": "Troncal",
+    "oa": "OA1, OA3",
+    "title": "Don Raúl y las piezas del sistema",
+    "theory": "Interacción entre metabolismo, reparación de tejidos y defensas",
+    "case": "Ordenar el expediente y revisar cómo cambia la explicación cuando llega evidencia",
+    "flexType": "Acumulativa",
+    "flexActivity": "C4 · Defender una interpretación individual con mecanismo y contexto",
+    "evidence": "Línea de tiempo y ficha C4",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S15",
+    "period": "07–11 jun",
+    "priority": "Troncal",
+    "oa": "OA1",
+    "title": "Bruno y la presión por decidir",
+    "theory": "Prevención, comunicación del riesgo y evaluación de evidencia",
+    "case": "Representar un diálogo con la familia de Bruno alrededor de datos incompletos",
+    "flexType": "Análisis",
+    "flexActivity": "Revisar una decisión tras recibir un dato nuevo",
+    "evidence": "Minuta de comunicación y explicación alternativa",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S16",
+    "period": "14–18 jun",
+    "priority": "Troncal",
+    "oa": "OA1, OA5",
+    "title": "Paciente X · Protocolo Escudo Roto",
+    "theory": "Repasar datos clínicos simulados, trazabilidad y utilidad de informes de laboratorio",
+    "case": "Resolver la guardia integrada en el simulador con pausas para registrar decisiones",
+    "flexType": "Informe",
+    "flexActivity": "Defender individualmente dos decisiones, una revisión y una limitación",
+    "evidence": "Evaluación de simulación mediante la bitácora de decisiones",
+    "calendar": "",
+    "term": 1,
+    "closedDays": []
+  },
+  {
+    "id": "S17",
+    "period": "21–25 jun",
+    "priority": "Troncal",
+    "oa": "OA1",
+    "title": "Violeta convoca al comité barrial",
+    "theory": "Prevención, distribución del riesgo y acceso a salud",
+    "case": "Defender prioridades para comunidades ficticias eligiendo un caso espejo sobre salud laboral, prevención de ITS o consumo problemático",
+    "flexType": "Análisis",
+    "flexActivity": "Diseñar un aviso público y explicar a quién protege la medida",
+    "evidence": "Boletín de prevención y retroalimentación del corte C1–C4",
+    "calendar": "Feriado lunes 21/06. Caso y síntesis caben en un bloque",
+    "term": 1,
+    "closedDays": [
+      1
+    ]
+  },
+  {
+    "id": "S18",
+    "period": "28 jun–02 jul",
+    "priority": "Reserva",
+    "oa": "OA1, OA3, OA4",
+    "title": "Cierre de expedientes",
+    "theory": "Recapitular el semestre con un caso cruzado",
+    "case": "Recuperar una parte pendiente de Escudo Roto o una evidencia",
+    "flexType": "Recuperación",
+    "flexActivity": "Retroalimentación y cierre de pendientes",
+    "evidence": "Registro de aprendizajes, si hay clase",
+    "calendar": "Feriado lunes 28/06. Termina el semestre el 02/07",
+    "term": 1,
+    "closedDays": [
+      1
+    ]
+  },
+  {
+    "id": "S19",
+    "period": "21–23 jul",
+    "priority": "Reserva",
+    "oa": "OA1, OA3",
+    "title": "Reapertura del hospital",
+    "theory": "Recuperar conceptos en una breve estación de repaso",
+    "case": "Revisar qué incógnitas dejó el primer semestre",
+    "flexType": "Recuperación",
+    "flexActivity": "Reorganizar equipos, retomar pendientes y ajustar ritmos",
+    "evidence": "Hipótesis revisada, si hay clase",
+    "calendar": "Segundo semestre desde el miércoles 21/07",
+    "term": 2,
+    "closedDays": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "S20",
+    "period": "26–30 jul",
+    "priority": "Troncal",
+    "oa": "OA2",
+    "title": "Inés y la proteína que cambia",
+    "theory": "De información genética a proteína, función y fenotipo",
+    "case": "Reconstruir un caso ficticio de anemia falciforme usando un modelo conceptual",
+    "flexType": "Laboratorio",
+    "flexActivity": "Representar el vínculo entre estructura y función con tarjetas",
+    "evidence": "Modelo explicado en palabras propias",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S21",
+    "period": "02–06 ago",
+    "priority": "Troncal",
+    "oa": "OA2",
+    "title": "El expediente familiar de Lucas",
+    "theory": "Herencia, probabilidad y relaciones genotipo–fenotipo",
+    "case": "Interpretar un árbol familiar ficticio con información parcial",
+    "flexType": "Acumulativa",
+    "flexActivity": "C5 · Justificar una predicción y declarar un dato faltante",
+    "evidence": "Pedigrí comentado y ficha C5",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S22",
+    "period": "09–13 ago",
+    "priority": "Troncal",
+    "oa": "OA2, OA4",
+    "title": "Amalia y los dos ambientes",
+    "theory": "Interacción genoma–ambiente y regulación de la expresión",
+    "case": "Comparar dos historias y un conjunto de datos sobre respuestas a distintas exposiciones",
+    "flexType": "Laboratorio",
+    "flexActivity": "Modelar una interacción con datos preparados y discutir variables confundentes",
+    "evidence": "Gráfico comparativo con explicación biológica",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S23",
+    "period": "16–20 ago",
+    "priority": "Troncal",
+    "oa": "OA2, OA5",
+    "title": "Julia recibe un resultado de tamizaje",
+    "theory": "Predisposición, probabilidad, alcance de un tamizaje y privacidad",
+    "case": "Escribir a la familia ficticia qué información aporta el resultado y qué falta",
+    "flexType": "Acumulativa",
+    "flexActivity": "C6 · Formular una explicación comprensible y respaldada",
+    "evidence": "Carta breve y ficha C6",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S24",
+    "period": "23–27 ago",
+    "priority": "Troncal",
+    "oa": "OA2",
+    "title": "Junta de genética",
+    "theory": "Repasar herencia, expresión e interacción genoma–ambiente",
+    "case": "Resolver un expediente nuevo con evidencia familiar y ambiental",
+    "flexType": "Prueba",
+    "flexActivity": "Prueba individual de genética aplicada",
+    "evidence": "Prueba escrita del segundo semestre",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S25",
+    "period": "30 ago–03 sep",
+    "priority": "Troncal",
+    "oa": "OA5",
+    "title": "La imagen que dejó preguntas",
+    "theory": "Imagenología, tipo de información y criterios de pertinencia",
+    "case": "Relacionar un caso ficticio con imágenes simuladas, alcances y límites",
+    "flexType": "Análisis",
+    "flexActivity": "Comparar dos tecnologías según pregunta, acceso y costo",
+    "evidence": "Matriz técnica y apertura del Congreso",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S26",
+    "period": "06–10 sep",
+    "priority": "Troncal",
+    "oa": "OA5",
+    "title": "El recorrido de una tecnología",
+    "theory": "Farmacología y nanomedicina a nivel conceptual",
+    "case": "Comparar dos fichas simuladas de tecnologías para un mismo problema",
+    "flexType": "Acumulativa",
+    "flexActivity": "C7 · Evaluar un beneficio y una limitación. Abrir el expediente de investigación",
+    "evidence": "Ficha C7 y avance F1 · pregunta, caso y tres dimensiones",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S27",
+    "period": "13–17 sep",
+    "priority": "Reserva",
+    "oa": "OA5",
+    "title": "Guardia de Fiestas Patrias",
+    "theory": "Revisar el glosario y una explicación de tecnología",
+    "case": "Retomar la pregunta de investigación o resolver un expediente breve",
+    "flexType": "Recuperación",
+    "flexActivity": "Espacio de recuperación o escritura en aula",
+    "evidence": "Ficha actualizada, si hay clase",
+    "calendar": "Feriado viernes 17/09. Posible extensión escolar entre 13 y 16/09",
+    "term": 2,
+    "closedDays": [
+      5
+    ]
+  },
+  {
+    "id": "S28",
+    "period": "20–24 sep",
+    "priority": "Troncal",
+    "oa": "OA5",
+    "title": "Comité de tecnología y acceso",
+    "theory": "Fundamento general de medicina nuclear, utilidad y acceso",
+    "case": "Deliberar con perfiles ficticios que requieren información distinta",
+    "flexType": "Informe",
+    "flexActivity": "Conectar evidencia bibliográfica con el mecanismo del caso final",
+    "evidence": "Avance F2 · registro de cuatro fuentes y mecanismo preliminar",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S29",
+    "period": "27 sep–01 oct",
+    "priority": "Troncal",
+    "oa": "OA5, OA1",
+    "title": "Un resultado positivo y dos contextos",
+    "theory": "Biotecnología diagnóstica, falsos resultados y frecuencia poblacional",
+    "case": "Comparar tablas ficticias de desempeño de una prueba en dos grupos",
+    "flexType": "Acumulativa",
+    "flexActivity": "C8 · Justificar una interpretación y revisar un dato del caso propio",
+    "evidence": "Ficha C8 y retroalimentación del corte C5–C8",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S30",
+    "period": "04–08 oct",
+    "priority": "Troncal",
+    "oa": "OA integrados",
+    "title": "Auditoría de casos del Congreso",
+    "theory": "Calidad de fuentes, mecanismo y explicaciones alternativas",
+    "case": "Intercambiar expedientes para buscar contradicciones y vacíos",
+    "flexType": "Informe",
+    "flexActivity": "Devolver una observación accionable y revisar la cadena de evidencia",
+    "evidence": "Avance F3 · borrador con datos, alternativa y mecanismo",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S31",
+    "period": "11–15 oct",
+    "priority": "Troncal",
+    "oa": "OA integrados",
+    "title": "El comité hace preguntas difíciles",
+    "theory": "Argumentación, nivel de certeza y límites",
+    "case": "Simular una defensa con una pregunta de un par",
+    "flexType": "Informe",
+    "flexActivity": "Ajustar la interpretación, la prevención y la comunicación",
+    "evidence": "Plan breve de revisión y guion de defensa",
+    "calendar": "Feriado lunes 11/10. Celebración docente el viernes 15/10 en calendario regional. Confirmar efecto en el colegio",
+    "term": 2,
+    "closedDays": [
+      1
+    ]
+  },
+  {
+    "id": "S32",
+    "period": "18–22 oct",
+    "priority": "Troncal",
+    "oa": "OA integrados",
+    "title": "Ensayo general del Congreso",
+    "theory": "Síntesis visual y oral a partir de una figura",
+    "case": "Presentar un ensayo y responder una pregunta individual",
+    "flexType": "Informe",
+    "flexActivity": "Cerrar el documento y revisar coherencia por pares",
+    "evidence": "Informe final y defensa ensayada",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S33",
+    "period": "25–29 oct",
+    "priority": "Troncal",
+    "oa": "OA integrados",
+    "title": "Congreso Clínico Lumina",
+    "theory": "Revisar criterios de defensa y preparación técnica",
+    "case": "Exponer los casos ficticios y defender las interpretaciones",
+    "flexType": "Congreso",
+    "flexActivity": "Completar las defensas y la reflexión individual",
+    "evidence": "Presentación de hasta cinco minutos por equipo. Cierre de evidencias troncales al 29/10",
+    "calendar": "",
+    "term": 2,
+    "closedDays": []
+  },
+  {
+    "id": "S34",
+    "period": "02–05 nov",
+    "priority": "Reserva",
+    "oa": "OA integrados",
+    "title": "Congreso · Segunda jornada",
+    "theory": "Espacio de síntesis o preparación de recuperaciones",
+    "case": "Ofrecer segunda jornada de defensa o recuperar un producto pendiente",
+    "flexType": "Recuperación",
+    "flexActivity": "Retroalimentación y revisión docente",
+    "evidence": "Recuperaciones y cierre con el curso, si hay clase",
+    "calendar": "Feriado lunes 01/11",
+    "term": 2,
+    "closedDays": [
+      1
+    ]
+  },
+  {
+    "id": "S35",
+    "period": "08–12 nov",
+    "priority": "Reserva",
+    "oa": "OA integrados",
+    "title": "Archivo general de Lumina",
+    "theory": "Revisar el portafolio, si hay clases",
+    "case": "Entregar cierre narrativo y retrospectiva, según disponibilidad",
+    "flexType": "Recuperación",
+    "flexActivity": "Cierre administrativo y retroalimentación pendiente",
+    "evidence": "Portafolio archivado",
+    "calendar": "Cierre regional de actas de IV medio el viernes 12/11",
+    "term": 2,
+    "closedDays": []
+  }
+]
+  </script>
+  <script>
+    "use strict";
+
+    const weeks = JSON.parse(document.getElementById("base-data").textContent);
+    const episodes = new Map(weeks.map(week => [week.id, week]));
+    const sections = { a: "IV A", b: "IV B" };
+    const flexTypes = ["Análisis", "Acumulativa", "Laboratorio", "Prueba", "Informe", "Congreso", "Recuperación"];
+    const statuses = ["Planificada", "En curso", "Cerrada"];
+    const days = ["", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes"];
+    const blockLabels = ["Sin clases", "1 bloque · guardia breve", "2 bloques · semana reducida", "3 bloques · semana completa"];
+    const storageKey = "hospital-lumina-plan-docente-2027-v1";
+
+    const byId = id => document.getElementById(id);
+    const sectionInput = byId("section");
+    const termInput = byId("term");
+    const dialog = byId("dialog");
+    const blocksInput = byId("blocks");
+    const flexInput = byId("flex-type");
+    const statusInput = byId("status");
+    const noteInput = byId("note");
+    const swapInput = byId("swap");
+    const notice = byId("notice");
+    const scheduleInputs = ["day-theory", "day-case", "day-flex"].map(byId);
+
+    let agenda = initialAgenda();
+    let editingWeek = null;
+
+    function initialAgenda() {
+      function freshRows() {
+        return weeks.map(week => ({
+          weekId: week.id,
+          episodeId: week.id,
+          blocks: null,
+          flex: "",
+          status: statuses[0],
+          note: ""
+        }));
+      }
+      const fallback = {
+        version: 1,
+        sections: { a: freshRows(), b: freshRows() },
+        schedule: { a: [null, null, null], b: [null, null, null] }
+      };
+      try {
+        const saved = localStorage.getItem(storageKey);
+        return saved === null ? fallback : validateAgenda(JSON.parse(saved));
+      } catch {
+        say("Se abrió la ruta base. Si tienes una copia guardada, puedes importarla.", true);
+        return fallback;
+      }
+    }
+
+    function validateAgenda(incoming) {
+      if (incoming?.version !== 1 || !incoming.sections || !incoming.schedule) throw new Error("Formato de copia incompatible.");
+      const valid = { version: 1, sections: {}, schedule: {} };
+      for (const group of Object.keys(sections)) {
+        const daySelection = incoming.schedule[group];
+        if (!Array.isArray(daySelection) || daySelection.length !== 3 ||
+            !daySelection.every(day => [null, 1, 2, 3, 4, 5].includes(day))) {
+          throw new Error("La copia contiene un horario inválido.");
+        }
+        valid.schedule[group] = [...daySelection];
+        const rows = incoming.sections[group];
+        if (!Array.isArray(rows) || rows.length !== weeks.length) throw new Error("La copia está incompleta.");
+        const byWeek = new Map();
+        const assigned = new Set();
+        for (const row of rows) {
+          if (!row || !episodes.has(row.weekId) || !episodes.has(row.episodeId) ||
+              byWeek.has(row.weekId) || assigned.has(row.episodeId) ||
+              ![null, 0, 1, 2, 3].includes(row.blocks) ||
+              !["", ...flexTypes].includes(row.flex) || !statuses.includes(row.status) ||
+              typeof row.note !== "string" || row.note.length > 400) {
+            throw new Error("La copia contiene semanas o valores incompatibles.");
+          }
+          const { weekId, episodeId, blocks, flex, status, note } = row;
+          byWeek.set(weekId, { weekId, episodeId, blocks, flex, status, note });
+          assigned.add(episodeId);
+        }
+        valid.sections[group] = weeks.map(week => byWeek.get(week.id));
+      }
+      return valid;
+    }
+
+    function say(message, error = false) {
+      notice.textContent = message;
+      notice.classList.toggle("error", error);
+    }
+
+    function save(next, message) {
+      agenda = next;
+      render();
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(next));
+        say(message);
+      } catch {
+        say(message + " El navegador limitó el guardado. Exporta una copia para conservar los cambios.", true);
+      }
+    }
+
+    function currentRows() {
+      return agenda.sections[sectionInput.value];
+    }
+
+    function flexLabel(row, episode) {
+      return row.flex || episode.flexType;
+    }
+
+    function scheduledBlocks(week) {
+      const selection = agenda.schedule[sectionInput.value];
+      if (selection.includes(null)) return null;
+      return selection.filter(day => !week.closedDays.includes(day)).length;
+    }
+
+    function calendarText(blocks) {
+      return blocks === null ? "Bloques por confirmar" : blockLabels[blocks];
+    }
+
+    function renderSchedule() {
+      const section = sectionInput.value;
+      const selection = agenda.schedule[section];
+      scheduleInputs.forEach((input, i) => {
+        input.value = selection[i] === null ? "" : String(selection[i]);
+      });
+      byId("schedule-label").textContent = "Horario de " + sections[section] + " · " +
+        (selection.includes(null) ? "por confirmar" : selection.map(day => days[day]).join(" / "));
+    }
+
+    function saveSchedule(event) {
+      event.preventDefault();
+      const next = structuredClone(agenda);
+      const group = sectionInput.value;
+      next.schedule[group] = scheduleInputs.map(input => input.value === "" ? null : Number(input.value));
+      save(next, "Horario guardado para " + sections[group] + ".");
+    }
+
+    function render() {
+      const frag = document.createDocumentFragment();
+      let visible = 0;
+      let reserved = 0;
+      let blocksTotal = 0;
+      let unknownBlocks = false;
+      renderSchedule();
+      for (const row of currentRows()) {
+        const week = episodes.get(row.weekId);
+        const episode = episodes.get(row.episodeId);
+        if (termInput.value && String(week.term) !== termInput.value) continue;
+        visible++;
+        const reserve = episode.priority === "Reserva";
+        if (reserve) reserved++;
+        const blocks = row.blocks ?? scheduledBlocks(week);
+        if (blocks === null) unknownBlocks = true;
+        else blocksTotal += blocks;
+
+        const item = byId("week-template").content.firstElementChild.cloneNode(true);
+        item.classList.toggle("reserve", reserve);
+        item.querySelector(".week-code").textContent = week.id;
+        item.querySelector(".week-period").textContent = week.period;
+        item.querySelector(".week-heading").textContent = episode.title;
+        const badge = item.querySelector(".badge");
+        badge.textContent = episode.priority;
+        badge.classList.toggle("reserve-badge", reserve);
+        item.querySelector(".week-meta").textContent = episode.oa + " · " + flexLabel(row, episode);
+        const calendarNote = item.querySelector(".calendar-note");
+        calendarNote.textContent = week.calendar;
+        calendarNote.hidden = !week.calendar;
+        item.querySelector(".week-blocks").textContent = calendarText(blocks);
+        item.querySelector(".week-status").textContent = row.status;
+        const edit = item.querySelector(".edit-week");
+        edit.setAttribute("aria-label", "Editar " + week.id);
+        edit.addEventListener("click", () => openEditor(week.id));
+        const copy = item.querySelector(".copy-week");
+        copy.setAttribute("aria-label", "Copiar planificación de " + week.id);
+        copy.addEventListener("click", () => copyWeek(row, week, episode));
+        frag.append(item);
+      }
+      byId("agenda").replaceChildren(frag);
+      byId("visible-count").textContent = visible;
+      byId("core-count").textContent = visible - reserved;
+      byId("reserve-count").textContent = reserved;
+      byId("blocks-count").textContent = unknownBlocks ? "—" : blocksTotal;
+    }
+
+    function openEditor(weekId) {
+      const row = currentRows().find(entry => entry.weekId === weekId);
+      const week = episodes.get(weekId);
+      const episode = episodes.get(row.episodeId);
+      editingWeek = weekId;
+
+      byId("edit-title").textContent = weekId + " · " + episode.title;
+      byId("edit-subtitle").textContent = sections[sectionInput.value] + " · " + week.period +
+        (week.calendar ? " · " + week.calendar : "");
+      byId("theory").textContent = episode.theory;
+      byId("case").textContent = episode.case;
+      byId("flex").textContent = episode.flexActivity;
+      byId("evidence").textContent = episode.evidence;
+      const estimate = scheduledBlocks(week);
+      const quantity = ["sin clases", "1 bloque", "2 bloques", "3 bloques"];
+      blocksInput.options[0].text = estimate === null ? "Según el horario habitual" : "Horario habitual · " + quantity[estimate];
+      blocksInput.value = row.blocks === null ? "" : String(row.blocks);
+      flexInput.replaceChildren(new Option("Según el episodio (" + episode.flexType + ")", ""));
+      for (const type of flexTypes) flexInput.add(new Option(type, type));
+      flexInput.value = row.flex;
+      statusInput.value = row.status;
+      noteInput.value = row.note;
+      swapInput.replaceChildren(new Option("Mantener en su semana", ""));
+      for (const target of currentRows()) {
+        if (target.weekId === weekId) continue;
+        const slot = episodes.get(target.weekId);
+        const other = episodes.get(target.episodeId);
+        swapInput.add(new Option(slot.id + " · " + slot.period + " · " + other.title, slot.id));
+      }
+      dialog.showModal();
+    }
+
+    function updateWeek(event) {
+      event.preventDefault();
+      const next = structuredClone(agenda);
+      const group = sectionInput.value;
+      const rows = next.sections[group];
+      const row = rows.find(entry => entry.weekId === editingWeek);
+      if (!row) return;
+      row.blocks = blocksInput.value === "" ? null : Number(blocksInput.value);
+      row.flex = flexInput.value;
+      row.status = statusInput.value;
+      row.note = noteInput.value.trim();
+
+      const swap = rows.find(entry => entry.weekId === swapInput.value);
+      if (swap) {
+        [row.episodeId, swap.episodeId] = [swap.episodeId, row.episodeId];
+        [row.flex, swap.flex] = [swap.flex, row.flex];
+      }
+      dialog.close();
+      const detail = swap ? " Episodios de " + row.weekId + " y " + swap.weekId + " intercambiados." : "";
+      save(next, "Cambios guardados en " + sections[group] + "." + detail);
+      byId("agenda").querySelector('[aria-label="Editar ' + row.weekId + '"]')?.focus();
+    }
+
+    async function copyWeek(row, week, episode) {
+      const blocks = row.blocks ?? scheduledBlocks(week);
+      const lines = [
+        "Hospital Lumina · " + sections[sectionInput.value] + " · " + week.id + " · " + week.period,
+        calendarText(blocks)
+      ];
+      if (blocks !== 0) {
+        lines.push(episode.title);
+        if (blocks === 1) {
+          lines.push("Guardia breve · " + episode.case + ". Cierre con un dato y una explicación breve.");
+        } else {
+          lines.push("Teoría · " + episode.theory, "Caso · " + episode.case);
+        }
+        if (blocks === null || blocks === 3) {
+          const activity = row.flex && row.flex !== episode.flexType ? "" : " · " + episode.flexActivity;
+          lines.push("Bloque flexible · " + flexLabel(row, episode) + activity);
+          if (!row.flex || row.flex === episode.flexType) lines.push("Evidencia · " + episode.evidence);
+        }
+        if (blocks === 2) lines.push("Cierre · Entrega breve con el dato principal y su explicación.");
+      }
+      if (row.note) lines.push("Aviso · " + row.note);
+      const contents = lines.join("\n");
+      try {
+        await navigator.clipboard.writeText(contents);
+        byId("clipboard").hidden = true;
+        say("Planificación de " + week.id + " copiada.");
+      } catch {
+        const output = byId("clip-text");
+        byId("clipboard").hidden = false;
+        output.value = contents;
+        output.focus();
+        output.select();
+        say("El texto de " + week.id + " quedó seleccionado para copiar.");
+      }
+    }
+
+    function exportAgenda() {
+      const blob = new Blob([JSON.stringify(agenda, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const download = document.createElement("a");
+      download.href = url;
+      download.download = "Hospital_Lumina_2027_planificacion.json";
+      document.body.append(download);
+      download.click();
+      download.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    async function importAgenda(event) {
+      const input = event.currentTarget;
+      const file = input.files[0];
+      if (!file) return;
+      try {
+        if (file.size > 200000) throw new Error("El archivo supera el tamaño de una copia de este planificador.");
+        const restored = validateAgenda(JSON.parse(await file.text()));
+        if (window.confirm("¿Reemplazar las planificaciones de IV A e IV B con esta copia?")) {
+          save(restored, "Copia restaurada para IV A e IV B.");
+        }
+      } catch (error) {
+        say("La copia no se pudo importar. " + (error instanceof SyntaxError ? "Elige un archivo JSON exportado desde este planificador." : error.message), true);
+      } finally {
+        input.value = "";
+      }
+    }
+
+    for (const input of scheduleInputs) {
+      input.add(new Option("Por confirmar", ""));
+      days.slice(1).forEach((day, i) => input.add(new Option(day, String(i + 1))));
+    }
+    sectionInput.addEventListener("change", () => {
+      byId("schedule").open = false;
+      byId("clipboard").hidden = true;
+      render();
+    });
+    termInput.addEventListener("change", render);
+    byId("schedule-form").addEventListener("submit", saveSchedule);
+    byId("editor").addEventListener("submit", updateWeek);
+    for (const button of dialog.querySelectorAll("[data-close]")) {
+      button.addEventListener("click", () => dialog.close());
+    }
+    byId("export").addEventListener("click", exportAgenda);
+    byId("import").addEventListener("click", () => byId("file").click());
+    byId("file").addEventListener("change", importAgenda);
+    window.addEventListener("storage", event => {
+      if (event.key !== storageKey || !event.newValue) return;
+      try {
+        agenda = validateAgenda(JSON.parse(event.newValue));
+        if (dialog.open) dialog.close();
+        render();
+        say("Se cargó una actualización de la planificación guardada.");
+      } catch {
+        say("No se pudo cargar la actualización de la otra pestaña.", true);
+      }
+    });
+    render();
+  </script>
+</body>
+</html>
+
