@@ -1,0 +1,102 @@
+id,categoria,pieza,cantidad,estado,prioridad,hito,ruta_o_referencia,criterio_de_entrega
+escudo-roto,Reutilización,Escudo Roto V3.3,1,Disponible,Esencial,Capítulo 2,index.html,Abrir la guardia desde S13 y probar regreso al cuaderno
+agenda-docente,Reutilización,Planificador docente de 24 semanas,1,Disponible,Esencial,Base,campana-2027/plan-docente.html,Ajustes de horario y episodio por curso con respaldo
+prototipo-rosa,Referencia,Prototipo Rosa M.,1,Por adaptar,Esencial,Corte jugable,Referencia de interfaz,Trasladar el patrón de expediente a la nueva evidencia C1
+prototipo-mateo,Referencia,Prototipo Mateo R.,1,Por adaptar,Esencial,Capítulo 1,Referencia de interfaz,Aprovechar el patrón de monitor e informe para el nuevo caso sobre sueño
+estilo-visual,Dirección de arte,Hoja de estilo y contacto de retratos,1,Por producir,Esencial,Base,campana-2027/diseno/arte/hoja-de-estilo.png,"Paleta, encuadre, uniforme, tarjeta y muestra de fondo aprobados"
+emblema,Dirección de arte,Emblema de la brigada,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/credencial/emblema.png,Identificable a 48 px y con alternativa textual en la credencial
+avatar-alma,Avatar,Alma,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/avatares/alma.webp,PNG maestro y WebP transparente según la ficha aprobada
+avatar-javiera,Avatar,Javiera,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/avatares/javiera.webp,PNG maestro y WebP transparente según la ficha aprobada
+avatar-emilia,Avatar,Emilia,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/avatares/emilia.webp,PNG maestro y WebP transparente según la ficha aprobada
+avatar-diego,Avatar,Diego,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/avatares/diego.webp,PNG maestro y WebP transparente según la ficha aprobada
+avatar-elias,Avatar,Elías,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/avatares/elias.webp,PNG maestro y WebP transparente según la ficha aprobada
+avatar-tomas,Avatar,Tomás,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/avatares/tomas.webp,PNG maestro y WebP transparente según la ficha aprobada
+guia-vega,Guía,Dra. Vega,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/guias/vega.webp,Retrato de diálogo legible al lado del texto
+guia-violeta,Guía,Violeta,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/guias/violeta.webp,Retrato de diálogo legible al lado del texto
+elenco-lara,Elenco,Lara Mella,1,Por adaptar,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/elenco/lara.webp,Presilla verde de dos puntadas y encuadre coherente con la plancha de retratos
+elenco-simon,Elenco,Simón Salgado,1,Por adaptar,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/elenco/simon.webp,Rostro distinguible y broche doblado mantenido entre escenas
+elenco-ferrer,Elenco,Esteban Ferrer,1,Por adaptar,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/elenco/ferrer.webp,Retrato con barba canosa y variantes de diálogo de S10 y S21
+paciente-rosa,Paciente,Rosa,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/pacientes/rosa.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-mateo,Paciente,Mateo,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/pacientes/mateo.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-lia,Paciente,Lía,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/pacientes/lia.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-martin,Paciente,Martín,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/pacientes/martin.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-camila,Paciente,Camila,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/pacientes/camila.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-valentina,Paciente,Valentina,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/pacientes/valentina.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-raul,Paciente,Don Raúl,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/pacientes/raul.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-bruno,Paciente,Bruno,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/pacientes/bruno.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-paciente-x,Paciente,Paciente X,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/pacientes/paciente-x.webp,Tarjeta anonimizada y reconocible con rótulo renderizado en HTML
+paciente-ines,Paciente,Inés,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/pacientes/ines.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-lucas,Paciente,Lucas,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/pacientes/lucas.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-amalia,Paciente,Amalia,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/pacientes/amalia.webp,Retrato coherente con la ficha y el encuadre de Lumina
+paciente-julia,Paciente,Julia,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/pacientes/julia.webp,Retrato coherente con la ficha y el encuadre de Lumina
+mapa-hospital,Mapa,Planta con seis áreas y etiquetas HTML,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/mapa/lumina.webp,Las seis áreas coinciden con la vista en lista y se abren por teclado
+fondo-recepcion,Escenario,Recepción,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/escenarios/recepcion.webp,WebP panorámico con zonas de bajo contraste para superponer interfaz y texto
+fondo-consultas,Escenario,Sala de consultas,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/escenarios/consultas.webp,WebP panorámico con zonas de bajo contraste para superponer interfaz y texto
+fondo-laboratorio,Escenario,Laboratorio de interpretación,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/escenarios/laboratorio.webp,WebP panorámico con zonas de bajo contraste para superponer interfaz y texto
+fondo-territorio,Escenario,Territorio y vigilancia,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/escenarios/territorio.webp,WebP panorámico con zonas de bajo contraste para superponer interfaz y texto
+fondo-tecnologia,Escenario,Sala de tecnología,1,Por producir,Esencial,Capítulo 4,campana-2027/juego/recursos/arte/escenarios/tecnologia.webp,WebP panorámico con zonas de bajo contraste para superponer interfaz y texto
+fondo-auditorio,Escenario,Auditorio del Congreso,1,Por producir,Esencial,Capítulo 4,campana-2027/juego/recursos/arte/escenarios/auditorio.webp,WebP panorámico con zonas de bajo contraste para superponer interfaz y texto
+fondo-descanso,Escenario,Cafetería de noche,1,Por adaptar,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/escenarios/descanso.webp,Banco o dos sillas visibles y luz cálida de turno
+fondo-comite-vidrio,Escenario,Sala de comité tras el vidrio,1,Por adaptar,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/escenarios/comite-vidrio.webp,Dos encuadres legibles para el pacto y las declaraciones
+fondo-temporal,Escenario,Pasillo de temporal,1,Por adaptar,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/escenarios/pasillo-temporal.webp,Biombo opaco y espacio para rótulo y subtítulos
+iconos-base,Interfaz,"Inicio, mapa, teoría, expediente, cuaderno y glosario",6,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/arte/iconos/,Legibilidad a 24 px y texto accesible junto al control
+iconos-restantes,Interfaz,"Laboratorio, evidencia, Congreso y ajustes",4,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/iconos/,"Misma cuadrícula, escala y peso visual del conjunto base"
+insignias,Interfaz,"Dato pertinente, mecanismo explicado, hipótesis revisada y comunicación clara",4,Por producir,Ampliación,Capítulo 4,campana-2027/juego/recursos/arte/insignias/,Cada insignia incluye nombre y condición visible
+tarjetas-hallazgo,Interfaz,"Tiempo, denominador, contexto y herramienta",4,Por producir,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/hallazgos/,Una plantilla reutilizable con cuatro estados y descripciones
+forja-ui,Interfaz,"Forja, credencial y primera habilidad",1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/perfiles.js,Seis retratos por seis colores y primera habilidad en perfiles de ambas secciones
+progresion-rpg,Mecánica,Marcas y rangos de habilidad,1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/progresion.js,Cuatro hitos de mejora y una sola marca por expediente
+ayudas-rpg,Mecánica,Ayudas y ventajas de guardia,1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/ayudas.js,Dos usos al abrir una guardia formativa con contador persistente y orientación común
+decisiones-rpg,Mecánica,Ocho decisiones de temporada,8,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/decisiones/,Cada elección conserva un efecto y la rama reservada tiene condiciones verificables
+explorador-temporada,Prueba visual,Árbol interactivo de decisiones,1,Disponible,Esencial,Base,campana-2027/diseno/arbol-interactivo.html,Recorre los cuatro finales y explica las condiciones de las ramas
+cuaderno-ui,Interfaz,"Cuaderno, glosario y exportación",1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/cuaderno.js,Conserva la hipótesis inicial y la revisada y descarga la evidencia
+cronologia-ui,Actividad interactiva,Cronología de eventos en modo digital e impreso,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/js/actividades/cronologia.js,"Ordenable con botones, teclado y alternativa impresa"
+comparador-ui,Actividad interactiva,Comparación de tablas y registros,1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/actividades/comparacion.js,"Muestra títulos, unidades y datos comparables"
+mecanismo-ui,Actividad interactiva,Construcción de explicación biológica,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/js/actividades/mecanismo.js,"Permite relacionar observación, mecanismo y respuesta"
+comite-ui,Actividad interactiva,Decisión justificada en comité,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/js/actividades/comite.js,"Pide una opción, una razón sustentada y un límite"
+secuencia-ingreso,Secuencia,S01 · Te guardé la silla,1,Por producir,Esencial,Corte jugable,campana-2027/juego/datos/secuencias/ingreso.json,Tres planos con credencial y dos puntadas de la presilla
+secuencia-turno,Secuencia,S08 · Tengo algo que decir,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/secuencias/turno-reservado.json,Lara ensaya su intervención y Simón recibe la tarjeta
+secuencia-vigilancia,Secuencia,S09 · Cambio de escala,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/vigilancia.json,"Tres viñetas reutilizables, hasta 45 s, transcripción y botón Saltar"
+secuencia-pacto,Secuencia,S10 · El pacto,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/pacto-simon.json,Vidrio y acuerdo con tres decisiones y consecuencias distintas
+secuencia-borrador,Secuencia,S13 · Posición de la brigada,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/borrador-violeta.json,El acuerdo de S06 cambia el documento que se contrasta
+secuencia-congreso,Secuencia,S15 · Convocatoria,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/congreso.json,"Tres viñetas reutilizables, hasta 45 s, transcripción y botón Saltar"
+secuencia-temporal,Secuencia,S16 · Noche del temporal,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/noche-temporal.json,Se confirma el fallecimiento primero y la identidad de Lara después
+secuencia-firma,Secuencia,S17 · La autorización,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/firma-vega.json,Nota y acta en paralelo y reacción de Vega frente a la firma
+secuencia-carta,Secuencia,S19 · La carta,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/carta-lara.json,Revelación de Vega y decisión sobre el fragmento autorizado de Lara
+secuencia-tecnologia,Secuencia,S20 · Evaluar tecnología,1,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/secuencias/tecnologia.json,"Tres viñetas reutilizables, hasta 45 s, transcripción y botón Saltar"
+secuencia-ferrer,Secuencia,S21 · La credencial de voto,1,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/secuencias/credencial-ferrer.json,Paternidad y retiro del voto antes de elegir el formato de testimonio
+secuencia-cierre,Secuencia,S23 · El último turno,1,Por producir,Esencial,Cierre de agosto,campana-2027/juego/datos/secuencias/cierre.json,Cuatro actas con acceso al final reservado según el recorrido
+objeto-presilla,Objeto,Presilla verde de Lara,1,Por adaptar,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/objetos/presilla-lara.webp,Dos puntadas cobre reconocibles en credencial y sobre
+objeto-sobre,Objeto,Sobre del Congreso,1,Por adaptar,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/objetos/sobre-lara.webp,Rótulo y fragmento autorizado se renderizan en texto
+objeto-turno,Objeto,Tarjeta de turno y credencial de voto,2,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/objetos/,Siluetas distinguibles y texto por separado
+arte-fotogramas,Prueba visual,Plancha de cafetería pacto temporal y presilla,1,Disponible,Esencial,Base,campana-2027/diseno/arte/fotogramas-expedientes-cruzados.png,Cuatro encuadres con continuidad de paleta y objetos
+arte-elenco,Prueba visual,Plancha de Lara Simón y Ferrer,1,Disponible,Esencial,Base,campana-2027/diseno/arte/retratos-lara-simon-ferrer.png,Tres siluetas de personajes para los retratos definitivos
+prueba-cinematica,Prueba visual,Recorrido con el pacto de Simón,1,Disponible,Esencial,Base,campana-2027/diseno/arte/prueba-cinematica.html,Avance con teclado ayuda opcional y tres consecuencias visibles
+audio-interfaz,Audio,"Acceso, revelación, registro y aviso",4,Por producir,Ampliación,Capítulo 4,campana-2027/juego/recursos/audio/interfaz/,Evento identificable con texto y control de sonido
+audio-ambiente,Audio,Ambiente del hospital y del auditorio,2,Por producir,Ampliación,Capítulo 4,campana-2027/juego/recursos/audio/ambiente/,Bucle suave y reproducción opcional
+episodios-piloto,Paquete semanal troncal,S01 y S02,2,Por producir,Esencial,Corte jugable,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
+episodios-cap1,Paquete semanal troncal,S03 y S05–S08,5,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
+episodios-cap2,Paquete semanal troncal,S09–S11 y S13–S14,5,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
+episodios-cap3,Paquete semanal troncal,S15–S17 y S19,4,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
+episodios-cap4,Paquete semanal troncal,S20–S22,3,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
+episodios-congreso,Paquete semanal troncal,S23,1,Por producir,Esencial,Cierre de agosto,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
+reserva-s04,Paquete de reserva,S04 · Clínica abierta,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/episodios/,Actividad breve y recapitulación que admiten un intercambio de agenda
+reserva-s12,Paquete de reserva,S12 · Pase de guardia,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/episodios/,Actividad breve y recapitulación que admiten un intercambio de agenda
+reserva-s18,Paquete de reserva,S18 · Cierre de expedientes,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/episodios/,Actividad breve y recapitulación que admiten un intercambio de agenda
+reserva-s24,Paquete de reserva,S24 · Archivo general,1,Por producir,Esencial,Cierre de agosto,campana-2027/juego/datos/episodios/,Actividad breve y recapitulación que admiten un intercambio de agenda
+laboratorios-cap1,Material de los episodios,Registros de S03 y modelo de escorrentía S07,2,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/anexos/,Datos preparados o materiales simples con consigna y pauta de observación
+laboratorio-cap2,Material de los episodios,Informes simulados de S11,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/anexos/,Resultados ficticios legibles y preguntas sobre su alcance
+laboratorio-cap3,Material de los episodios,Modelos de proteína de S15,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/anexos/,Tarjetas y preguntas sobre qué representa el modelo
+acumulativa-c1,Material de los episodios,Ficha individual C1,1,Por producir,Esencial,Corte jugable,campana-2027/juego/datos/evidencias/c1.json,Evidencia de Rosa con dato y fundamento biológico
+acumulativas-c2-c3,Material de los episodios,Fichas individuales C2 y C3,2,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/evidencias/,Criterios observables para ambas fichas
+acumulativa-c4,Material de los episodios,Ficha individual C4,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/evidencias/c4.json,Tasa justificada y dato faltante
+acumulativas-c5-c6,Material de los episodios,Fichas individuales C5 y C6,2,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/evidencias/,Comparación de tecnologías y límite de la interpretación
+especificaciones-prueba-i,Evaluación,Tabla de especificaciones de Prueba I,1,Por producir,Esencial,Capítulo 1,campana-2027/evaluaciones/prueba-i.md,"OA3 y OA4, tipo de preguntas, habilidades y ventana S08"
+especificaciones-prueba-ii,Evaluación,Tabla de especificaciones de Prueba II,1,Por producir,Esencial,Capítulo 4,campana-2027/evaluaciones/prueba-ii.md,"OA2 y OA5, tipo de preguntas, habilidades y ventana S22"
+bitacora-escudo,Evaluación,Bitácora Escudo Roto con pauta,1,Por producir,Esencial,Capítulo 2,campana-2027/evaluaciones/bitacora-escudo-roto.md,"Dos decisiones, una revisión y una limitación justificadas"
+avance-f1,Evaluación,Hoja de avance F1,1,Por producir,Esencial,Capítulo 3,campana-2027/evaluaciones/congreso/f1.md,Pregunta de investigación y expediente ficticio en S16
+avances-f2-f3,Evaluación,Hojas de avance F2 y F3,2,Por producir,Esencial,Capítulo 4,campana-2027/evaluaciones/congreso/,Fuentes y revisión del borrador en S20 y S22
+rubrica-congreso,Evaluación,"Rúbrica de informe, proceso y defensa",1,Por adaptar,Esencial,Capítulo 3,campana-2027/evaluaciones/congreso/rubrica.md,100 puntos con distribución 20/56/24 y criterios observables
+formato-imprimible,Material docente,Plantilla imprimible de expediente y evidencia,1,Por producir,Esencial,Corte jugable,campana-2027/juego/css/impresion.css,Mismos datos y salida del caso digital y buen contraste en escala de grises
+glosario-base,Material docente,Glosario por capítulo,1,Por producir,Esencial,Corte jugable,campana-2027/juego/datos/glosario.json,"Definiciones breves, ejemplo de uso y fuente asociada"
+publicacion-cursos,Control docente,Configuraciones iniciales IV A e IV B,2,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/publicacion/,Cada curso abre su expediente activo y controla su modalidad
+creditos,Producción,Créditos y licencias de recursos,1,Por producir,Esencial,Corte jugable,campana-2027/juego/recursos/CREDITOS.md,Autoría u origen e identificación de cada recurso integrado
