@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Árbol de decisiones · Hospital Lumina</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      color: #edf6f5;
+      background: #111e2a;
+      --panel: #192b39;
+      --line: #3c5967;
+      --soft: #c2d2d7;
+      --mint: #89dfcf;
+      --amber: #ffd193;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; }
+    main { width: min(1150px, 100%); padding: 25px 23px 40px; margin-inline: auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 19px; }
+    h1 { margin: 3px 0; font-size: clamp(1.8rem, 5vw, 2.9rem); letter-spacing: -.035em; line-height: 1.05; }
+    h2 { margin: 0; font-size: clamp(1.35rem, 3vw, 1.8rem); line-height: 1.2; }
+    h3 { margin: 0; font-size: 1.04rem; line-height: 1.35; }
+    p { margin: 0; line-height: 1.55; }
+    .label { color: var(--mint); font-size: .83rem; font-weight: 700; letter-spacing: .065em; }
+    .muted { color: var(--soft); }
+    .context { margin-top: 8px; }
+    .grid { display: grid; grid-template-columns: minmax(205px, 254px) minmax(0, 1fr); gap: 16px; align-items: start; }
+    .panel { border: 1px solid var(--line); border-radius: 11px; background: var(--panel); padding: 16px; }
+    nav h2 { font-size: 1.04rem; margin-bottom: 12px; }
+    ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+    button { font: inherit; color: inherit; cursor: pointer; padding: 8px 12px; border-radius: 6px;
+      background: #233d4e; border: 1px solid #5f7c84; min-height: 41px; font-weight: 650; }
+    button:hover:not(:disabled) { background: #325669; }
+    button:disabled { color: #adbec4; cursor: default; opacity: .73; }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
+    .current { background: #213f48; border-color: var(--mint); }
+    .timeline-button { width: 100%; text-align: start; display: grid; gap: 3px; background: #192e3c; }
+    .week { color: var(--mint); font-size: .8rem; }
+    .selection { color: var(--soft); font-weight: 450; font-size: .8rem; line-height: 1.35; }
+    .branches { display: grid; gap: 10px; margin: 15px 0 0; }
+    .branch { border: 1px solid var(--line); border-radius: 7px; padding: 12px; }
+    .branch p { margin-top: 4px; font-size: .94rem; }
+    .branch strong { color: var(--amber); }
+    .branch button { margin-top: 8px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+    .primary { background: var(--mint); color: #102928; border-color: var(--mint); }
+    .primary:hover:not(:disabled) { background: #adf1e3; }
+    details { margin: 11px 0 0; color: var(--soft); font-size: .91rem; }
+    summary { cursor: pointer; line-height: 1.65; }
+    .locked { margin: 8px 0 0; padding-left: 19px; display: grid; gap: 5px; }
+    .result { margin-top: 15px; padding: 14px; background: #203746; border-left: 3px solid var(--amber); border-radius: 6px; }
+    blockquote { margin: 9px 0 10px; font-size: 1.06rem; color: #fff1d8; line-height: 1.55; }
+    .effect { display: grid; grid-template-columns: 2.65em 1fr; gap: 9px; margin-top: 6px; font-size: .94rem; }
+    .effect strong { color: var(--mint); }
+    .error { color: var(--amber); margin: 12px 0; }
+    @media (max-width: 720px) {
+      main { padding: 15px 11px 28px; }
+      .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+      .panel { padding: 13px; }
+      ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .timeline-button { height: 100%; padding: 5px 8px; font-size: .86rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="label">Hospital Lumina · Expedientes cruzados</p>
+        <h1>Árbol de decisiones</h1>
+        <p class="muted">Elige una ruta y revisa qué consecuencias vuelven más adelante.</p>
+      </div>
+      <button id="restart" type="button" disabled>Reiniciar recorrido</button>
+    </header>
+    <p id="error" class="error" role="status" hidden></p>
+    <div class="grid" id="viewer" hidden>
+      <nav class="panel" aria-label="Decisiones por semana">
+        <h2>Recorrido</h2>
+        <ol id="timeline"></ol>
+      </nav>
+      <section class="panel" aria-labelledby="node-title">
+        <p class="label" id="week"></p>
+        <h2 id="node-title" tabindex="-1"></h2>
+        <p class="muted context" id="context"></p>
+        <div id="options" class="branches"></div>
+        <details id="lock-details" hidden>
+          <summary>Condiciones de ramas cerradas</summary>
+          <ul id="locks" class="locked"></ul>
+        </details>
+        <section id="result" class="result" aria-labelledby="result-title" hidden>
+          <h3 id="result-title" tabindex="-1"></h3>
+          <blockquote id="dialogue"></blockquote>
+          <div id="effects"></div>
+        </section>
+        <div class="actions">
+          <button id="skip" type="button">Usar recapitulación</button>
+          <button id="change" type="button" hidden>Cambiar esta decisión</button>
+          <button id="next" type="button" class="primary" hidden>Siguiente episodio</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script id="datos-decisiones" type="application/json"></script>
+  <script src="decisiones-modelo.js"></script>
+  <script>
+    "use strict";
+
+    const get = id => document.getElementById(id);
+    let datos;
+    let historial = [];
+    let indice = 0;
+    let editando = false;
+
+    function elemento(tag, texto, clase) {
+      const item = document.createElement(tag);
+      if (texto) item.textContent = texto;
+      if (clase) item.className = clase;
+      return item;
+    }
+
+    function confirmar(id) {
+      if (historial[indice] !== id) historial = [...historial.slice(0, indice), id];
+      editando = false;
+      render();
+      get("result-title").focus();
+    }
+
+    function armaRecorrido() {
+      get("timeline").replaceChildren(...datos.decisiones.map((nodo, i) => {
+        const entry = elemento("li");
+        const button = elemento("button", "", "timeline-button");
+        button.type = "button";
+        button.disabled = i > historial.length;
+        if (i === indice) {
+          button.classList.add("current");
+          button.setAttribute("aria-current", "step");
+        }
+        const elegida = nodo.opciones.find(opcion => opcion.id === historial[i]);
+        button.append(elemento("span", nodo.semana, "week"), elemento("span", nodo.titulo));
+        if (i < historial.length) button.append(elemento("span", elegida?.titulo || "Recapitulación", "selection"));
+        button.addEventListener("click", () => {
+          indice = i;
+          editando = false;
+          render();
+          get("node-title").focus();
+        });
+        entry.append(button);
+        return entry;
+      }));
+    }
+
+    function armaOpcion(opcion) {
+      const section = elemento("article", "", "branch");
+      section.append(elemento("h3", opcion.titulo));
+      for (const [label, value] of [["A favor", opcion.beneficio], ["Costo", opcion.costo]]) {
+        const p = elemento("p");
+        p.append(elemento("strong", label + " · "), document.createTextNode(value));
+        section.append(p);
+      }
+      const button = elemento("button", "Elegir", "primary");
+      button.type = "button";
+      button.dataset.opcion = opcion.id;
+      button.setAttribute("aria-label", "Elegir " + opcion.titulo);
+      button.addEventListener("click", () => confirmar(opcion.id));
+      section.append(button);
+      return section;
+    }
+
+    function mostrarResultado(nodo) {
+      const elegida = nodo.opciones.find(opcion => opcion.id === historial[indice]);
+      get("result-title").textContent = elegida?.final || elegida?.titulo || "Recapitulación";
+      get("dialogue").textContent = elegida
+        ? elegida.dialogo.personaje + " · «" + elegida.dialogo.linea + "»"
+        : nodo.recapitulacion;
+      get("effects").replaceChildren(...(elegida?.efectos || []).map(efecto => {
+        const line = elemento("p", "", "effect");
+        line.append(elemento("strong", efecto.semana), elemento("span", efecto.texto));
+        return line;
+      }));
+    }
+
+    function render() {
+      const nodo = datos.decisiones[indice];
+      const decide = indice === historial.length || editando;
+      const ultima = indice === datos.decisiones.length - 1;
+      armaRecorrido();
+      get("week").textContent = "Semana " + nodo.semana;
+      get("node-title").textContent = nodo.titulo;
+      get("context").textContent = nodo.escena;
+      const disponibles = globalThis.LuminaDecisiones.opciones(datos, indice, historial);
+      const abiertas = disponibles.filter(x => x.disponible);
+      const cerradas = disponibles.filter(x => !x.disponible);
+      get("options").replaceChildren(...abiertas.map(x => armaOpcion(x.opcion)));
+      get("locks").replaceChildren(...cerradas.map(x => elemento("li", x.opcion.titulo + " · " + x.opcion.siBloqueada)));
+      get("options").hidden = !decide;
+      get("lock-details").hidden = !decide || cerradas.length === 0;
+      get("lock-details").open = false;
+      get("result").hidden = decide;
+      get("skip").hidden = !decide || ultima;
+      get("change").hidden = decide;
+      get("next").hidden = decide || ultima;
+      get("restart").disabled = historial.length === 0;
+      if (!decide) mostrarResultado(nodo);
+    }
+
+    get("restart").addEventListener("click", () => {
+      historial = [];
+      indice = 0;
+      editando = false;
+      render();
+      get("node-title").focus();
+    });
+    get("skip").addEventListener("click", () => confirmar(null));
+    get("change").addEventListener("click", () => {
+      editando = true;
+      render();
+      get("node-title").focus();
+    });
+    get("next").addEventListener("click", () => {
+      indice++;
+      render();
+      get("node-title").focus();
+    });
+
+    globalThis.LuminaDecisiones.cargar("decisiones-temporada.json").then(result => {
+      datos = result;
+      get("viewer").hidden = false;
+      render();
+    }).catch(() => {
+      get("error").textContent = "El árbol no se pudo cargar. Abre la copia autónoma o sirve esta carpeta con sus archivos.";
+      get("error").hidden = false;
+    });
+  </script>
+</body>
+</html>
+

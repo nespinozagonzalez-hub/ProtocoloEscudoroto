@@ -48,22 +48,15 @@ En S10 Simón revela que cedió un turno de palabra a cambio de mantener dos tar
 
 - **Sostener el pacto y registrar el reparo.** Conserva la garantía temporal de las dos tardes. El equipo presenta su posición por escrito y la sala escucha al comité primero.
 - **Impugnar el pacto y recuperar el turno.** La brigada abre la discusión con su evidencia. El comité debe volver a considerar la garantía temporal y las personas que esperan un horario quedan con esa incertidumbre mientras dura la revisión.
+- **Avalar el pacto como decisión de todos.** Conserva las tardes y consigue una cita preferente. El acta presenta como acordada por el grupo la cesión que Simón negoció por su cuenta.
 
-En S14 se ve la diferencia. La sesión parte con un acta leída o con la brigada presente en la sala. La reconstrucción del caso sigue disponible en ambos recorridos.
+En S14 la objeción puede leerse por escrito, Lara puede abrir la sesión o el jugador puede tener una cita privada mientras la sala cita un acuerdo unánime. Quien obtiene esa ventaja puede perderla al firmar su propia corrección en S22.
 
 ## Decisiones que se guardan a lo largo de la temporada
 
-| Semana | Acuerdo que registra el cuaderno | Qué protege y qué pone en tensión | Dónde vuelve |
-| --- | --- | --- | --- |
-| **S06** | Mantener el borrador dentro del equipo o permitir un extracto validado. | Resguardo de la versión en construcción o llegada más temprana a quienes deciden. | S13 cambia qué documento se compara con la nota enviada por Violeta. |
-| **S10** | Sostener el pacto de Simón con reparo o impugnarlo y recuperar el turno. | Continuidad provisional de las tardes o posibilidad de defender la voz del equipo. | S14 cambia quién abre la sala. S20 cambia cómo Simón se acerca a reparar el acuerdo. |
-| **S14** | Trabajar la corrección con Violeta o dejar declaraciones separadas. | Mantener colaboración con un costo de confianza o resguardar autoría con menos cercanía. | S20 cambia la conversación. S23 cambia cómo aparece su aclaración. |
-| **S16** | Acompañar a Simón en recepción o volver con la brigada que espera noticias. | Cuidar a una persona en un momento difícil o sostener al grupo ante versiones sueltas. | S19 aparece un testimonio distinto de la noche. Los dos vienen de quien estuvo al lado del jugador. |
-| **S19** | Guardar la carta de Lara en el círculo autorizado o leer al equipo el fragmento que ella dejó autorizado. | Privacidad del recuerdo o reconocimiento compartido de su trabajo. | S22 y S24 cambia cómo se prepara y recuerda su participación. |
-| **S21** | Pedir reconocimiento en la misma sala o dejar declaraciones independientes. | Contraste público inmediato o espacio para que cada parte hable sin responder por la otra. | S22 cambia el ensayo y S23 la primera intervención del cierre. |
-| **S23** | Rectificar, dejar un disenso registrado o pedir una revisión independiente. | Distribuir las dos tardes como piloto, mantenerlas provisionalmente con acta de disenso o abrir una tarde mientras se verifica la segunda. | S23 cambia el acta y S24 el mensaje final. |
+Los ocho acuerdos del cuaderno abarcan el borrador de Lía, el pacto de Simón, el lugar de Violeta, la noche del temporal, la carta, el retiro de Ferrer, la responsabilidad propia y el cierre. Cada opción registra a qué afecta y cuándo vuelve. El árbol abre algunas opciones por decisiones previas. Por ejemplo, el trato reservado exige que el comité todavía pueda ofrecerlo, y el cierre que lo conserva se bloquea al firmar una rectificación pública. [Árbol, condiciones y desenlaces](arbol-decisiones.md)
 
-La historia muestra qué está en juego al confirmar cada decisión. El registro posterior explica la consecuencia concreta. Ciertas acciones son injustas con la brigada aunque tengan motivos comprensibles. Las posturas del jugador pueden defender protección, responsabilidad y confianza en proporciones distintas. El fallecimiento de Lara, el origen del informe y sus relaciones familiares son hechos de la temporada. Las decisiones cambian la compañía, la forma de dejar testimonio y la reparación que el equipo acepta.
+La historia muestra qué está en juego antes de confirmar. Algunas opciones consiguen una audiencia a costa de la confianza y el registro posterior muestra quién pagó esa ventaja. La reparación tiene un costo propio y conserva lo que ya ocurrió. Los expedientes mantienen la evidencia científica común y sus pautas de evaluación.
 
 ## Qué guarda el juego y cómo se retoma
 
@@ -78,7 +71,8 @@ La historia muestra qué está en juego al confirmar cada decisión. El registro
 | Cerrar S02 dos veces | Una marca y la última evidencia visible, con posibilidad de consultar el registro anterior. |
 | Alcanzar tres marcas y abrir Observación II desde rango I | Se obtiene un punto y queda disponible Enfocar el contraste en guardias compatibles. |
 | Abrir una ayuda, cancelar y volver a entrar | Sigue habiendo dos usos. Tras confirmar una ayuda queda un uso para ese expediente. |
-| Comparar dos perfiles luego de S10 | Cada uno conserva su pacto, ve la consecuencia de su propia decisión y accede a la misma evidencia del caso. |
+| Comparar tres perfiles luego de S10 | Cada uno conserva su pacto, ve la consecuencia de su propia decisión y accede a la misma evidencia del caso. |
+| Rectificar en público tras aceptar la reserva | La corrección se abre con la firma del jugador y el cuarto desenlace queda bloqueado. |
 | Saltar la escena de S16 con recapitulación | Se entiende que la brigada ha perdido a Lara y se ofrece la decisión de acompañamiento en texto. |
 | Presentar una prueba escrita | Se usan el instrumento y las condiciones comunes del curso. La progresión del personaje continúa en las guardias formativas. |
 

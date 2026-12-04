@@ -11,7 +11,7 @@ Esa historia ocurre mientras el curso revisa el **Informe 07**, que recomienda d
 | [**3 · La silla vacía**](guion/capitulo-3.md) | S15–S19 · Junio y julio | El temporal abre una noche de acción breve. La brigada reconoce a Lara después de su muerte. También descubre quién autorizó el informe y que Vega es madre de Lara. |
 | [**4 · Lo que queda por escrito**](guion/capitulo-4.md) | S20–S24 · Julio y agosto | Esteban revela su paternidad y se aparta de la resolución. El equipo decide la forma del testimonio, el destino del Informe 07 y cómo conservar el recuerdo de Lara. |
 
-[Árbol de decisiones, ayudas y ventajas](sistema-rpg.md) · [Guion técnico de cinemáticas y arte](cinematicas.md) · [Referencias narrativas](referencias-narrativas.md) · [Ruta académica](../ruta-semanal.md)
+[Árbol de decisiones](arbol-decisiones.md) · [Ayudas y ventajas](sistema-rpg.md) · [Guion técnico de cinemáticas y arte](cinematicas.md) · [Referencias narrativas](referencias-narrativas.md) · [Ruta académica](../ruta-semanal.md)
 
 ## Dos historias que se cruzan
 
@@ -19,7 +19,7 @@ Esa historia ocurre mientras el curso revisa el **Informe 07**, que recomienda d
 | --- | --- |
 | El informe mezcla atenciones repetidas y poblaciones observadas de distinto tamaño. Corregirlo requiere reconocer tiempos, denominadores, condiciones de comparación y límites de una herramienta. | Lara quiere hablar por el trabajo que hizo. Simón quiere que el programa siga existiendo porque alguien de su casa depende de él. Violeta teme que la decisión salga antes de que se contraste la tabla. |
 | Algunos expedientes prueban que una observación distinta cambia la primera hipótesis. Las evaluaciones usan ese razonamiento. | Los personajes se sientan juntos, discuten promesas, pierden una voz y se preguntan si pueden volver a trabajar juntos. Varias de esas escenas empiezan con una conversación cotidiana, un gesto o una espera. |
-| La defensa final distingue qué se sabe, qué se propone y qué falta verificar. | La brigada decide si quiere una corrección conjunta, declaraciones separadas y un recuerdo compartido o reservado. |
+| La defensa final distingue qué se sabe, qué se propone y qué falta verificar. | La brigada puede proteger, tomar prestada o dejar sin voz a otra persona. En el ensayo puede asumir su falta a costa del apoyo obtenido. |
 
 Una escena de amistad puede existir por sí sola. Lara arregla una presilla, comparte una taza y pide que le guarden una silla. Esos momentos construyen su lugar en el equipo. En S16 el caso familiar de Lucas y la noticia del temporal tienen cierres separados. La identidad de Lara se confirma a la brigada después del fallecimiento, con la presilla de dos puntadas como reconocimiento y la confirmación de Nora como respaldo. La cámara se queda en la silla, el sobre y quienes esperan. El texto de recapitulación permite continuar desde ahí.
 
@@ -42,23 +42,24 @@ Los protagonistas de los expedientes mantienen su historia propia. Lara, Simón 
 | Hecho del mundo | Siembra anterior | Revelación y efecto |
 | --- | --- | --- |
 | La presentación del Informe 07 perdió la advertencia de alcance. | S01 muestra «Página 2 de 3». S02 deja dos atenciones de Rosa. S03 y S06 muestran ventanas distintas. | S09 demuestra el problema del recuento. S11 devuelve la nota técnica. |
-| Simón entregó el turno oral en un acuerdo provisional para sostener dos tardes. | S03 menciona el horario de su hermana. S07 Ferrer explica la presión por las tardes. S08 Lara ensaya qué quería decir en ese turno. | S10 muestra el pacto y ofrece ratificarlo con reparo o impugnarlo. La respuesta se ve en S14. |
-| Violeta presentó una nota en revisión como posición acordada de la brigada. | S06 se escribe cuánto se permite compartir. S11 el comité adelanta su decisión. | S13 se lee la convocatoria junto al acuerdo previo. S14 decide cómo reparar la representación del equipo. |
+| Simón entregó el turno oral en un acuerdo provisional para sostener dos tardes. | S03 menciona el horario de su hermana. S07 Ferrer explica la presión por las tardes. S08 Lara ensaya qué quería decir en ese turno. | S10 permite ratificar con reparo, impugnar o avalar como acuerdo unánime a cambio de una cita preferente. S14 muestra quién abre y qué obtuvo el jugador. |
+| Violeta presentó una nota en revisión como posición acordada de la brigada. | S06 se decide qué se comparte y si el jugador se atribuye la firma colectiva. S11 el comité adelanta su decisión. | S13 se lee la convocatoria junto al acuerdo previo. S14 el equipo puede corregir, separar declaraciones o, si ya intervino de forma parecida, apartar a Violeta y relegar su propia participación. |
 | Lara es la persona del ingreso sin identificar durante el temporal. | S01 fija la presilla de dos puntadas y la silla. S05 y S15 la muestran viva, con asuntos propios. | S16 el personal comunica el fallecimiento. Nora confirma el nombre después y el objeto hace visible de quién se trata. La muerte es común a las rutas. |
 | Vega autorizó distribuir la lámina abreviada. | S01 ofrece revisar incluso una firma propia. S08 el comité presenta la tabla preparada por Violeta. S11 distingue autoría de autorización. | S17 la copia y el original dejan constancia de qué circuló. La corrección se sostiene con evidencias comunes. |
-| Vega y Ferrer son los padres de Lara. | Vega le sirve el té preparado como a ella le gusta en S05. Ferrer reconoce la presilla en S07. Lara usa Mella para firmar el trabajo en S15. | Vega lo cuenta en S19. Ferrer confirma su relación en S21 y se aparta de la resolución. El fragmento de la carta que se puede compartir se limita a lo que Lara autorizó. |
+| Vega y Ferrer son los padres de Lara. | Vega le sirve el té preparado como a ella le gusta en S05. Ferrer reconoce la presilla en S07. Lara usa Mella para firmar el trabajo en S15. | Vega lo cuenta en S19. El jugador puede respetar la carta o exponer la filiación al comité. Ferrer confirma su relación en S21 y se aparta. La exposición cierra la oferta de mantener la negociación en reserva. |
 
 El hospital está bajo presión desde antes del ingreso. La muerte de Lara ocurre durante la secuencia del temporal. El pacto del turno, el uso de la nota de trabajo y el curso de la atención son líneas distintas. Las coincidencias y decisiones hacen que los personajes se crucen en el hospital. El fallecimiento nunca se contabiliza como éxito, error o recurso del jugador.
 
-## Tres formas de cerrar
+## Cuatro formas de cerrar
 
 La sala ve la tabla original, la advertencia recuperada y las responsabilidades registradas. La decisión del jugador cambia qué se hará mientras la información se vuelve a comprobar.
 
 - **Rectificación.** Una tarde piloto por sector y una corrección visible del Informe 07. Se actúa ya, con un plazo acotado de revisión.
 - **Disenso registrado.** Se mantienen las dos tardes durante un período provisional y se agregan las dos posiciones al acta. Conserva continuidad mientras la recomendación sigue discutida.
 - **Revisión independiente.** Se abre una tarde para ambos sectores y se reserva la otra mientras Archivo compara registros. Tarda más en recuperar las dos tardes y coloca la revisión en otras manos.
+- **Continuidad bajo reserva.** Se mantienen las dos tardes hasta el fin del piloto y el jugador conserva la interlocución. La corrección técnica se publica. El acta deja pendiente quién cedió la voz de la brigada. Sólo aparece si se aceptó el acuerdo de S21 y se mantuvo al revisar el acta en S22.
 
-Las elecciones previas deciden si Violeta entra a la sala, si Vega y Ferrer declaran frente a la brigada, quién ocupa la silla de quien va a hablar y si el recuerdo de Lara queda en un sobre o se comparte con las palabras que ella autorizó. El capítulo final muestra el costo de la salida elegida. El cierre completo se alcanza en S23. S24 recupera cualquier escena final y admite una conversación breve sobre el portafolio.
+La reparación de S22 puede devolver autoría y exigir que el jugador renuncie a su cita o a su conducción. La primera decisión y sus efectos siguen en el cuaderno. En S23 vuelven la reacción de Violeta, las declaraciones de Vega y Ferrer y el límite de lectura de Lara. S24 recupera el acta, la medida elegida y las relaciones que dejó abiertas. [Condiciones del árbol](arbol-decisiones.md)
 
 ## Ritmo de la novela
 

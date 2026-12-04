@@ -46,7 +46,13 @@ Lara guarda un fragmento que autoriza compartir con el equipo para reconocer su 
 
 Un tiempo después, una voz del personal comunica «La persona del Ingreso 17 falleció. El equipo está confirmando su identidad». Simón se queda en recepción. La brigada espera al otro lado del corredor.
 
-**Decisión persistente.** **Quedarse con Simón** le da compañía y deja que Nora tome el primer contacto con el grupo. **Volver con la brigada** ayuda a que el equipo espere la confirmación sin repetir rumores. Simón queda acompañado por Nora y en S19 trae su propio recuerdo de la noche. La muerte ocurrió antes de la decisión.
+**Decisión persistente · A quién sostienes durante la espera.**
+
+- **Quedarte con Simón.** Lo acompañas mientras Nora informa al grupo. En S19 Simón comparte contigo lo que habría querido decir en recepción.
+- **Volver con la brigada.** El grupo recibe la confirmación junto a ti. Nora se queda con Simón. Él trae su primer relato por separado.
+- **Usar el aviso para exigir una audiencia.** La dirección cita al equipo en el acto para contener la presión. Todavía se desconoce la identidad. Simón se aparta de la brigada. «Te dieron la sala antes de que nos dieran el nombre. Todavía estoy tratando de entender eso».
+
+La muerte ya se comunicó. En las tres rutas, Nora confirma la identidad tras revisar el nombre y entrega la misma presilla.
 
 **Reconocimiento.** Tras confirmar el nombre con el personal del hospital, Nora llega con un sobre cerrado. En el pliegue hay una presilla verde con dos puntadas color cobre. La cámara se queda en el objeto y en la silla.
 
@@ -96,7 +102,7 @@ Un tiempo después, una voz del personal comunica «La persona del Ingreso 17 fa
 
 **En el caso.** Se abre una referencia distinta para interpretar el resultado. El grupo revisa una frase que daba por segura una conclusión. El expediente se guarda con una recomendación de información adicional, en su versión completa o breve.
 
-**Escena después del expediente.** Vega pide hablar a solas con la brigada y abre la carpeta personal de Lara. Si el jugador acompañó a Simón, él deja un mensaje sobre lo que quería decirle esa noche. Si volvió al grupo, Nora señala que el aviso que preparó permitió que todos recibieran la confirmación al mismo tiempo.
+**Escena después del expediente.** Vega pide hablar a solas con la brigada y abre la carpeta personal de Lara. Si el jugador acompañó a Simón, él deja su recuerdo de esa noche. Si volvió al grupo, Nora recuerda que todos recibieron la confirmación juntos. Si usó el aviso para conseguir audiencia, Nora entrega la cita. Simón dice que hoy declarará por su cuenta.
 
 > **Vega:** Lara era mi hija. Acá se presentaba como Mella, el apellido de la familia que la crió. Me pidió que dejara que su trabajo hablara.
 >
@@ -106,7 +112,11 @@ Un tiempo después, una voz del personal comunica «La persona del Ingreso 17 fa
 >
 > **Nora:** Lara dejó una línea que se puede leer al equipo. El resto de la carta lo guardamos en el círculo que ella indicó.
 
-**Decisión persistente.** **Custodiar la carta** deja el fragmento y su carpeta en Archivo con el nombre de Lara. El epílogo muestra un gesto privado. **Leer el fragmento autorizado** permite al equipo recuperar la frase «Pongan mi nombre al lado de lo que hice» y mencionar su colaboración. El grupo comparte su contribución y conserva el resto del sobre cerrado.
+**Decisión persistente · Qué queda escrito de Lara.**
+
+- **Custodiar la carta en Archivo.** Su círculo de lectura sigue bajo resguardo. La brigada recuerda su nombre junto a su trabajo.
+- **Compartir la línea que Lara autorizó.** El equipo puede decir «Pongan mi nombre al lado de lo que hice». El resto de la carta queda en su sobre.
+- **Llevar la filiación reservada al comité.** El jugador obliga a la presidencia a responder por el conflicto con Vega. La sala oye una relación que Lara había mantenido en privado. Vega dice «Mi firma era de ustedes para preguntar. La carta tenía un límite que Lara eligió». El cierre reservado queda fuera de las ofertas de S21. En S22 cabe asumir la exposición. En S24 queda constancia de que ya ocurrió.
 
 **Cierre.** La brigada vuelve a la explicación escrita para Julia. Al abrir la pantalla queda una última línea.
 

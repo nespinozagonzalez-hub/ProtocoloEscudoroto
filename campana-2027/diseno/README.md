@@ -4,9 +4,10 @@
 
 | Documento | Qué resuelve |
 | --- | --- |
-| [Biblia narrativa y guiones](narrativa.md) | Misterio del Informe 07, amistad, traiciones, la noche del temporal y 24 episodios con tres cierres. |
+| [Biblia narrativa y guiones](narrativa.md) | Misterio del Informe 07, amistad, traiciones, la noche del temporal y 24 episodios con cuatro cierres. |
 | [Forja y dirección de arte](forja-y-arte.md) | Flujo de entrada, seis fichas de avatar, referencias visuales y reglas de producción. |
-| [Sistema RPG](sistema-rpg.md) | Progresión, habilidades, ventajas, ayudas y siete decisiones con efectos concretos. |
+| [Sistema RPG](sistema-rpg.md) | Progresión, habilidades, ventajas y ayudas. |
+| [Árbol de decisiones](arbol-decisiones.md) | Ocho nodos, condiciones para abrir ramas y consecuencias que vuelven en otros episodios. |
 | [Cinemáticas y arte](cinematicas.md) | Doce secuencias, planchas de pixel art y un recorrido visual que permite probar un punto de decisión. |
 | [Inventario de assets](inventario-assets.csv) | Piezas por producir o adaptar, cantidades, nombres, prioridad, hito y criterio de entrega. |
 | [Plan de producción](produccion.md) | Arquitectura, datos, orden de trabajo, dependencias, versiones y pruebas de aula. |
@@ -75,7 +76,7 @@ Todas las mecánicas admiten una versión con botones, listas o respuesta escrit
 
 La credencial muestra el capítulo y los expedientes cerrados. Cada expediente indica **próximamente**, **disponible**, **en curso** o **evidencia lista**. Al volver, se recupera el último punto guardado. Una ausencia puede resolverse leyendo la recapitulación y haciendo la evidencia correspondiente. El cierre de un episodio anterior también se puede recuperar cuando el docente lo habilite.
 
-La historia reúne cuatro hallazgos en el archivo de la brigada. En la forja se elige un primer rango de habilidad. Cerrar guardias troncales abre mejoras en cuatro hitos. Cada guardia formativa incluye dos ayudas para ordenar pistas, ensayar preguntas o activar una ventaja. Las siete decisiones de temporada cambian apoyos, autorías, compañía y el desenlace. Todas las rutas presentan la evidencia central y reúnen los mismos productos evaluados. [Sistema RPG y decisiones](sistema-rpg.md)
+La historia reúne cuatro hallazgos en el archivo de la brigada. En la forja se elige un primer rango de habilidad. Cerrar guardias troncales abre mejoras en cuatro hitos. Cada guardia formativa incluye dos ayudas para ordenar pistas, ensayar preguntas o activar una ventaja. Las ocho decisiones de temporada cambian apoyos, autorías, compañía y el desenlace. Las rutas presentan la evidencia central y reúnen los mismos productos evaluados. [Sistema RPG](sistema-rpg.md) · [Árbol de decisiones](arbol-decisiones.md)
 
 Las insignias destacan **dato pertinente**, **mecanismo explicado**, **hipótesis revisada** y **comunicación clara**. La guardia de Escudo Roto aporta una simulación de mayor tensión. El trabajo evaluado se reúne en pruebas, fichas acumulativas, bitácora y Congreso según la pauta docente. [Evaluaciones de la campaña](../README.md#evaluaciones-y-cierre)
 

@@ -16,8 +16,9 @@ El equipo sostiene dos trabajos a la vez. Evalúa tecnologías y termina su expe
 
 - **Corrección conjunta.** Violeta espera dentro de la sala. «Mi parte termina en la línea que lleva mi nombre. ¿Les sirve leer las dos juntas?».
 - **Declaraciones separadas.** Nora entrega la aclaración de Violeta, firmada y con una línea que reconoce cómo presentó el borrador. La brigada aporta su propia versión.
+- **Violeta responde sola.** La presidencia te pide dirigir. Violeta queda fuera de la reunión y remite su aclaración junto a la copia que guardó Nora. «Voy a responder por lo que hice. Les dejé también lo que faltó leer cuando me sacaron de la sala».
 
-Simón llega más tarde. Si se sostuvo el pacto expresa que su hermana pudo ir y que ahora él debe explicar qué cedió. Si se impugnó, cuenta que tuvo que esperar el horario y que le hizo bien tener un reparo del grupo que no había leído antes.
+Simón llega más tarde. Con reparo, dice que su hermana pudo ir y que tiene que responder por el turno cedido. Con impugnación, trae el aviso del horario resuelto y se ofrece a leer la objeción. Con aval, espera a que el jugador salga de su cita preferente. «A mí me toca explicar lo que ofrecí. A ti te toca explicar por qué firmaste como si lo hubiéramos decidido todos».
 
 > **Simón:** Puedo decir lo que hice delante de todos. Si quieren que espere afuera hasta que llegue mi turno, me quedo ahí.
 
@@ -43,7 +44,11 @@ Simón llega más tarde. Si se sostuvo el pacto expresa que su hermana pudo ir y
 >
 > **Nora:** Queda lo que cada cual puede responder por su nombre. La carpeta de Lara la dejamos donde ella pidió.
 
-**Decisión persistente.** **Reconocimiento en la misma sala** invita a Vega y Ferrer a responder en presencia del equipo. La brigada acepta el costo de oír una explicación institucional antes de presentar su propuesta y puede preguntarles ahí mismo. **Declaraciones independientes** preserva la autoría de cada versión y da el primer turno oral a la brigada. La sala recibe las declaraciones por escrito y las solicitudes de precisión pasan por el acta. Esteban se aparta de la resolución en ambas rutas.
+**Decisión persistente · Qué entra al acta.**
+
+- **Pedir que respondan en la misma sala.** Vega y Ferrer hablan primero. La brigada puede preguntar delante del comité y sostener después su propia propuesta.
+- **Exigir declaraciones independientes.** La brigada habla primero y cada responsabilidad queda firmada. Las aclaraciones se reciben por Archivo.
+- **Aceptar que el retiro cierre el asunto por ahora.** Si la filiación de Vega no llegó a la sala en S19, la presidencia ofrece sostener las dos tardes hasta el fin del piloto a cambio de dejar pendiente en el acta quién negoció la cesión. La brigada conserva su acceso al comité. «Me aparto hoy. Te proponen que el acta deje el detalle del pacto para después. Las tardes seguirían». Esteban se retira de la resolución. El registro sobre su negociación queda bajo reserva.
 
 **Cierre.** Ferrer mira la silla antes de salir. Saca la suya de la mesa del comité y la deja junto a la puerta.
 
@@ -59,13 +64,21 @@ Simón llega más tarde. Si se sostuvo el pacto expresa que su hermana pudo ir y
 
 **En el caso.** El grupo par cuestiona el vínculo entre hipótesis, mecanismo y evidencia. El equipo registra una revisión o explicita qué nuevo dato lo haría cambiar de idea. Las preguntas de la Prueba II usan un caso distinto, con las condiciones comunes del curso.
 
-**Escena de ensayo.** Nora prepara el orden de intervención según S21. En la misma sala, Vega reclama su firma y Ferrer anuncia su retiro antes de que el equipo tenga su turno. Con declaraciones independientes, la brigada da la primera explicación y Archivo conserva una ficha por cada adulto.
+**Escena de ensayo.** Nora prepara el orden de intervención según S21. En la misma sala, Vega reclama su firma y Ferrer anuncia su retiro antes de que el equipo tenga su turno. Con declaraciones independientes, la brigada da la primera explicación y Archivo conserva una ficha por cada adulto. Con reserva, el renglón sobre quién negoció sigue pendiente y la presidencia recuerda qué tardes está dispuesta a garantizar.
 
 > **Simón:** Si me dan quince segundos, digo que fui yo quien entregó ese turno. Después la silla queda para ustedes.
 
-Si se compartió el fragmento autorizado de Lara, el equipo recuerda «Pongan mi nombre al lado de lo que hice» y decide cómo nombrar su aporte sin atribuirle la posición final. Si la carta quedó en Archivo, en esta escena se ve el sobre cerrado al lado de sus fichas de trabajo. La prueba de ensayo no obliga a modificar el acuerdo guardado.
+Si se compartió el fragmento autorizado, el equipo recupera «Pongan mi nombre al lado de lo que hice». Si la carta quedó protegida, se ve el sobre cerrado junto a sus fichas. Si se expuso la filiación, Nora separa lo que Lara autorizó de lo que el comité ya escuchó. «Puedes corregir tu parte en el acta. La sala ya oyó la carta».
 
 **Decisión.** Verificar una objeción abre una revisión del argumento. Sostener la conclusión con un límite deja escrita la condición que la cambiaría. Se puede recuperar la intervención del equipo y la ficha de la ruta elegida.
+
+**Decisión persistente · Quién firma tu versión.** Si el jugador atribuyó, avaló, cargó la falta a Violeta, usó el aviso, expuso la carta o asumió la reserva, Nora ofrece estas opciones:
+
+- **Firmar una corrección que te incluya.** El comité recibe qué hiciste y a quién afectó. Se pierde el acceso preferente o la conducción que se obtuvo. Si había reserva, queda levantada para el cierre.
+- **Admitirlo ante tu equipo y sostener el acta de sala.** La brigada escucha tu parte. El comité sigue con la versión anterior y el jugador conserva su intervención.
+- **Sostener la versión que ya llegó a la sala.** El jugador mantiene el trato vigente. Las personas afectadas responden por escrito o por su cuenta.
+
+En la ruta sin responsabilidad propia, el equipo confirma qué pregunta llevará a la defensa. El acta de ensayo toma lo que se acaba de resolver y conserva las decisiones anteriores.
 
 **Cierre y evidencia.** F3 incorpora una revisión documentada. Después de la Prueba II se abre el acceso al auditorio.
 
@@ -75,8 +88,9 @@ Si se compartió el fragmento autorizado de Lara, el equipo recuerda «Pongan mi
 
 **Apertura.** La brigada entra con su expediente, las cuatro tarjetas de hallazgo y las actas. La silla que solía guardar Lara queda junto al pasillo. Nora pregunta quién va a abrir.
 
-- **Reconocimiento en sala.** Vega presenta su autorización y Ferrer asume el pacto y su retiro. La brigada elige la primera pregunta. Violeta aclara en persona su atribución o deja una nota firmada, según S14.
-- **Declaraciones independientes.** La brigada abre con sus evidencias. Nora adjunta las declaraciones de Vega, Ferrer y Violeta. Ferrer confirma su retiro. En ambos recorridos, Simón declara que entregó el turno cuando le toca responder.
+- **Reconocimiento en sala.** Vega presenta su autorización y Ferrer asume el pacto y su retiro. La brigada elige la primera pregunta. Violeta comparece si se acordó corregir juntas o remite su aclaración.
+- **Declaraciones independientes.** La brigada abre con la evidencia. Nora adjunta cada declaración con su autoría. Simón responde por el turno que entregó.
+- **Reserva vigente.** Se registra el retiro de Ferrer. En su versión inicial, queda pendiente quién negoció la cesión. Si hubo rectificación pública, Nora abre con el acta corregida y la firma del jugador.
 
 **En el Congreso.** Se expone el informe final de cada equipo y se defiende su explicación. En la parte de novela, el archivo del Informe 07 se proyecta con la primera lámina al lado de la nota de alcance. El comité pregunta qué hacer con las dos tardes mientras se contrastan registros. La brigada tiene que declarar un costo que esté dispuesta a asumir.
 
@@ -85,8 +99,9 @@ Si se compartió el fragmento autorizado de Lara, el equipo recuerda «Pongan mi
 1. **Rectificación.** El acta asigna una tarde piloto por sector y fija una revisión. La brigada logra un cambio temprano, con dos grupos de registro que todavía habrá que cotejar. Nora imprime la corrección al lado de la hoja original.
 2. **Disenso registrado.** Las dos tardes siguen durante un período provisional, con la objeción de la brigada firmada junto al acta. El horario queda disponible y la recomendación sigue abierta a revisión. Nora deja las dos posiciones en la mesa.
 3. **Revisión independiente.** El hospital abre una tarde común y reserva la segunda para después del cotejo de Archivo. La brigada entrega sus datos para que otro equipo los ponga a prueba. Simón guarda el nuevo horario y lo vuelve a leer antes de irse.
+4. **Continuidad bajo reserva.** Requiere que se haya aceptado la reserva en S21 y siga vigente tras S22. El programa mantiene las dos tardes hasta el fin del piloto. El informe corregido circula. La negociación que quitó el turno queda pendiente en el acta y el jugador conserva su interlocución. Simón mira el horario. «Hoy pudo ir. Cuando pregunten quién entregó el turno, ¿qué les voy a decir?».
 
-**Última escena.** Si el equipo decidió compartir la contribución de Lara, alguien relee sólo la frase autorizada, «Pongan mi nombre al lado de lo que hice». En la otra ruta, Nora cierra la carpeta junto a las fichas de trabajo firmadas por Lara. Las dos despedidas terminan en recepción. Simón acerca una silla al jugador.
+**Última escena.** Si se compartió la línea autorizada, se lee «Pongan mi nombre al lado de lo que hice». Si se custodió, Nora cierra la carpeta junto a las fichas firmadas por Lara. Si se expuso la filiación, se distinguen por escrito la línea autorizada y la decisión de revelar el resto. En recepción, una corrección que asumió la propia falta permite una última conversación con quien acepte quedarse. Si la versión se sostuvo, Nora entrega por separado las palabras de quienes se apartaron. Simón mueve una silla hacia la puerta.
 
 > **Simón:** Si todavía quieres hablar, me quedo.
 >
@@ -103,6 +118,7 @@ Si se compartió el fragmento autorizado de Lara, el equipo recuerda «Pongan mi
 - **Rectificación.** Lía reconoce su franja horaria en una de las primeras invitaciones del piloto.
 - **Disenso registrado.** Martín adjunta una observación del Sur que todavía falta contrastar. La pregunta queda escrita entre las dos posiciones.
 - **Revisión independiente.** El siguiente equipo recibe la tabla y abre con la pregunta «¿A qué personas representa este registro?». Simón revisa la tarde común.
+- **Continuidad bajo reserva.** El horario muestra las dos tardes. Archivo deja una copia con el renglón pendiente sobre el turno. Simón guarda la cita de su hermana en el mismo bolsillo que el acta.
 
 **Decisión y salida.** Se puede volver a una defensa, guardar la reflexión con su primera hipótesis o recuperar el gesto final de Lara. Si el fragmento quedó en Archivo, se muestra el sobre y su nombre. Si fue autorizado para el equipo, se puede releer su frase. La temporada cierra con el portafolio y queda listo el espacio de clase para el trabajo de septiembre.
 

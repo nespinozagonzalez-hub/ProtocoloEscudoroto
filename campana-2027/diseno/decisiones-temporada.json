@@ -1,0 +1,653 @@
+{
+  "version": 1,
+  "titulo": "Expedientes cruzados",
+  "reglas": {
+    "alcance": "Decisiones de ficción. El cuaderno guarda la opción, los acuerdos y sus efectos. La evidencia científica y la evaluación siguen la ruta académica.",
+    "sinRegistro": "La recapitulación usa la escena neutral. El equipo accede a los hechos centrales y puede resolver la decisión de la semana presente."
+  },
+  "decisiones": [
+    {
+      "id": "borrador",
+      "semana": "S06",
+      "titulo": "La firma que abre una puerta",
+      "escena": "Violeta puede hacer llegar el borrador antes de que se fije la agenda. Lara pide decidir quién puede hablar en nombre de todos.",
+      "recapitulacion": "El borrador sigue en revisión. En S13 se ve qué llegó al comité y qué parte estaba pendiente.",
+      "opciones": [
+        {
+          "id": "interno",
+          "titulo": "Guardar el borrador con la brigada",
+          "beneficio": "El equipo conserva los matices y el control de su texto.",
+          "costo": "El comité recibe primero las conclusiones que ya circulaban.",
+          "dialogo": {
+            "personaje": "Lara",
+            "linea": "Voy a defender lo que firmemos juntos. Anota la hora en que todavía era un borrador."
+          },
+          "efectos": [
+            {
+              "semana": "S13",
+              "texto": "La nota aparece en la convocatoria junto al acuerdo de mantenerla dentro del equipo."
+            }
+          ]
+        },
+        {
+          "id": "extracto",
+          "titulo": "Autorizar un extracto literal",
+          "beneficio": "La observación validada llega a tiempo y queda identificada.",
+          "costo": "El comité lee una parte breve antes de escuchar la explicación completa.",
+          "dialogo": {
+            "personaje": "Violeta",
+            "linea": "Van exactamente estas dos líneas. Digan cuál puede salir con la firma del equipo."
+          },
+          "efectos": [
+            {
+              "semana": "S13",
+              "texto": "El cuaderno confronta las dos líneas autorizadas con la nota ampliada que Violeta remitió."
+            }
+          ]
+        },
+        {
+          "id": "atribuir",
+          "titulo": "Presentarlo como respaldo de toda la brigada",
+          "beneficio": "El comité responde de inmediato y abre una pregunta antes de la sesión.",
+          "costo": "El equipo figura apoyando una conclusión que todavía no había votado.",
+          "dialogo": {
+            "personaje": "Lara",
+            "linea": "Te pedí que hicieras llegar la pregunta. Ahora están usando mi nombre como si ya hubiera contestado."
+          },
+          "efectos": [
+            {
+              "semana": "S08",
+              "texto": "Archivo remite una respuesta anticipada a la brigada porque la considera alineada."
+            },
+            {
+              "semana": "S13",
+              "texto": "Violeta recuerda que el jugador también aprovechó una firma colectiva prematura."
+            },
+            {
+              "semana": "S14",
+              "texto": "Se abre la posibilidad de atribuirle a Violeta toda la ruptura."
+            },
+            {
+              "semana": "S22",
+              "texto": "El jugador puede asumir la atribución que hizo o sostener esa versión."
+            }
+          ],
+          "marcas": [
+            "implicacion-propia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacto",
+      "semana": "S10",
+      "titulo": "El precio del turno",
+      "escena": "Simón cedió la intervención de la brigada a cambio de garantizar dos tardes de seguimiento. La propuesta todavía admite reparo, impugnación o aval.",
+      "recapitulacion": "La cesión se registra a nombre de Simón. Nora expone la diferencia de posturas cuando vuelve a abrirse la sesión.",
+      "opciones": [
+        {
+          "id": "reparo",
+          "titulo": "Sostener el pacto y registrar el reparo",
+          "beneficio": "Las dos tardes quedan garantizadas hasta el comité y tu objeción queda escrita.",
+          "costo": "La brigada entrega su posición por escrito. El comité abre la sesión.",
+          "dialogo": {
+            "personaje": "Lara",
+            "linea": "La voy a escribir completa. Al menos pon mi nombre al lado de la frase."
+          },
+          "efectos": [
+            {
+              "semana": "S14",
+              "texto": "Ferrer abre la sesión. Nora lee el reparo firmado por la brigada."
+            },
+            {
+              "semana": "S20",
+              "texto": "Simón cuenta que su hermana pudo asistir y asume que cedió una voz que no era suya."
+            }
+          ]
+        },
+        {
+          "id": "impugnar",
+          "titulo": "Impugnar el pacto y recuperar el turno",
+          "beneficio": "Lara y la brigada recuperan la intervención oral.",
+          "costo": "La garantía temporal vuelve a discutirse. Quienes dependen del horario quedan a la espera.",
+          "dialogo": {
+            "personaje": "Simón",
+            "linea": "Voy a avisarle a mi hermana que el horario quedó pendiente. Me toca explicar cómo llegamos acá."
+          },
+          "efectos": [
+            {
+              "semana": "S14",
+              "texto": "Lara abre la sesión y Ferrer debe resolver el horario después de escuchar la objeción."
+            },
+            {
+              "semana": "S20",
+              "texto": "Simón llega con el aviso del nuevo horario y acepta leer el reparo del equipo."
+            }
+          ]
+        },
+        {
+          "id": "avalar",
+          "titulo": "Avalar el pacto como decisión de todos",
+          "beneficio": "Se aseguran las dos tardes y Ferrer ofrece escuchar antes tu propuesta en privado.",
+          "costo": "El acta presenta como unánime una cesión que Lara y el equipo querían discutir.",
+          "dialogo": {
+            "personaje": "Lara",
+            "linea": "Tú conseguiste una silla adentro. A mí me dejaste sentada en una versión que firmaste por los dos."
+          },
+          "efectos": [
+            {
+              "semana": "S14",
+              "texto": "El comité cita un acuerdo unánime. Lara ve su turno cambiado por una cita privada para el jugador."
+            },
+            {
+              "semana": "S20",
+              "texto": "Simón pide que el jugador asuma su parte del aval antes de usarlo como único responsable."
+            },
+            {
+              "semana": "S22",
+              "texto": "Rectificar en público cancela la audiencia preferente y registra quién avaló la cesión."
+            }
+          ],
+          "marcas": [
+            "implicacion-propia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "violeta",
+      "semana": "S14",
+      "titulo": "Quién paga por el borrador",
+      "escena": "Violeta usó la nota sin consultar para frenar la votación. La brigada decide cómo corregir el registro.",
+      "recapitulacion": "Archivo deja una declaración de Violeta y otra de la brigada, con autoría por separado.",
+      "opciones": [
+        {
+          "id": "junta",
+          "titulo": "Corregir el acta con Violeta",
+          "beneficio": "La persona que produjo la tabla puede responder preguntas junto a la brigada.",
+          "costo": "El equipo comparte sala con quien usó su borrador y expone sus propios acuerdos previos.",
+          "dialogo": {
+            "personaje": "Violeta",
+            "linea": "La aclaración va a llevar mi nombre. Si me toca oír lo que hice con el suyo, me quedo."
+          },
+          "efectos": [
+            {
+              "semana": "S20",
+              "texto": "Violeta entra con la aclaración firmada y el equipo puede pedirle precisión."
+            },
+            {
+              "semana": "S23",
+              "texto": "Su parte de la corrección puede leerse en la sala antes del acta final."
+            }
+          ]
+        },
+        {
+          "id": "separadas",
+          "titulo": "Pedir declaraciones separadas",
+          "beneficio": "Cada parte controla su declaración y el desacuerdo queda claro.",
+          "costo": "Se pierde la posibilidad de preguntar y ajustar el texto en la misma conversación.",
+          "dialogo": {
+            "personaje": "Violeta",
+            "linea": "Lo voy a dejar escrito. Cuando lo lean, quiero que distingan mi explicación de la de ustedes."
+          },
+          "efectos": [
+            {
+              "semana": "S20",
+              "texto": "La brigada recibe la declaración de Violeta por Archivo."
+            },
+            {
+              "semana": "S23",
+              "texto": "Ambas intervenciones llegan al comité con su autoría separada."
+            }
+          ]
+        },
+        {
+          "id": "cargar",
+          "titulo": "Hacer que Violeta responda sola",
+          "beneficio": "La presidencia te deja conducir la revisión y aplaza preguntas sobre tu participación.",
+          "costo": "La sala recibe una parte cierta y omite cómo el jugador también usó una voz prestada.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "Puedo archivar lo que ella hizo. Voy a guardar también el tramo que elegiste dejar afuera."
+          },
+          "efectos": [
+            {
+              "semana": "S20",
+              "texto": "Violeta queda fuera de la reunión. Aporta una aclaración por Archivo, con sus documentos."
+            },
+            {
+              "semana": "S22",
+              "texto": "Admitir tu parte obliga a ceder la conducción excepcional."
+            },
+            {
+              "semana": "S23",
+              "texto": "Si mantuviste la versión, su aclaración queda incorporada por Nora desde fuera de la sala."
+            }
+          ],
+          "condicion": {
+            "marca": "implicacion-propia"
+          },
+          "siBloqueada": "Aparece si en S06 atribuiste el borrador o en S10 avalaste el pacto como decisión colectiva.",
+          "marcas": [
+            "implicacion-propia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temporal",
+      "semana": "S16",
+      "titulo": "Una noticia sin nombre",
+      "escena": "El personal comunicó que la persona del Ingreso 17 falleció. La identidad todavía está pendiente para la brigada.",
+      "recapitulacion": "Nora confirma el nombre y la presilla en la recapitulación. Simón y la brigada ya recibieron la noticia.",
+      "opciones": [
+        {
+          "id": "simon",
+          "titulo": "Quedarte con Simón",
+          "beneficio": "Le das compañía mientras Nora mantiene informada a la brigada.",
+          "costo": "Tu grupo recibe la confirmación de Nora antes de poder hablar contigo.",
+          "dialogo": {
+            "personaje": "Simón",
+            "linea": "Quédate un minuto. Cuando llegue el nombre, quiero escucharlo con alguien."
+          },
+          "efectos": [
+            {
+              "semana": "S19",
+              "texto": "Simón comparte contigo qué se quedó con ganas de decir en recepción."
+            }
+          ]
+        },
+        {
+          "id": "brigada",
+          "titulo": "Volver con la brigada",
+          "beneficio": "Acompañas a quienes esperan y comparten la confirmación en el mismo momento.",
+          "costo": "Simón te espera al otro lado y deja su primer relato con Nora.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "Yo me quedo con él. Avísales que el nombre sigue en confirmación."
+          },
+          "efectos": [
+            {
+              "semana": "S19",
+              "texto": "Nora recuerda que el grupo recibió la confirmación unido. Simón pregunta después por ese momento."
+            }
+          ]
+        },
+        {
+          "id": "usar",
+          "titulo": "Usar el aviso para exigir una audiencia",
+          "beneficio": "La dirección da una audiencia inmediata al equipo para contener la presión.",
+          "costo": "Conviertes el fallecimiento en argumento mientras la identidad sigue pendiente. Simón se aparta.",
+          "dialogo": {
+            "personaje": "Simón",
+            "linea": "Te dieron la sala antes de que nos dieran el nombre. Todavía estoy tratando de entender eso."
+          },
+          "efectos": [
+            {
+              "semana": "S19",
+              "texto": "Nora entrega la audiencia obtenida y Simón pone un límite a su compañía."
+            },
+            {
+              "semana": "S22",
+              "texto": "La brigada puede reconocer el uso de la noticia al revisar cómo consiguió su turno."
+            }
+          ],
+          "marcas": [
+            "implicacion-propia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carta",
+      "semana": "S19",
+      "titulo": "Lo que Lara dejó autorizado",
+      "escena": "Vega revela su relación con Lara a la brigada. La carta tiene una línea para el equipo y un fragmento reservado.",
+      "recapitulacion": "La carta queda custodiada. La responsabilidad de Vega sobre la lámina sigue disponible en el acta.",
+      "opciones": [
+        {
+          "id": "custodiar",
+          "titulo": "Custodiar la carta en Archivo",
+          "beneficio": "Se respeta el círculo de lectura y se conserva el fragmento.",
+          "costo": "El grupo pierde la oportunidad de escuchar esa línea de Lara antes de la defensa.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "La dejó con su nombre. Voy a guardarla donde ella pidió."
+          },
+          "efectos": [
+            {
+              "semana": "S22",
+              "texto": "El sobre queda cerrado junto a las fichas firmadas de Lara."
+            },
+            {
+              "semana": "S24",
+              "texto": "El recuerdo queda en la silla, la carpeta y su nombre."
+            }
+          ]
+        },
+        {
+          "id": "fragmento",
+          "titulo": "Compartir la línea que Lara autorizó",
+          "beneficio": "El equipo puede nombrar su trabajo con sus propias palabras.",
+          "costo": "La brigada acepta recordar el aporte sin explicar por qué su filiación se mantuvo privada.",
+          "dialogo": {
+            "personaje": "Vega",
+            "linea": "Esa línea sí la dejó para ustedes. Léela entera, a su ritmo."
+          },
+          "efectos": [
+            {
+              "semana": "S22",
+              "texto": "Se ensaya cómo nombrar el aporte de Lara con la línea autorizada."
+            },
+            {
+              "semana": "S24",
+              "texto": "La brigada puede volver a escuchar su frase junto al informe."
+            }
+          ]
+        },
+        {
+          "id": "exponer",
+          "titulo": "Llevar la filiación reservada al comité",
+          "beneficio": "La presidencia debe responder de inmediato por el cruce entre vínculo y autoridad.",
+          "costo": "Expone a Vega y rompe el acuerdo de lectura que Lara había dejado.",
+          "dialogo": {
+            "personaje": "Vega",
+            "linea": "Mi firma era de ustedes para preguntar. La carta tenía un límite que Lara eligió."
+          },
+          "efectos": [
+            {
+              "semana": "S21",
+              "texto": "Ferrer revela su paternidad en Archivo y se retira. La opción de cierre reservado del comité se cierra."
+            },
+            {
+              "semana": "S22",
+              "texto": "Rectificar registra la exposición. La carta ya fue oída en la sala."
+            },
+            {
+              "semana": "S24",
+              "texto": "Queda constancia de que se cruzó el límite de Lara. El fragmento autorizado sigue distinguido del privado."
+            }
+          ],
+          "marcas": [
+            "implicacion-propia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "declaraciones",
+      "semana": "S21",
+      "titulo": "El retiro de Ferrer",
+      "escena": "Ferrer confirma su relación con Lara, asume la negociación y entrega su voto. La presidencia ofrece distintas formas de registro.",
+      "recapitulacion": "Ferrer se aparta. Archivo reúne las declaraciones por separado y la brigada abre su intervención.",
+      "opciones": [
+        {
+          "id": "sala",
+          "titulo": "Pedir que respondan en la misma sala",
+          "beneficio": "La brigada puede preguntar a Vega y Ferrer frente a quienes toman la decisión.",
+          "costo": "Los adultos reciben el primer turno oral y el equipo debe sostener sus preguntas en esa sala.",
+          "dialogo": {
+            "personaje": "Ferrer",
+            "linea": "Puedo responder delante de todos por el turno que negocié. Después me retiro de la resolución."
+          },
+          "efectos": [
+            {
+              "semana": "S22",
+              "texto": "La brigada ensaya una pregunta con Vega y Ferrer antes de su intervención."
+            },
+            {
+              "semana": "S23",
+              "texto": "Ambos responden en sala. El comité ve su retiro y la brigada toma su turno."
+            }
+          ]
+        },
+        {
+          "id": "separadas",
+          "titulo": "Exigir declaraciones independientes",
+          "beneficio": "Queda claro quién autorizó y quién negoció. La brigada habla primero.",
+          "costo": "Las aclaraciones pasan por Archivo y parte de la conversación queda pendiente.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "Primero el equipo. Después adjunto cada declaración con su nombre."
+          },
+          "efectos": [
+            {
+              "semana": "S22",
+              "texto": "El equipo prepara su apertura y dos solicitudes de precisión por escrito."
+            },
+            {
+              "semana": "S23",
+              "texto": "La brigada abre con evidencia. El acta recibe las declaraciones independientes."
+            }
+          ]
+        },
+        {
+          "id": "reserva",
+          "titulo": "Aceptar que el retiro cierre el asunto por ahora",
+          "beneficio": "La presidencia ofrece continuidad del programa hasta cerrar el piloto y conserva tu interlocución.",
+          "costo": "El acta pospone identificar quién negoció la cesión del turno. Ferrer se retira con su parte en reserva.",
+          "dialogo": {
+            "personaje": "Ferrer",
+            "linea": "Me aparto hoy. Te proponen que el acta deje el detalle del pacto para después. Las tardes seguirían."
+          },
+          "efectos": [
+            {
+              "semana": "S22",
+              "texto": "Se puede romper el arreglo al firmar una corrección pública."
+            },
+            {
+              "semana": "S23",
+              "texto": "Si la reserva sigue vigente, queda abierta la opción de mantenerla en el cierre."
+            }
+          ],
+          "condicion": {
+            "no": {
+              "decision": "carta",
+              "opcion": "exponer"
+            }
+          },
+          "siBloqueada": "Cuando la filiación ya entró en la sesión, la presidencia pide declaraciones registradas.",
+          "marcas": [
+            "implicacion-propia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reparacion",
+      "semana": "S22",
+      "titulo": "Quién firma tu versión",
+      "escena": "Nora deja el acta de ensayo abierta. Según tus decisiones, puedes afrontar tu participación o mantener lo que ya circuló.",
+      "recapitulacion": "El equipo conserva su turno previsto. En el cierre puede presentar sus hechos y su medida con el acta disponible.",
+      "opciones": [
+        {
+          "id": "ensayo",
+          "titulo": "Revisar la defensa que presentará la brigada",
+          "beneficio": "La exposición parte del contraste de registros y la objeción acordada.",
+          "costo": "El equipo toma responsabilidad por sostener su propuesta ante otras personas.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "Aquí están las firmas de quienes hablaron. Revisemos qué pregunta queda para la sala."
+          },
+          "efectos": [
+            {
+              "semana": "S23",
+              "texto": "El equipo entra con las declaraciones y el turno que había preparado."
+            }
+          ],
+          "condicion": {
+            "no": {
+              "marca": "implicacion-propia"
+            }
+          },
+          "siBloqueada": "Si una elección anterior comprometió tu voz, puedes responder por ella en esta escena."
+        },
+        {
+          "id": "rectificar",
+          "titulo": "Firmar una corrección que te incluya",
+          "beneficio": "El acta identifica tu intervención. Quienes quedaron fuera recuperan su autoría.",
+          "costo": "Cedes la preferencia de voz o acceso que obtuviste y firmas tu parte antes del Congreso.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "Tu corrección puede entrar. También va a quedar escrito cuándo dejaste que circulara la otra versión."
+          },
+          "efectos": [
+            {
+              "semana": "S23",
+              "texto": "Nora abre la corrección con tu nombre. La salida que deja el pacto reservado queda cerrada."
+            },
+            {
+              "semana": "S24",
+              "texto": "La primera decisión y su rectificación quedan visibles como partes del recorrido."
+            }
+          ],
+          "condicion": {
+            "marca": "implicacion-propia"
+          },
+          "siBloqueada": "Se abre cuando una opción anterior deja una responsabilidad propia."
+        },
+        {
+          "id": "equipo",
+          "titulo": "Admitirlo ante tu equipo y sostener el acta de sala",
+          "beneficio": "Das una explicación directa a la brigada y conservas el turno o la reserva vigente.",
+          "costo": "El comité todavía decide con una versión incompleta sobre tu papel.",
+          "dialogo": {
+            "personaje": "Simón",
+            "linea": "Te escuché. Ahora me toca sentarme en una sala que sigue creyendo otra cosa."
+          },
+          "efectos": [
+            {
+              "semana": "S23",
+              "texto": "La brigada recuerda tu admisión. La presidencia conserva el acta que ya recibió."
+            },
+            {
+              "semana": "S24",
+              "texto": "Quien habló contigo deja una pregunta sobre qué reparación sigue pendiente."
+            }
+          ],
+          "condicion": {
+            "marca": "implicacion-propia"
+          },
+          "siBloqueada": "Se abre cuando una opción anterior deja una responsabilidad propia."
+        },
+        {
+          "id": "sostener",
+          "titulo": "Sostener la versión que ya llegó a la sala",
+          "beneficio": "Conservas la conducción o el turno provisional que obtuviste.",
+          "costo": "Las personas afectadas entregan sus propias aclaraciones sin acompañarte y el desacuerdo queda abierto.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "La versión que eliges entra así. Voy a adjuntar por separado a quienes pidieron responder por sus nombres."
+          },
+          "efectos": [
+            {
+              "semana": "S23",
+              "texto": "Quienes quedaron sin voz aparecen en declaraciones separadas."
+            },
+            {
+              "semana": "S24",
+              "texto": "El cuaderno conserva la ventaja conseguida y registra quién prefirió hablar por su cuenta."
+            }
+          ],
+          "condicion": {
+            "marca": "implicacion-propia"
+          },
+          "siBloqueada": "Se abre cuando una opción anterior deja una responsabilidad propia."
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "semana": "S23",
+      "titulo": "Las dos tardes",
+      "escena": "Las actas y la evidencia se proyectan en el Congreso. El equipo decide qué medida puede defender y quién debe quedar identificado.",
+      "recapitulacion": "Se pueden leer los cuatro finales como variantes. En la historia se conserva el acta firmada por la brigada.",
+      "opciones": [
+        {
+          "id": "rectificar",
+          "titulo": "Rectificar y abrir una tarde por sector",
+          "beneficio": "Empieza un piloto equilibrado y la corrección queda a la vista.",
+          "costo": "Se ponen en marcha dos grupos antes de terminar el cotejo. Requieren revisión y seguimiento.",
+          "dialogo": {
+            "personaje": "Vega",
+            "linea": "Leamos primero la corrección. Después me preguntan por qué autoricé la otra."
+          },
+          "efectos": [
+            {
+              "semana": "S24",
+              "texto": "Lía ve una invitación de su sector. Archivo guarda la primera lámina y la corrección juntas."
+            }
+          ],
+          "final": "Rectificación"
+        },
+        {
+          "id": "disenso",
+          "titulo": "Sostener las dos tardes con disenso registrado",
+          "beneficio": "Quienes dependen del programa mantienen por ahora sus dos tardes y se firma la objeción.",
+          "costo": "La recomendación sigue discutida y un registro pendiente impide cerrar la diferencia.",
+          "dialogo": {
+            "personaje": "Nora",
+            "linea": "Pongo las dos firmas. Quien abra el acta va a saber qué parte se comparte y cuál sigue discutida."
+          },
+          "efectos": [
+            {
+              "semana": "S24",
+              "texto": "Martín adjunta la observación pendiente. El desacuerdo conserva su firma y una fecha de revisión."
+            }
+          ],
+          "final": "Disenso registrado"
+        },
+        {
+          "id": "revision",
+          "titulo": "Abrir una tarde común y pedir revisión independiente",
+          "beneficio": "Otro equipo contrasta las fuentes y asume la verificación.",
+          "costo": "Una de las dos tardes queda en espera. Simón tendrá que contar qué cambia en su casa.",
+          "dialogo": {
+            "personaje": "Simón",
+            "linea": "Entiendo por qué pidieron otra revisión. Voy a ver cómo arreglamos el horario de esta semana."
+          },
+          "efectos": [
+            {
+              "semana": "S24",
+              "texto": "El equipo siguiente recibe el dato faltante y la población compara registros con una misma ventana."
+            }
+          ],
+          "final": "Revisión independiente"
+        },
+        {
+          "id": "archivar",
+          "titulo": "Garantizar las tardes y dejar el pacto en reserva",
+          "beneficio": "El programa sostiene dos tardes hasta el cierre del piloto y la presidencia acepta tu continuidad como interlocutor.",
+          "costo": "La corrección técnica se publica. El acta deja pendiente quién decidió quitarle la voz al equipo.",
+          "dialogo": {
+            "personaje": "Simón",
+            "linea": "Hoy pudo ir. Cuando pregunten quién entregó el turno, ¿qué les voy a decir?"
+          },
+          "efectos": [
+            {
+              "semana": "S24",
+              "texto": "El horario figura completo y el renglón de responsabilidad queda vacío. Quien mantuvo el pacto conserva su interlocución."
+            }
+          ],
+          "condicion": {
+            "todas": [
+              {
+                "decision": "declaraciones",
+                "opcion": "reserva"
+              },
+              {
+                "no": {
+                  "decision": "reparacion",
+                  "opcion": "rectificar"
+                }
+              }
+            ]
+          },
+          "siBloqueada": "Requiere el acuerdo reservado de S21. Una rectificación pública en S22 deja la responsabilidad asentada.",
+          "final": "Continuidad bajo reserva"
+        }
+      ]
+    }
+  ]
+}
+

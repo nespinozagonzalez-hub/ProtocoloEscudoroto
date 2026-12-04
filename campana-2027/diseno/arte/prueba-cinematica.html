@@ -61,7 +61,7 @@
     button.primary { background: var(--mint); border-color: var(--mint); color: #0c2929; }
     button.primary:hover:not(:disabled) { background: #a4eadf; }
     :focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
-    .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+    .choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
     .choices button { text-align: start; display: grid; gap: 4px; }
     .choices span { color: #e0eaeb; font-size: .91rem; font-weight: 450; line-height: 1.35; }
     .assistance { margin-top: 12px; border: 1px solid var(--line); border-radius: 7px; padding: 12px; }
@@ -70,7 +70,7 @@
     #hint { color: var(--muted); min-height: 1.55em; }
     details { margin-top: 13px; color: var(--muted); font-size: .92rem; }
     summary { cursor: pointer; min-height: 29px; }
-    @media (max-width: 620px) {
+    @media (max-width: 680px) {
       main { padding: 16px 12px 28px; }
       .scene { padding: 14px; }
       .choices { grid-template-columns: 1fr; }
@@ -95,18 +95,9 @@
         <h2 id="title" tabindex="-1"></h2>
         <p class="voice" id="voice"></p>
         <p class="note" id="note"></p>
-        <div class="choices" id="choices" hidden>
-          <button type="button" data-choice="sostener">
-            <strong>Sostener el pacto y registrar el reparo</strong>
-            <span>Se garantizan las dos tardes hasta el comité. La brigada interviene por escrito.</span>
-          </button>
-          <button type="button" data-choice="impugnar">
-            <strong>Impugnar el pacto y recuperar el turno</strong>
-            <span>La brigada habla primero. La garantía de las dos tardes queda en revisión.</span>
-          </button>
-        </div>
+        <div class="choices" id="choices" hidden></div>
         <div class="bar">
-          <button class="primary" type="button" id="next">Continuar</button>
+          <button class="primary" type="button" id="next" disabled>Continuar</button>
           <button type="button" id="help" hidden aria-expanded="false" aria-controls="assistance">Ayudas · 2 de 2</button>
           <button type="button" id="restart" hidden>Reiniciar prueba</button>
         </div>
@@ -123,6 +114,8 @@
       </div>
     </section>
   </main>
+  <script id="datos-decisiones" type="application/json"></script>
+  <script src="../decisiones-modelo.js"></script>
   <script>
     "use strict";
 
@@ -138,19 +131,10 @@
       voice: "Simón: Me ofrecieron asegurar las dos tardes. Dije que la sala podía partir sin nosotros.",
       note: "Lara le había confiado su tarjeta de intervención. Nora pide decidir qué quedará por escrito."
     };
-    const results = {
-      sostener: {
-        shot: 1, place: "S14 · Comité barrial", title: "Una objeción por escrito",
-        alt: "La sala del comité permanece iluminada detrás del vidrio.",
-        voice: "Nora: Se sostiene el horario. Leo ahora el reparo de la brigada.",
-        note: "La sesión la abre el comité. Lara recibe la tarjeta de vuelta cuando ya empezó la lectura."
-      },
-      impugnar: {
-        shot: 1, place: "S14 · Comité barrial", title: "El primer turno vuelve a la brigada",
-        alt: "La sala del comité espera detrás del vidrio.",
-        voice: "Lara: Voy a empezar por lo que vimos. Después quiero que dejemos claro lo que se está negociando.",
-        note: "La brigada habla primero. Simón espera el aviso sobre las dos tardes, que siguen en revisión."
-      }
+    const resultTitles = {
+      reparo: "Una objeción por escrito",
+      impugnar: "El primer turno vuelve a la brigada",
+      avalar: "Una silla detrás del vidrio"
     };
     const storm = {
       shot: 2, place: "S16 · Pasillo durante el temporal", title: "Ingreso 17",
@@ -166,18 +150,42 @@
     };
     const hints = {
       archivo: "El encargo de Simón era entregar la solicitud. Su acuerdo posterior dice que la sala abrirá sin la brigada a cambio de sostener las tardes.",
-      nora: "Nora: Anotar el reparo deja constancia y conserva la garantía temporal. Impugnar devuelve el turno y obliga a volver a discutir esa garantía."
+      nora: "Nora: El reparo deja constancia. Impugnar devuelve el turno. Avalar como si fuera unánime te abre una cita y deja fuera la objeción de Lara."
     };
 
     const byId = id => document.getElementById(id);
-    const choiceButtons = [...document.querySelectorAll("[data-choice]")];
     const hintButtons = [...document.querySelectorAll("[data-hint]")];
     const visitedHints = new Set();
     let step = 0;
-    let selected = "";
+    let selected;
 
     function getScene() {
-      return [opening, pact, results[selected], storm, envelope][step];
+      if (step !== 2) return [opening, pact, null, storm, envelope][step];
+      return {
+        shot: 1, place: "S14 · Comité barrial", title: resultTitles[selected.id],
+        alt: "La sala del comité se ve a través del vidrio.",
+        voice: selected.dialogo.personaje + " · " + selected.dialogo.linea,
+        note: selected.efectos.find(efecto => efecto.semana === "S14").texto
+      };
+    }
+
+    function armaOpciones(nodo) {
+      for (const opcion of nodo.opciones) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.choice = opcion.id;
+        const title = document.createElement("strong");
+        title.textContent = opcion.titulo;
+        const detail = document.createElement("span");
+        detail.textContent = opcion.beneficio + " " + opcion.costo;
+        button.append(title, detail);
+        button.addEventListener("click", () => {
+          selected = opcion;
+          step = 2;
+          render();
+        });
+        byId("choices").append(button);
+      }
     }
 
     function render(moveFocus = true) {
@@ -206,13 +214,6 @@
       step++;
       render();
     });
-    for (const button of choiceButtons) {
-      button.addEventListener("click", () => {
-        selected = button.dataset.choice;
-        step = 2;
-        render();
-      });
-    }
     byId("help").addEventListener("click", () => {
       const assistance = byId("assistance");
       assistance.hidden = !assistance.hidden;
@@ -229,7 +230,7 @@
     }
     byId("restart").addEventListener("click", () => {
       step = 0;
-      selected = "";
+      selected = undefined;
       visitedHints.clear();
       for (const button of hintButtons) button.disabled = false;
       byId("help").textContent = "Ayudas · 2 de 2";
@@ -237,6 +238,12 @@
       render();
     });
     render(false);
+    globalThis.LuminaDecisiones.cargar("../decisiones-temporada.json").then(datos => {
+      armaOpciones(datos.decisiones.find(nodo => nodo.id === "pacto"));
+      byId("next").disabled = false;
+    }).catch(() => {
+      byId("note").textContent = "No se pudo cargar el pacto. Abre la copia autónoma o sirve esta carpeta con sus archivos.";
+    });
   </script>
 </body>
 </html>

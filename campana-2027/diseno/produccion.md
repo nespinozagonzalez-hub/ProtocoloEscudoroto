@@ -110,6 +110,7 @@ Las actividades se reutilizan por tipo. El contenido de cada episodio aporta sus
 | **Datos científicos** | Un docente revisa coherencia, unidades, escalas, hipótesis plausibles y correspondencia entre dato, mecanismo y pauta. |
 | **Control por curso** | IV A e IV B pueden tener episodios distintos. Mover una semana conserva las evidencias e informa qué actividad queda activa. |
 | **Continuidad de la historia** | S13 compara la nota con el acuerdo de S06. S14 muestra el costo del pacto de S10. S16 conserva el fallecimiento antes de identificar a Lara y registra la compañía elegida. S19 y S21 guardan acuerdos distintos. S23 y S24 muestran cómo vuelven esas decisiones. |
+| **Árbol y reparación** | La atribución y el aval pueden abrir la omisión compartida de S14. Exponer la filiación cierra la reserva en S21. Rectificar en S22 cierra el cuarto desenlace y conserva los efectos anteriores. [Árbol y pruebas](arbol-decisiones.md) |
 | **Progresión y ayudas** | Con tres marcas se puede elegir una mejora. Cancelar ayudas conserva el uso. Reabrir la guardia mantiene el contador. Recuperar un expediente entrega una sola marca. |
 | **Accesibilidad** | Navegación completa con teclado y con toque, foco visible, texto ampliable, controles con nombre y transcripciones en secuencias. |
 | **Rendimiento** | Cargar sólo los recursos del inicio y del episodio abierto. Meta de hasta 1,5 MB en recursos iniciales, a revisar en tablets del colegio. |

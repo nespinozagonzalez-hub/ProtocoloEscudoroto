@@ -118,7 +118,13 @@ Se ve la presilla de tela verde petróleo con dos puntadas color cobre. El jugad
 >
 > **Lara:** Que quede por escrito qué puede salir y qué todavía estamos conversando.
 
-**Decisión persistente.** **Mantenerlo en el equipo** deja a salvo los matices y retrasa la llegada de sus preguntas al comité. **Permitir un extracto validado** hace llegar antes lo acordado sobre los horarios, que se anota palabra por palabra. El cuaderno conserva el acuerdo para S13.
+**Decisión persistente · El borrador.**
+
+- **Guardar el borrador con la brigada.** Se conservan los matices. Al comité llegan antes las conclusiones que ya circulaban.
+- **Autorizar un extracto literal.** Dos líneas revisadas llegan a tiempo. La sala leerá ese fragmento antes de oír el resto.
+- **Presentarlo como respaldo de toda la brigada.** El comité contesta de inmediato y ofrece responder una pregunta antes de la sesión. Lara ve su nombre junto a una conclusión que seguía abierta. «Te pedí que hicieras llegar la pregunta. Ahora están usando mi nombre como si ya hubiera contestado».
+
+El registro guarda el alcance de lo que autorizó la brigada o la atribución que hizo el jugador. Esa versión reaparece en S13.
 
 **Cierre.** Lía se lleva su recorrido marcado. Martín dejó en recepción una hoja con una casilla vacía para el Sur.
 
@@ -158,7 +164,7 @@ Se ve la presilla de tela verde petróleo con dos puntadas color cobre. El jugad
 >
 > **Simón:** Te guardo el turno.
 
-**En el caso.** El comité presenta la recomendación preliminar con el pie «Datos preparados por Violeta». El equipo elige exponer un desajuste temporal o un problema de registro. La sala pide una comparación más antes de cambiar el informe. Nora registra una intervención oral de la brigada para la siguiente discusión.
+**En el caso.** El comité presenta la recomendación preliminar con el pie «Datos preparados por Violeta». Si el jugador presentó el borrador como respaldo del equipo, la presidencia le contesta una pregunta antes de abrir la reunión. Lara oye a alguien agradecer que la brigada «ya esté de acuerdo». El equipo elige exponer un desajuste temporal o un problema de registro. La sala pide una comparación más antes de cambiar el informe. Nora registra una intervención oral de la brigada para la siguiente discusión.
 
 **Decisión.** Mostrar tiempos destaca la ventana de observación. Mostrar canales destaca qué personas quedaron fuera. Se prepara una solicitud distinta a Violeta con el criterio que el equipo quiere sostener.
 

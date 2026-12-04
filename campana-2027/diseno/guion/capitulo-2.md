@@ -42,10 +42,11 @@ La brigada por fin puede explicar qué hizo parecer prioritario al Norte. Al mis
 >
 > **Lara:** Entonces cuéntales ahora lo que pediste a cambio.
 
-**Decisión persistente.** **Sostener el pacto y registrar el reparo** garantiza las dos tardes hasta la siguiente sesión. La brigada presenta por escrito y el comité abre la discusión. **Impugnar el pacto y recuperar el turno** permite que la brigada exponga primero. La garantía temporal vuelve a quedar pendiente hasta que se revise el acuerdo. En ambos caminos se escribe que Simón cedió el turno por cuenta propia. La escucha de ayuda da los dos costos antes de elegir.
+**Decisión persistente · El pacto.** Ferrer puede escuchar al jugador a solas si la sala queda con un acta de acuerdo. Nora deja a la vista qué ocurre con las tardes, la objeción y el turno antes de que el jugador decida.
 
-- **Pacto sostenido.** Lara guarda su tarjeta. «Dale. Voy a escribir lo que pensaba decir. Quiero mi nombre en esa página».
-- **Pacto impugnado.** Simón vuelve a guardar el teléfono. «Voy a avisar que el horario quedó en revisión. Me toca decir por qué».
+- **Sostener el pacto y registrar el reparo.** Las dos tardes quedan garantizadas hasta la siguiente sesión. La brigada presenta por escrito. Lara guarda su tarjeta. «La voy a escribir completa. Al menos pon mi nombre al lado de la frase».
+- **Impugnar el pacto y recuperar el turno.** Lara recupera la palabra y el horario vuelve a discutirse. Simón guarda el teléfono. «Voy a avisarle a mi hermana que quedó pendiente. Me toca explicar cómo llegamos acá».
+- **Avalar el pacto como decisión de todos.** Las tardes quedan aseguradas y Ferrer te concede una reunión antes que a los demás. Lara y el equipo figuran respaldando la cesión. «Tú conseguiste una silla adentro. A mí me dejaste sentada en una versión que firmaste por los dos».
 
 **Cierre.** Camila recibe la explicación de la brigada. Lara deja una taza en la mesa de Simón y se lleva la suya. La consecuencia del pacto queda anotada para S14.
 
@@ -93,6 +94,7 @@ La brigada por fin puede explicar qué hizo parecer prioritario al Norte. Al mis
 
 - Si se eligió uso interno en S06, el cuaderno muestra la marca **En revisión · uso del equipo**.
 - Si se autorizó el extracto, se muestran el párrafo autorizado y la nota más amplia que Violeta remitió.
+- Si se presentó como respaldo de todos, se abre la respuesta favorable que el jugador ya recibió junto al nuevo uso del borrador. Violeta pregunta «Cuando pediste que la sala te contestara, ¿a quién le preguntaste si podía firmar por ustedes?».
 - Si falta acuerdo guardado, se presenta el estado **En revisión** de la nota y el encabezado que recibió el comité.
 
 > **Violeta, mensaje:** La sesión iba a empezar. Les mandé la nota para que pausaran la decisión.
@@ -111,7 +113,7 @@ La brigada por fin puede explicar qué hizo parecer prioritario al Norte. Al mis
 
 **Expediente** `comite-barrial` · **OA1** · **Decisión sobre la reparación con Violeta**
 
-**Apertura según S10.** Si se sostuvo el pacto, el comité abre leyendo la propuesta y Nora lee después el reparo escrito por la brigada. Si se impugnó, Lara presenta primero la revisión. Ferrer anuncia que la continuidad de ambas tardes se decide al cerrar esta sesión. Sin elección anterior, Nora presenta la tabla y ofrece un turno de preguntas.
+**Apertura según S10.** Con reparo, Ferrer abre y Nora lee la objeción de la brigada. Con impugnación, Lara presenta primero la revisión. Con aval, el comité cita un acuerdo unánime mientras Lara oye que su intervención se cambió por una cita privada del jugador. Ferrer anuncia que ambas tardes se deciden al cerrar la sesión. En la versión de recapitulación, Nora presenta la tabla y abre preguntas.
 
 > **Violeta:** Quería que miraran la tabla antes de cerrar la votación. Cuando pongo mi nombre junto al de ustedes, cambia quién parece estar hablando.
 >
@@ -119,13 +121,19 @@ La brigada por fin puede explicar qué hizo parecer prioritario al Norte. Al mis
 
 **En el caso.** El comité trabaja con datos ficticios sobre prevención, salud laboral u otro escenario del programa. La brigada propone una medida y descubre qué grupo podría quedar fuera por el horario o la forma de registro. Revisa la recomendación antes de defenderla.
 
-**Decisión persistente.** **Preparar la corrección juntas** invita a Violeta a escuchar el reparo y presentar con el equipo qué se atribuyó mal. **Dejar declaraciones separadas** conserva autoría y permite que ambas partes revisen su posición antes de volver a colaborar. En S20, Violeta entra a la sala en la primera ruta y remite su declaración firmada en la segunda.
+**Decisión persistente · Quién responde.**
+
+- **Corregir el acta con Violeta.** Se puede preguntar a quien produjo la tabla. El equipo expone sus propios acuerdos anteriores y ella asume su envío en la misma sala.
+- **Pedir declaraciones separadas.** Cada persona controla su versión. Las aclaraciones quedan por escrito y la conversación directa se posterga.
+- **Hacer que Violeta responda sola.** Está disponible si se atribuyó el borrador en S06 o se avaló el pacto en S10. El jugador presenta el envío de Violeta como el origen del problema y omite su intervención previa. Gana la conducción de la revisión. Violeta queda fuera de la sala en S20. Nora conserva también el tramo que se omitió.
 
 **Cierre.** El comité sostiene las dos tardes hasta el Congreso después de escuchar el alcance de los datos. Lara le pasa la tarjeta a Simón.
 
-> **Lara, si se sostuvo el pacto:** Leyeron la frase completa. La próxima quiero que me oigan a mí.
+> **Lara, si se registró el reparo:** Leyeron la frase completa. La próxima quiero que me oigan a mí.
 >
 > **Lara, si se impugnó o se recuperó el turno:** Alcancé a decirlo yo. La próxima quiero que me preguntes antes de ofrecer mi turno.
+>
+> **Lara, si se avaló:** Te citaron para que hablaras por los dos. Te dejo la tarjeta para que tengas que mirarla cuando entres.
 >
 > **Simón:** Sí. Te lo voy a devolver de verdad.
 

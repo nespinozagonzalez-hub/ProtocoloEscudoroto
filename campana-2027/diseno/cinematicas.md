@@ -10,7 +10,7 @@ La cámara de Lumina alterna cercanía y distancia. La cafetería y las tazas ti
 | --- | --- | --- |
 | [Plancha de cuatro fotogramas](arte/fotogramas-expedientes-cruzados.png) | Disponible como prueba visual | Cafetería, acuerdo al otro lado de un vidrio, pasillo en el temporal y presilla de Lara sobre un sobre. |
 | [Plancha de retratos de Lara, Simón y Ferrer](arte/retratos-lara-simon-ferrer.png) | Disponible como referencia de elenco | Fija siluetas y expresiones. Sirve de referencia para las exportaciones de retrato que usarán los diálogos. |
-| [Prueba animada](arte/prueba-cinematica.html) | Disponible como recorrido de muestra | Avance manual, fundidos, lectura del pacto, una ayuda de Archivo y dos consecuencias visibles. Al final usa el encuadre del sobre como avance de la escena del temporal. |
+| [Prueba animada](arte/prueba-cinematica.html) | Disponible como recorrido de muestra | Avance manual, fundidos, ayudas y tres salidas del pacto. Al final usa el encuadre del sobre como avance de la escena del temporal. |
 
 Las dos planchas son originales de este proyecto. El arte de café, vidrio, pasillo y sobre puede reutilizarse como encuadre base. El concepto del temporal mantiene al paciente tras el biombo y permite narrar la identificación mediante diálogo. Los médicos y personal del hospital quedan fuera de cuadro durante el traslado.
 
@@ -38,7 +38,7 @@ Las duraciones sirven para planificar la escena. El jugador avanza cada diálogo
 ### El pacto · S10
 
 1. Abrir con el vidrio y encuadrar a la brigada como quien llega tarde a una conversación importante. Mantener el texto del acuerdo fuera de la ilustración.
-2. Mostrar en una misma vista «Qué queda garantizado» y «Qué se cedió». Las dos opciones se leen sin depender del color.
+2. Mostrar en una misma vista «Qué queda garantizado» y «Qué se cedió». Las tres opciones se leen con su costo por escrito.
 3. Dejar que el jugador pida una ayuda o confirme qué quiere sostener. Al confirmar, mostrar una respuesta específica de Lara o Simón y guardar la consecuencia que vuelve en S14.
 4. Recordar el turno en el cuaderno. El caso de Camila sigue con su producto educativo.
 
@@ -46,7 +46,7 @@ Las duraciones sirven para planificar la escena. El jugador avanza cada diálogo
 
 1. En el pasillo, mostrar la lluvia y la marca **Ingreso 17 · Identificación pendiente**. Las sombras pasan detrás del biombo. Usar un fundido a ámbar, sin parpadeos rápidos.
 2. Dejar un corte de tiempo con el reloj. El personal a cargo confirma el fallecimiento en texto. La identidad sigue pendiente para la brigada.
-3. Dar al jugador una decisión de compañía. En ambos caminos se percibe el espacio detrás de las puertas y la espera de los demás.
+3. Dar al jugador una decisión de compañía o de presión pública. En cada camino se percibe la espera. La identidad todavía está pendiente.
 4. Silenciar el ambiente de forma gradual. Mostrar la presilla en el sobre y dejar que Nora confirme el nombre. Mantener la tarjeta visible hasta que el jugador avance.
 5. Cerrar en la silla. Servir el mismo orden, fallecimiento y luego identidad, en la transcripción o recapitulación. La escena viene después de guardar el expediente de Lucas.
 

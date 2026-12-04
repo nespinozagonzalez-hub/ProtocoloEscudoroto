@@ -46,7 +46,8 @@ tarjetas-hallazgo,Interfaz,"Tiempo, denominador, contexto y herramienta",4,Por p
 forja-ui,Interfaz,"Forja, credencial y primera habilidad",1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/perfiles.js,Seis retratos por seis colores y primera habilidad en perfiles de ambas secciones
 progresion-rpg,Mecánica,Marcas y rangos de habilidad,1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/progresion.js,Cuatro hitos de mejora y una sola marca por expediente
 ayudas-rpg,Mecánica,Ayudas y ventajas de guardia,1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/ayudas.js,Dos usos al abrir una guardia formativa con contador persistente y orientación común
-decisiones-rpg,Mecánica,Siete decisiones de temporada,7,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/decisiones/,Cada elección conserva un efecto definido y puede recuperarse con diálogo neutral
+decisiones-rpg,Mecánica,Ocho decisiones de temporada,8,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/decisiones/,Cada elección conserva un efecto y la rama reservada tiene condiciones verificables
+explorador-temporada,Prueba visual,Árbol interactivo de decisiones,1,Disponible,Esencial,Base,campana-2027/diseno/arbol-interactivo.html,Recorre los cuatro finales y explica las condiciones de las ramas
 cuaderno-ui,Interfaz,"Cuaderno, glosario y exportación",1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/cuaderno.js,Conserva la hipótesis inicial y la revisada y descarga la evidencia
 cronologia-ui,Actividad interactiva,Cronología de eventos en modo digital e impreso,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/js/actividades/cronologia.js,"Ordenable con botones, teclado y alternativa impresa"
 comparador-ui,Actividad interactiva,Comparación de tablas y registros,1,Por producir,Esencial,Corte jugable,campana-2027/juego/js/actividades/comparacion.js,"Muestra títulos, unidades y datos comparables"
@@ -55,7 +56,7 @@ comite-ui,Actividad interactiva,Decisión justificada en comité,1,Por producir,
 secuencia-ingreso,Secuencia,S01 · Te guardé la silla,1,Por producir,Esencial,Corte jugable,campana-2027/juego/datos/secuencias/ingreso.json,Tres planos con credencial y dos puntadas de la presilla
 secuencia-turno,Secuencia,S08 · Tengo algo que decir,1,Por producir,Esencial,Capítulo 1,campana-2027/juego/datos/secuencias/turno-reservado.json,Lara ensaya su intervención y Simón recibe la tarjeta
 secuencia-vigilancia,Secuencia,S09 · Cambio de escala,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/vigilancia.json,"Tres viñetas reutilizables, hasta 45 s, transcripción y botón Saltar"
-secuencia-pacto,Secuencia,S10 · El pacto,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/pacto-simon.json,Vidrio y acuerdo con dos decisiones y consecuencias distintas
+secuencia-pacto,Secuencia,S10 · El pacto,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/pacto-simon.json,Vidrio y acuerdo con tres decisiones y consecuencias distintas
 secuencia-borrador,Secuencia,S13 · Posición de la brigada,1,Por producir,Esencial,Capítulo 2,campana-2027/juego/datos/secuencias/borrador-violeta.json,El acuerdo de S06 cambia el documento que se contrasta
 secuencia-congreso,Secuencia,S15 · Convocatoria,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/congreso.json,"Tres viñetas reutilizables, hasta 45 s, transcripción y botón Saltar"
 secuencia-temporal,Secuencia,S16 · Noche del temporal,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/noche-temporal.json,Se confirma el fallecimiento primero y la identidad de Lara después
@@ -63,13 +64,13 @@ secuencia-firma,Secuencia,S17 · La autorización,1,Por producir,Esencial,Capít
 secuencia-carta,Secuencia,S19 · La carta,1,Por producir,Esencial,Capítulo 3,campana-2027/juego/datos/secuencias/carta-lara.json,Revelación de Vega y decisión sobre el fragmento autorizado de Lara
 secuencia-tecnologia,Secuencia,S20 · Evaluar tecnología,1,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/secuencias/tecnologia.json,"Tres viñetas reutilizables, hasta 45 s, transcripción y botón Saltar"
 secuencia-ferrer,Secuencia,S21 · La credencial de voto,1,Por producir,Esencial,Capítulo 4,campana-2027/juego/datos/secuencias/credencial-ferrer.json,Paternidad y retiro del voto antes de elegir el formato de testimonio
-secuencia-cierre,Secuencia,S23 · El último turno,1,Por producir,Esencial,Cierre de agosto,campana-2027/juego/datos/secuencias/cierre.json,Tres actas y despeje de voz y carta según el recorrido
+secuencia-cierre,Secuencia,S23 · El último turno,1,Por producir,Esencial,Cierre de agosto,campana-2027/juego/datos/secuencias/cierre.json,Cuatro actas con acceso al final reservado según el recorrido
 objeto-presilla,Objeto,Presilla verde de Lara,1,Por adaptar,Esencial,Capítulo 1,campana-2027/juego/recursos/arte/objetos/presilla-lara.webp,Dos puntadas cobre reconocibles en credencial y sobre
 objeto-sobre,Objeto,Sobre del Congreso,1,Por adaptar,Esencial,Capítulo 3,campana-2027/juego/recursos/arte/objetos/sobre-lara.webp,Rótulo y fragmento autorizado se renderizan en texto
 objeto-turno,Objeto,Tarjeta de turno y credencial de voto,2,Por producir,Esencial,Capítulo 2,campana-2027/juego/recursos/arte/objetos/,Siluetas distinguibles y texto por separado
 arte-fotogramas,Prueba visual,Plancha de cafetería pacto temporal y presilla,1,Disponible,Esencial,Base,campana-2027/diseno/arte/fotogramas-expedientes-cruzados.png,Cuatro encuadres con continuidad de paleta y objetos
 arte-elenco,Prueba visual,Plancha de Lara Simón y Ferrer,1,Disponible,Esencial,Base,campana-2027/diseno/arte/retratos-lara-simon-ferrer.png,Tres siluetas de personajes para los retratos definitivos
-prueba-cinematica,Prueba visual,Recorrido con el pacto de Simón,1,Disponible,Esencial,Base,campana-2027/diseno/arte/prueba-cinematica.html,Avance con teclado ayuda opcional y dos consecuencias visibles
+prueba-cinematica,Prueba visual,Recorrido con el pacto de Simón,1,Disponible,Esencial,Base,campana-2027/diseno/arte/prueba-cinematica.html,Avance con teclado ayuda opcional y tres consecuencias visibles
 audio-interfaz,Audio,"Acceso, revelación, registro y aviso",4,Por producir,Ampliación,Capítulo 4,campana-2027/juego/recursos/audio/interfaz/,Evento identificable con texto y control de sonido
 audio-ambiente,Audio,Ambiente del hospital y del auditorio,2,Por producir,Ampliación,Capítulo 4,campana-2027/juego/recursos/audio/ambiente/,Bucle suave y reproducción opcional
 episodios-piloto,Paquete semanal troncal,S01 y S02,2,Por producir,Esencial,Corte jugable,campana-2027/juego/datos/episodios/,"Guion, teoría, datos, evidencia, retroalimentación y versión corta por semana"
