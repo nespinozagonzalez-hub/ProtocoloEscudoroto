@@ -1,95 +1,68 @@
 # Biblia de temporada · Expedientes cruzados
 
-Hospital Lumina recibe a una brigada escolar justo cuando debe decidir dónde abrir dos tardes de seguimiento comunitario. El **Informe 07** recomienda concentrarlas en el sector Norte. La Dra. Vega les encarga revisar la evidencia antes del Congreso Clínico. Al principio, la brigada cree que está revisando los expedientes de otros. En mayo descubre que alguien ya está hablando en su nombre. Antes del receso de invierno averigua quién autorizó el informe y qué estaba tratando de proteger.
+En Hospital Lumina hay una silla que Lara siempre deja libre para alguien de la brigada. Al principio es un gesto entre amigos. Después, Simón entrega en una negociación el turno en que Lara iba a hablar. Semanas más tarde, una persona llega al hospital durante un temporal sin que el equipo de estudiantes pueda reconocerla. La noticia de su muerte llega antes que el nombre.
 
-> **Dra. Vega, primer turno.** «Si encuentras algo que contradice el informe, tráemelo. Aunque lleve mi firma».
+Esa historia ocurre mientras el curso revisa el **Informe 07**, que recomienda dónde concentrar dos tardes de seguimiento comunitario. Los expedientes de Rosa, Mateo, Lía, Martín y los pacientes de Escudo Roto enseñan a leer lo que está en discusión. En los descansos, pasillos y reuniones avanza la vida de quienes trabajan en el hospital. En el Congreso, la brigada decide qué defender, a quién invitar a que responda por sus decisiones y cómo recordar a quien ya no está en la sala.
 
-## Guiones y referencias
-
-| Capítulo | Semanas | Guion |
+| Capítulo | Semanas | Cambio que deja |
 | --- | --- | --- |
-| **1 · La hoja que falta** | S01–S08 · Marzo y abril | [Guion completo](guion/capitulo-1.md) |
-| **2 · En nombre de la brigada** | S09–S14 · Abril a junio | [Guion completo](guion/capitulo-2.md) |
-| **3 · La firma** | S15–S19 · Junio y julio | [Guion completo](guion/capitulo-3.md) |
-| **4 · Lo que queda por escrito** | S20–S24 · Julio y agosto | [Guion completo](guion/capitulo-4.md) |
+| [**1 · La hoja que falta**](guion/capitulo-1.md) | S01–S08 · Marzo y abril | Nace la amistad con Lara y Simón. La brigada consigue un turno para exponer su revisión y se compromete a cuidar lo que comparte. |
+| [**2 · En nombre de la brigada**](guion/capitulo-2.md) | S09–S14 · Abril a junio | Simón cede el turno en un pacto que cree que puede proteger las tardes. Violeta usa un borrador para frenar la votación. Dos rupturas distintas obligan a elegir a quién volver a escuchar. |
+| [**3 · La silla vacía**](guion/capitulo-3.md) | S15–S19 · Junio y julio | El temporal abre una noche de acción breve. La brigada reconoce a Lara después de su muerte. También descubre quién autorizó el informe y que Vega es madre de Lara. |
+| [**4 · Lo que queda por escrito**](guion/capitulo-4.md) | S20–S24 · Julio y agosto | Esteban revela su paternidad y se aparta de la resolución. El equipo decide la forma del testimonio, el destino del Informe 07 y cómo conservar el recuerdo de Lara. |
 
-[Referencias de series y ficción interactiva](referencias-narrativas.md) · [Ruta académica y evidencias](../ruta-semanal.md) · [Documento maestro del juego](README.md)
+[Árbol de decisiones, ayudas y ventajas](sistema-rpg.md) · [Guion técnico de cinemáticas y arte](cinematicas.md) · [Referencias narrativas](referencias-narrativas.md) · [Ruta académica](../ruta-semanal.md)
 
-## Qué está en juego
+## Dos historias que se cruzan
 
-El programa contacta a pacientes que deben retomar un control y les ofrece citas en dos tardes de seguimiento. Vega defiende la continuidad de ese espacio. El comité quiere la recomendación antes de asignar las dos tardes. El expediente colectivo está incompleto y los barrios se registraron de maneras distintas. **Si el informe queda como está, una comunidad podría esperar más sólo porque su presencia está peor registrada.**
-
-La otra decisión es quién puede hablar por la brigada. Violeta, su aliada, usa un borrador del equipo para frenar una votación adelantada. Vega, su mentora, lleva meses sosteniendo que todo informe debe declarar sus límites. Cuando se abre el archivo, el grupo descubre que ella autorizó presentar una lámina que dejaba fuera una advertencia central.
-
-## Lo que ocurrió antes del ingreso
-
-1. Violeta preparó una tabla de atenciones anotadas en dos sectores. Su versión de trabajo incluía una nota de alcance. Había seguimientos repetidos y grupos observados de tamaños distintos.
-2. El comité pidió una lámina breve antes de decidir dónde concentrar dos tardes del programa. Vega autorizó circular la tabla y la recomendación provisional con la nota de alcance fuera de la lámina. Esperaba retener las horas y aclarar el dato después.
-3. La versión que circuló quedó archivada como parte del Informe 07. La tabla original, la nota técnica y el acta que autorizó su circulación quedaron en Archivo. El nombre de Violeta quedó visible como responsable de la tabla.
-4. Al entrar la brigada, Vega conserva una última oportunidad de llevar una corrección al Congreso. Dice que quiere que se ponga a prueba el informe y se reserva su papel en la primera decisión.
-
-Durante S13, **Violeta envía una nota de trabajo bajo el encabezado «Posición de la brigada»**. Quiere que el comité pause la decisión. La nota contiene una pregunta todavía en revisión y el equipo había acordado cómo validar cualquier resumen. La escena hace visible el límite que cruzó. En S17 queda probada la autorización de Vega y en S19 ella explica su motivo. La brigada decide cómo llevar ambas responsabilidades al cierre.
-
-## Personajes, lealtades y voces
-
-| Personaje | Qué quiere | Cómo habla y cómo cambia |
-| --- | --- | --- |
-| **Dra. Vega** | Sostener las tardes de seguimiento y formar una brigada capaz de defender evidencia. | Hace preguntas cortas y habla con verbos directos. Pasa de proteger la decisión a responder por ella. Reconoce su firma antes de ofrecer reparación. |
-| **Violeta** | Evitar una asignación basada en registros que se compararon mal. | Corrige palabras concretas y usa humor seco. Confunde tener razón sobre una tabla con poder representar al equipo. Aprende a declarar desde qué rol habla. |
-| **Nora Leiva, Archivo** | Dejar un rastro verificable de qué documento leyó cada persona. | Sus intervenciones son breves, casi siempre por aviso escrito. Usa fechas, versiones y nombres de campos. Su imagen es la firma de Archivo y la ficha de documento. |
-| **La brigada** | Resolver los casos y decidir qué cuenta como una posición propia. | El alias aparece en el saludo y en la credencial. El jugador elige cómo preguntar, contrastar y comunicar. Su postura queda en el cuaderno. |
-| **Rosa, Mateo, Lía y Martín** | Entender experiencias que quedaron simplificadas al registrarlas. | Cada uno conoce algo de su propia historia que el informe deja fuera. Sus detalles de tiempo, trabajo y acceso se recuperan cuando cambia la escala. |
-| **Camila, Valentina, Don Raúl, Bruno y Paciente X** | Recibir explicaciones que respeten lo que se sabe de su expediente. | Hacen visible el costo de una conclusión prematura. Los cinco expedientes se cruzan en la guardia existente de Escudo Roto. |
-| **Inés, Lucas, Amalia y Julia** | Entender una diferencia biológica y el grado de certeza con que puede explicarse. | Preguntan de vuelta al equipo. Julia lleva esa exigencia al desenlace al pedir una frase que pueda repetir con sus propias palabras. |
-
-El comité aparece en actas, avisos y una voz de sala. Los seis avatares comparten los mismos eventos y pueden expresar cualquiera de las posturas disponibles. El arco personal depende de lo que elija la brigada.
-
-## Pistas que cambian de significado
-
-| Siembra | Qué parece al principio | Cuándo cobra sentido |
-| --- | --- | --- |
-| S01 · «Página 2 de 3» y un borde que dice **Alcance** | Un formato incompleto de la presentación. | S11 devuelve la nota técnica completa. S17 muestra qué versión autorizó Vega. |
-| S02 · Rosa dice que figura dos veces | Un seguimiento dentro de un caso de metabolismo. | S09 distingue atenciones de personas registradas. |
-| S03 · Dos observaciones en momentos distintos | Un detalle del turno de Mateo. | S06 y S09 exigen fijar la ventana antes de comparar. |
-| S06 y S07 · Horarios y formas diferentes de acceder al seguimiento | Particularidades de Lía y Martín. | S14 muestra las consecuencias de asignar recursos según el volumen registrado. |
-| S08 · La lámina aprobada dice «datos preparados por Violeta» | La analista parece responsable de todo el documento. | S11 separa autoría de la tabla y autorización de circulación. S17 revela la segunda firma. |
-| S10 · Se acuerda un margen de uso para el borrador | Una formalidad entre personas que confían. | S13 el comité presenta una nota de trabajo como si expresara una posición acordada. |
-| S15 · Dos modelos sirven para explicar parte del mismo caso | La brigada necesita buscar un contraste. | S22 exige que cada equipo muestre qué dato podría cambiar su explicación. |
-| S19 · Julia pide una frase que pueda usar al salir | Una pregunta sobre tamizaje. | S23 pide explicar la conclusión y su límite en lenguaje comprensible. |
-
-Los cuatro hallazgos del cuaderno siguen el trabajo del curso. **Tiempo y comparación** en S05, **denominador** en S09, **contexto** en S17 y **límites de la herramienta** en S21. Los turnos de reserva practican o recapitulan. Cada revelación central se presenta en una semana troncal.
-
-## Decisiones con consecuencias
-
-Las elecciones del caso cambian el dato que se abre primero, la retroalimentación o la hipótesis que vuelve a verse. Hay además cuatro decisiones que modifican escenas de la temporada.
-
-| Momento | Elección | Consecuencia que se ve en pantalla |
-| --- | --- | --- |
-| **S10 · Uso del borrador** | **Interno** o **resumen autorizado**. | S13 muestra qué se había acordado. Con la segunda opción aparece la comparación entre el resumen validado y la nota que circuló. |
-| **S14 · Respuesta a Violeta** | **Conversación conjunta** o **declaraciones por separado**. | En S20 Violeta participa en la reunión o envía su aclaración firmada. El comité recibe las dos conclusiones con sus autorías en ambos recorridos. |
-| **S19 · Respuesta a Vega** | **Declaración conjunta** o **audiencia separada**. | S22 ensaya quién habla primero. En S23 Vega reconoce su responsabilidad en la sala o su declaración abre el acta. La brigada conserva su propia voz. |
-| **S23 · Cómo cerrar el informe** | **Rectificación**, **disenso registrado** o **revisión independiente**. | Cambian la medida interina, el texto del acta y el mensaje que llega al cuaderno. |
-
-Cuando un turno se recupera más tarde, el expediente muestra la escena troncal con el resumen de lo ocurrido. Una elección anterior sin registro usa diálogo neutral y ofrece acción en la escena actual. El cuaderno guarda el acuerdo y la consecuencia, junto con la evidencia académica correspondiente. Cada ruta presenta la tabla original, la nota de alcance y la firma de la autorización.
-
-### Tres cierres
-
-| Cierre | Decisión del comité y última imagen |
+| Historia de los casos | Historia de las personas |
 | --- | --- |
-| **Rectificación** | Se adjunta la corrección al Informe 07 y se asigna una tarde piloto a cada sector durante el siguiente período de observación. El archivo muestra la lámina original junto a su corrección. |
-| **Disenso registrado** | Las dos tardes continúan durante un período provisional. El acta distingue la propuesta del comité y la posición de la brigada sobre qué debe verificarse antes de concentrarlas. El cuaderno conserva ambas firmas en renglones distintos. |
-| **Revisión independiente** | Se mantiene una tarde abierta a ambos sectores y se reserva la segunda mientras Archivo coordina el contraste de registros. La brigada deja al siguiente equipo una pregunta verificable, un dato que falta y un criterio de comparación. |
+| El informe mezcla atenciones repetidas y poblaciones observadas de distinto tamaño. Corregirlo requiere reconocer tiempos, denominadores, condiciones de comparación y límites de una herramienta. | Lara quiere hablar por el trabajo que hizo. Simón quiere que el programa siga existiendo porque alguien de su casa depende de él. Violeta teme que la decisión salga antes de que se contraste la tabla. |
+| Algunos expedientes prueban que una observación distinta cambia la primera hipótesis. Las evaluaciones usan ese razonamiento. | Los personajes se sientan juntos, discuten promesas, pierden una voz y se preguntan si pueden volver a trabajar juntos. Varias de esas escenas empiezan con una conversación cotidiana, un gesto o una espera. |
+| La defensa final distingue qué se sabe, qué se propone y qué falta verificar. | La brigada decide si quiere una corrección conjunta, declaraciones separadas y un recuerdo compartido o reservado. |
 
-La verdad del expediente es común. Lo que el jugador elige es quién lo acompaña, cómo se atribuye la responsabilidad y qué acción interina puede defender. Las fichas, pruebas, bitácora de Escudo Roto y Congreso se evalúan con sus pautas. Las escenas de relación quedan en el recorrido narrativo.
+Una escena de amistad puede existir por sí sola. Lara arregla una presilla, comparte una taza y pide que le guarden una silla. Esos momentos construyen su lugar en el equipo. En S16 el caso familiar de Lucas y la noticia del temporal tienen cierres separados. La identidad de Lara se confirma a la brigada después del fallecimiento, con la presilla de dos puntadas como reconocimiento y la confirmación de Nora como respaldo. La cámara se queda en la silla, el sobre y quienes esperan. El texto de recapitulación permite continuar desde ahí.
 
-## Ritmo de novela RPG en aula
+## Elenco y lealtades
 
-| Momento | Uso en la semana |
-| --- | --- |
-| **Apertura** | Una escena de hasta dos minutos plantea una situación concreta y deja una pregunta. Después se trabaja el contenido que hará falta en el caso. |
-| **Durante el caso** | Una llegada, objeción, llamada de Archivo o cambio de versión interrumpe la primera interpretación. El jugador toma una decisión después de consultar evidencia. |
-| **Cierre** | Se completa la ficha o bitácora y aparece una imagen, mensaje o frase que cobra sentido esa misma semana o abre la siguiente. |
-| **Recapitulación** | El cuaderno ofrece tres datos y un conflicto pendiente. Una ausencia puede recuperarse en clase con esa síntesis. |
+| Personaje | Qué quiere | Qué arriesga |
+| --- | --- | --- |
+| **Lara Mella**, pasante adulta | Que su trabajo y su voz tengan un lugar propio en el hospital. Usa el apellido de la familia que la crió y guarda la filiación en su círculo personal. | Puede perder su turno para hablar. Deja un fragmento que autoriza compartir con el equipo para que su trabajo pueda ser reconocido. |
+| **Simón Salgado**, pasante adulto | Que se sostengan las tardes de seguimiento. Una hermana suya sólo puede llegar a una de ellas. También quiere que la brigada confíe en él. | Usa el turno del equipo como moneda sin consultarlo. Repararlo implica devolver voz y sostener el costo de que lo contradigan en sala. |
+| **Dra. Elena Vega** | Mantener el programa y respetar que Lara tenga una trayectoria propia. | Autorizó la lámina abreviada dejando la advertencia fuera. En S19 revela que es madre de Lara y asume su propia firma por separado. |
+| **Esteban Ferrer**, enlace del comité | Sacar adelante un acuerdo de continuidad y cumplir con que Lara pueda presentarse por su trabajo. | Negoció con Simón desde una posición de autoridad. En S21 revela que es padre de Lara y ofrece dejar el voto y declarar por su cuenta. |
+| **Violeta**, vigilancia | Que los barrios se comparen con una base defendible y que se pause una decisión apresurada. | Usa una nota de trabajo como si ya representara al equipo. Lo que haga después depende de cómo la brigada quiera corregir el acta. |
+| **Nora Leiva**, Archivo | Cuidar la procedencia de los documentos y dejar que las personas decidan qué se firma en su nombre. | Puede quedarse sola sosteniendo una advertencia. Aparece por mensajes de Archivo y en el pasillo. |
+| **La brigada** | Investigar, sostener su voz y decidir cuánto está dispuesta a compartir para defender a los demás. | Puede perder una garantía temporal, una intervención oral, una relación de confianza o parte de la cercanía de una despedida. |
 
-Las cinco secuencias de transición se usan en S01, S09, S15, S20 y S23. Se montan con escenarios, retratos, documentos y diálogo de los guiones. El resto funciona con planos quietos, mensajes de Archivo y cambios de expresión o foco en la interfaz. En S13 el giro aparece al regreso de Escudo Roto al cuaderno. S23 contiene el final completo y S24 lo deja disponible para recuperar o comentar. [Plan de producción](produccion.md)
+Los protagonistas de los expedientes mantienen su historia propia. Lara, Simón y Ferrer se suman al elenco de la novela. Vega y Violeta conservan sus papeles en el diseño anterior. **Ingreso 17** identifica a la persona trasladada durante el temporal en la trama. **Paciente X** sigue siendo un personaje de la guardia de Escudo Roto.
+
+## Qué pasó y cuándo se sabe
+
+| Hecho del mundo | Siembra anterior | Revelación y efecto |
+| --- | --- | --- |
+| La presentación del Informe 07 perdió la advertencia de alcance. | S01 muestra «Página 2 de 3». S02 deja dos atenciones de Rosa. S03 y S06 muestran ventanas distintas. | S09 demuestra el problema del recuento. S11 devuelve la nota técnica. |
+| Simón entregó el turno oral en un acuerdo provisional para sostener dos tardes. | S03 menciona el horario de su hermana. S07 Ferrer explica la presión por las tardes. S08 Lara ensaya qué quería decir en ese turno. | S10 muestra el pacto y ofrece ratificarlo con reparo o impugnarlo. La respuesta se ve en S14. |
+| Violeta presentó una nota en revisión como posición acordada de la brigada. | S06 se escribe cuánto se permite compartir. S11 el comité adelanta su decisión. | S13 se lee la convocatoria junto al acuerdo previo. S14 decide cómo reparar la representación del equipo. |
+| Lara es la persona del ingreso sin identificar durante el temporal. | S01 fija la presilla de dos puntadas y la silla. S05 y S15 la muestran viva, con asuntos propios. | S16 el personal comunica el fallecimiento. Nora confirma el nombre después y el objeto hace visible de quién se trata. La muerte es común a las rutas. |
+| Vega autorizó distribuir la lámina abreviada. | S01 ofrece revisar incluso una firma propia. S08 el comité presenta la tabla preparada por Violeta. S11 distingue autoría de autorización. | S17 la copia y el original dejan constancia de qué circuló. La corrección se sostiene con evidencias comunes. |
+| Vega y Ferrer son los padres de Lara. | Vega le sirve el té preparado como a ella le gusta en S05. Ferrer reconoce la presilla en S07. Lara usa Mella para firmar el trabajo en S15. | Vega lo cuenta en S19. Ferrer confirma su relación en S21 y se aparta de la resolución. El fragmento de la carta que se puede compartir se limita a lo que Lara autorizó. |
+
+El hospital está bajo presión desde antes del ingreso. La muerte de Lara ocurre durante la secuencia del temporal. El pacto del turno, el uso de la nota de trabajo y el curso de la atención son líneas distintas. Las coincidencias y decisiones hacen que los personajes se crucen en el hospital. El fallecimiento nunca se contabiliza como éxito, error o recurso del jugador.
+
+## Tres formas de cerrar
+
+La sala ve la tabla original, la advertencia recuperada y las responsabilidades registradas. La decisión del jugador cambia qué se hará mientras la información se vuelve a comprobar.
+
+- **Rectificación.** Una tarde piloto por sector y una corrección visible del Informe 07. Se actúa ya, con un plazo acotado de revisión.
+- **Disenso registrado.** Se mantienen las dos tardes durante un período provisional y se agregan las dos posiciones al acta. Conserva continuidad mientras la recomendación sigue discutida.
+- **Revisión independiente.** Se abre una tarde para ambos sectores y se reserva la otra mientras Archivo compara registros. Tarda más en recuperar las dos tardes y coloca la revisión en otras manos.
+
+Las elecciones previas deciden si Violeta entra a la sala, si Vega y Ferrer declaran frente a la brigada, quién ocupa la silla de quien va a hablar y si el recuerdo de Lara queda en un sobre o se comparte con las palabras que ella autorizó. El capítulo final muestra el costo de la salida elegida. El cierre completo se alcanza en S23. S24 recupera cualquier escena final y admite una conversación breve sobre el portafolio.
+
+## Ritmo de la novela
+
+Cada expediente troncal tiene una apertura, una escena en el caso, una decisión, un cierre y una evidencia. Las escenas de relación aparecen también en el descanso o el cambio de turno. Las decisiones de curso se registran en el cuaderno y los puntos de mejora aparecen por guardias cerradas. Las preguntas con nota siguen los instrumentos de la ruta académica.
+
+La mayoría de las escenas duran entre 20 y 45 segundos al ritmo sugerido. Los momentos de S10, S16, S19, S21 y S23 pueden leer entre 45 y 90 segundos con pausas para elegir. Cada escena tiene replay en el cuaderno, transcripción y un resumen accesible. El movimiento es breve y se puede reducir. Las recuperaciones S04, S12, S18 y S24 permiten retomar, con los giros centrales disponibles en semanas troncales.
 

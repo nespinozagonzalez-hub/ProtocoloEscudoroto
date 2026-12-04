@@ -24,7 +24,7 @@ Las ventanas son propuestas de producción. La preparación de los capítulos pu
 | 2 | Aprobar hoja de estilo y un retrato de muestra | Mapa y referencias de arte | Tarjeta, uniforme, paleta, fragmento de recepción y encuadre común. |
 | 3 | Producir la tanda de seis avatares y los recursos del primer recorrido | Hoja de estilo | Seis maestros y exportaciones, Vega, Rosa, emblema, mapa y dos escenarios. |
 | 4 | Escribir y validar S01 y S02 | Ficha modelo y ruta semanal | Guiones, datos ficticios, pistas, retroalimentación, evidencia C1 y formatos completos y breves. |
-| 5 | Implementar forja, pantalla inicial y expediente | Mapa, retratos y datos de S01 | Perfil editable, apertura de episodio y primer registro del cuaderno. |
+| 5 | Implementar forja, pantalla inicial y expediente | Mapa, retratos y datos de S01 | Perfil editable con una habilidad inicial, apertura de episodio y primer registro del cuaderno. |
 | 6 | Construir comparación de datos y guardado | Flujo de expediente y S02 | Una hipótesis que se conserva, un giro y una evidencia recuperable tras recargar. |
 | 7 | Probar el primer recorrido con dos sesiones y una recuperación | Forja y S01–S02 integrados | Resultados de pruebas, incidencias priorizadas y versión estable. |
 | 8 | Completar el primer capítulo y armar los siguientes por tandas | Recorrido estable y ficha revisada | Casos, actividades flexibles y pautas entregados por capítulo. |
@@ -62,7 +62,7 @@ La campaña se propone como sitio estático HTML, CSS y JavaScript con rutas rel
 
 El identificador del episodio corresponde a su nombre de producción, por ejemplo `rosa-energia`. La fecha de aula se asigna aparte. Cada alumno tiene un identificador local, alias, curso, retrato, color, expediente activo y registros del cuaderno. El respaldo JSON lleva una versión y conserva los mismos identificadores. La evidencia para el profesor se puede exportar en un formato legible aparte del respaldo.
 
-Se guarda tras confirmar la forja, escribir o cambiar una hipótesis, abrir un hallazgo y dejar lista una evidencia. Al retomar, se recuperan los datos guardados y se comprueba que el episodio siga disponible. El valor de progreso se reconstruye a partir de las evidencias del perfil. Un ajuste de agenda cambia la navegación y el siguiente paso del curso.
+Se guarda tras confirmar la forja, una ayuda, un acuerdo de la temporada o una evidencia. Al retomar, se recupera el contador de ayudas por episodio y se cargan las decisiones con el código de escena. Los rangos se calculan desde las guardias troncales cerradas, con un máximo de una marca por expediente. Un ajuste de agenda cambia la navegación y el siguiente paso del curso. [Criterios del sistema RPG](sistema-rpg.md)
 
 ### Publicación docente por curso
 
@@ -109,7 +109,8 @@ Las actividades se reutilizan por tipo. El contenido de cada episodio aporta sus
 | **Guardado y retorno** | Recargar durante el caso conserva el último punto registrado. Se exporta un respaldo y se restaura en otro perfil de prueba. |
 | **Datos científicos** | Un docente revisa coherencia, unidades, escalas, hipótesis plausibles y correspondencia entre dato, mecanismo y pauta. |
 | **Control por curso** | IV A e IV B pueden tener episodios distintos. Mover una semana conserva las evidencias e informa qué actividad queda activa. |
-| **Continuidad de la historia** | S13 distingue los dos acuerdos de S10 y el retorno sin decisión registrada. En S20 y S22 se prueban las dos posturas previas. Los tres cierres de S23 muestran su acta y una escena final. S24 permite recuperar el epílogo. |
+| **Continuidad de la historia** | S13 compara la nota con el acuerdo de S06. S14 muestra el costo del pacto de S10. S16 conserva el fallecimiento antes de identificar a Lara y registra la compañía elegida. S19 y S21 guardan acuerdos distintos. S23 y S24 muestran cómo vuelven esas decisiones. |
+| **Progresión y ayudas** | Con tres marcas se puede elegir una mejora. Cancelar ayudas conserva el uso. Reabrir la guardia mantiene el contador. Recuperar un expediente entrega una sola marca. |
 | **Accesibilidad** | Navegación completa con teclado y con toque, foco visible, texto ampliable, controles con nombre y transcripciones en secuencias. |
 | **Rendimiento** | Cargar sólo los recursos del inicio y del episodio abierto. Meta de hasta 1,5 MB en recursos iniciales, a revisar en tablets del colegio. |
 | **Versión breve y aula** | Resolver un caso con un bloque y con ficha impresa. La pauta permite evaluar la misma evidencia de salida. |

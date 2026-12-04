@@ -1,6 +1,6 @@
 # Capítulo 2 · En nombre de la brigada
 
-**Arco.** Violeta enseña al equipo a distinguir atenciones, personas y población observada. Cuando parece que la brigada puede demostrar el problema del informe, el comité usa una nota del cuaderno que la brigada todavía estaba revisando. Alguien que les había pedido confianza tomó la decisión de entregarla.
+La brigada por fin puede explicar qué hizo parecer prioritario al Norte. Al mismo tiempo, dos personas que quieren mantener el programa negocian con la voz del equipo. Simón cede el turno oral. Violeta usa un borrador para detener una votación. Sus motivos importan y sus actos dejan costos distintos.
 
 [Capítulo 1](capitulo-1.md) · [Biblia de temporada](../narrativa.md) · [Capítulo 3](capitulo-3.md)
 
@@ -8,113 +8,126 @@
 
 **Expediente** `violeta-vigilancia` · **OA1** · **C4**
 
-**Apertura.** Violeta levanta una esquina de la lámina para que se vea lo que hay debajo. La pantalla de la sala muestra 24 atenciones en el Norte y 16 en el Sur.
+**Apertura.** Violeta pone la tabla original al lado de la lámina. En la sala contigua, Ferrer conversa con representantes del programa. Simón guarda el teléfono cuando escucha el reloj del vestíbulo.
 
-> **Violeta:** Si me dices que 24 es más que 16, firmo. Si con eso me dices a quién hay que priorizar, te voy a pedir otra columna.
+> **Violeta:** Si me dices que 24 es más que 16, firmo. Si con eso me dices dónde enviar las dos tardes, te voy a pedir otra columna.
+
+**En el caso.** En la misma ventana ficticia, el Norte reúne 24 atenciones de 12 personas entre 240 observadas. El Sur tiene 16 atenciones de 16 personas entre 160 observadas. La brigada ve el efecto de las consultas repetidas y del denominador.
+
+**Decisión.** Abrir por el recuento recupera la segunda ficha de Rosa. Abrir por la proporción abre la pregunta sobre las personas que faltan en el registro. Se guarda qué justifica el dato y qué no permite afirmar.
+
+**Cierre.** Lara apunta en su tarjeta «contar personas» y deja un espacio arriba para su nombre. Simón mira la puerta de la reunión.
+
+> **Lara:** La primera frase es mía. Después me ayudas si me trabo.
 >
-> **Violeta:** ¿Quieren saber cuántas veces registramos algo o cuántas personas representa ese registro?
+> **Simón:** Te escucho.
 
-**En el caso.** Se abren los datos ficticios de la misma ventana. Norte tiene 24 atenciones de 12 personas entre 240 observadas. Sur tiene 16 atenciones de 16 personas entre 160 observadas. La brigada explica por qué el recuento y la proporción de personas observadas responden preguntas distintas.
-
-**Decisión.** Si comunica primero recuentos, Violeta pregunta por las consultas repetidas de Rosa. Si comunica primero proporciones, pide identificar quién quedó fuera de los registros. En ambos casos registra el denominador y el límite de la comparación.
-
-**Cierre.** Violeta entrega al cuaderno la tarjeta **Denominador y tipo de registro** y deja una frase para el comité.
-
-> **Violeta:** Mi tabla tenía una nota de alcance. Voy a pedir la copia archivada. Mientras tanto, guarda la comparación con la pregunta que faltaba.
-
-**Evidencia.** C4 calcula y comunica una tasa o proporción adecuada al registro y declara qué información necesita antes de ampliar la conclusión.
+**Evidencia.** C4 calcula y comunica una comparación válida para ese registro y deja explícito un límite.
 
 ## S10 · Camila y la consulta que abre preguntas
 
-**Expediente** `camila-prevencion` · **OA1** · **Decisión de temporada**
+**Expediente** `camila-prevencion` · **OA1** · **Decisión sobre el pacto de Simón**
 
-**Apertura.** Camila recibió dos mensajes sobre cómo interpretar su consulta. Uno ofrece una conclusión cerrada. El otro explica qué antecedentes quedan por revisar.
+**Apertura.** Camila recibió dos mensajes sobre su consulta. Uno cierra la interpretación. El otro explica qué antecedentes faltan.
 
-> **Camila:** El primero me deja tranquila, pero si lo leo de nuevo no sé de dónde salió la conclusión. ¿Con qué se quedan ustedes?
+> **Camila:** Quiero una frase que pueda usar al salir. ¿Qué dirías sabiendo sólo lo que vieron hasta ahora?
+
+**En el caso.** El equipo compara los mensajes con evidencia sobre defensas, prevención y uso responsable. Cuando queda lista una respuesta, Lara encuentra en la pantalla de la sala que la intervención oral de la brigada aparece cedida. A través del vidrio, Simón le entrega a Ferrer el acuerdo provisional. Nora pide a la brigada decidir si se mantiene.
+
+> **Simón:** Dos tardes hasta el próximo comité. Las dos. Me dijo que lo podía conseguir si la sala partía con la presentación que ya tenían.
 >
-> **Vega:** Vamos a mirar qué explica mejor lo que sabemos de las defensas, de los virus y de las bacterias. Después elige qué le puedes decir a Camila hoy.
-
-**En el caso.** El equipo escribe un mensaje breve sobre prevención y uso responsable. Mientras se revisa, aparece un pedido del comité para llevarse un resumen de la discusión del Informe 07. Violeta abre el recuadro de circulación.
-
-> **Violeta:** Podemos mandar un párrafo cuando ustedes lo revisen. Por ahora el material de trabajo queda entre nosotros.
+> **Lara:** Tú llevabas mi tarjeta.
 >
-> **Camila:** Si alguien va a usar mi ejemplo, me gustaría saber qué van a decir con él.
+> **Simón:** Sí. Pensé en mi hermana. Y pensé que después íbamos a alcanzar a hablar.
+>
+> **Lara:** Entonces cuéntales ahora lo que pediste a cambio.
 
-**Decisión persistente.** **Sólo uso interno** conserva la nota completa en el cuaderno. **Autorizar un resumen validado** deja circular únicamente el texto revisado sobre diferencias de registro. El juego muestra una copia de lo acordado. La decisión vuelve en S13.
+**Decisión persistente.** **Sostener el pacto y registrar el reparo** garantiza las dos tardes hasta la siguiente sesión. La brigada presenta por escrito y el comité abre la discusión. **Impugnar el pacto y recuperar el turno** permite que la brigada exponga primero. La garantía temporal vuelve a quedar pendiente hasta que se revise el acuerdo. En ambos caminos se escribe que Simón cedió el turno por cuenta propia. La escucha de ayuda da los dos costos antes de elegir.
 
-**Cierre y evidencia.** Se entrega una explicación para Camila con un dato, un fundamento y una incertidumbre. En Archivo aparece una solicitud de antecedentes antes de la siguiente reunión.
+- **Pacto sostenido.** Lara guarda su tarjeta. «Dale. Voy a escribir lo que pensaba decir. Quiero mi nombre en esa página».
+- **Pacto impugnado.** Simón vuelve a guardar el teléfono. «Voy a avisar que el horario quedó en revisión. Me toca decir por qué».
+
+**Cierre.** Camila recibe la explicación de la brigada. Lara deja una taza en la mesa de Simón y se lleva la suya. La consecuencia del pacto queda anotada para S14.
+
+**Evidencia.** Mensaje para Camila con dato, fundamento e incertidumbre.
 
 ## S11 · Valentina y Don Raúl · Evidencia bajo presión
 
 **Expediente** `valentina-raul` · **OA1 y OA3**
 
-**Apertura.** Dos informes simulados llegan a la mesa de guardia. Valentina reconoce una frase que se repite sin aclarar de qué registro viene. Don Raúl pregunta cuál de sus revisiones está leyendo el equipo.
+**Apertura.** Dos expedientes traen informes simulados que se anotaron con fechas distintas.
 
-> **Valentina:** Me pusieron la misma explicación en las dos hojas. ¿Se refieren a lo que vieron antes o a lo que acaban de revisar?
+> **Valentina:** Si cambiaron lo que habían dicho, quiero entender en qué se fijaron esta vez.
 >
-> **Don Raúl:** A mí me importa que lean la fecha. Entre una hoja y la otra cambiaron cosas.
+> **Don Raúl:** Antes de responder, mira de qué día es mi hoja.
 
-**En el caso.** Los estudiantes contrastan resultados simulados y revisan la relación entre metabolismo, defensas y reparación. Una actualización obliga a revisar la explicación sobre una de las fichas. Mientras hacen el cambio, Nora recupera la nota técnica del Informe 07.
+**En el caso.** El equipo contrasta resultados y revisa cómo interpreta las defensas, el metabolismo y la reparación. En mitad del trabajo llega la nota técnica original del Informe 07.
 
-> **Nora, mensaje de Archivo:** La nota está en el original. La lámina que circuló trae la tabla y la recomendación. Para ver quién autorizó esa versión necesito el acta de distribución.
+> **Nora, en el cuaderno:** Mi copia de la nota dice que las atenciones se repiten. La versión para la sala trae otra selección de hojas. Voy a buscar quién autorizó esa copia.
 >
-> **Violeta:** Eso es lo que quería que vieran. Mi nombre figura en la tabla. Veamos quién respondió por la lámina.
+> **Violeta:** Tuvimos toda una reunión con mi nombre al pie y sin la pregunta que dejé arriba.
 
-**Decisión.** Revisar primero las fechas destaca la secuencia de observación. Revisar primero los resultados destaca qué inferencia dependía de un dato provisional. Toda ruta conserva la nota técnica y al menos una interpretación revisada.
+**Decisión.** Comparar primero las fechas resalta el orden de observación. Comparar primero los resultados resalta qué afirmación queda provisional. Archivo II permite abrir en paralelo las versiones que ya están disponibles.
 
-**Cierre y evidencia.** Se guarda una matriz de dato, hipótesis, fundamento y límite. Mientras esperan el acta, el comité adelanta su discusión de las dos tardes.
+**Cierre.** Simón espera a Lara en recepción. Ella le devuelve la tarjeta con el comentario que iba a leer. Esteban pasa rumbo a la sala y anuncia que el comité revisará las dos tardes antes de lo previsto.
+
+> **Lara, a Simón:** Léela entera esta vez.
+
+**Evidencia.** Matriz dato, hipótesis, fundamento y límite.
 
 ## S12 · Pase de guardia
 
 **Expediente** `pase-guardia` · **Reserva**
 
-**Apertura.** Vega deja abiertas las fichas de Camila, Valentina y Don Raúl. El texto de apoyo señala una observación, una interpretación y una declaración de alcance.
+**Apertura.** Aparecen las carpetas de Camila, Valentina y Don Raúl. Lara se ofrece a escuchar cómo quedó una explicación pendiente antes de pasar al siguiente turno.
 
-> **Vega:** Recupera la decisión que más te costó. Explícamela con el dato que tenías en ese momento.
-
-**Decisión y salida.** El jugador retoma una conversación o completa un registro pendiente. Al elegir un expediente se presenta la información necesaria para revisar su explicación. S13 incluye su propia recapitulación de los acuerdos del borrador y la nota de Archivo.
+**Decisión y salida.** Recuperar una respuesta o ensayar una comparación usa la ficha de evidencias del expediente elegido. Simón puede aparecer en recepción con un diálogo neutro sobre la práctica. La convocatoria y el borrador de S13 se presentan en su propio episodio.
 
 ## S13 · Paciente X · Protocolo Escudo Roto
 
-**Expediente** `paciente-x` · **OA1** · **Simulador y ruptura con Violeta**
+**Expediente** `paciente-x` · **OA1** · **Simulador y revelación del borrador**
 
-**Apertura.** Se entrega el turno con los tres expedientes anteriores. Bruno y el Paciente X aparecen en el panel de la simulación. La brigada abre Escudo Roto para decidir con información parcial y anotar cuándo cambia de interpretación.
+**Apertura.** Escudo Roto conserva a Camila, Valentina, Don Raúl, Bruno y Paciente X. Vega pide recordar cuándo un dato obligó a revisar una decisión. El equipo abre la simulación desde su cuaderno.
 
-> **Vega:** Guarda dos decisiones y un dato que te haya hecho corregir una. Voy a pedirte una explicación, además del resultado de la guardia.
+**Durante la guardia.** Se practica con el simulador existente y sus resultados. En el puente de regreso al cuaderno aparece una convocatoria con el encabezado «Posición de la brigada». Incluye una pregunta copiada de la nota de trabajo. Al lado se ve «Remite Violeta».
 
-**Durante la guardia.** El simulador proporciona los resultados y decisiones de los casos. La actividad puede pausarse al volver al cuaderno o al completar el tramo previsto por el docente. En el puente de regreso aparece una copia de la convocatoria del comité.
+- Si se eligió uso interno en S06, el cuaderno muestra la marca **En revisión · uso del equipo**.
+- Si se autorizó el extracto, se muestran el párrafo autorizado y la nota más amplia que Violeta remitió.
+- Si falta acuerdo guardado, se presenta el estado **En revisión** de la nota y el encabezado que recibió el comité.
 
-> **Convocatoria:** «Posición de la brigada. Los registros de los dos sectores requieren una revisión antes de tomar una decisión. Material remitido por Violeta».
+> **Violeta, mensaje:** La sesión iba a empezar. Les mandé la nota para que pausaran la decisión.
 >
-> **Brigada, al abrir el adjunto:** «Comparar cuántas personas representan estos registros. Revisar con el equipo antes de cerrar».
+> **Lara:** Simón entregó la hora. Ahora tú entregaste lo que íbamos a decir. ¿Cuándo nos toca a nosotros decidir?
+>
+> **Violeta:** Antes de la próxima reunión. La nota salió con una atribución que tengo que corregir.
 
-Si la brigada eligió uso interno, la pantalla muestra ese acuerdo sobre el adjunto. Si autorizó un resumen, se ponen lado a lado el párrafo validado y la nota de trabajo que circuló. Sin registro anterior, se muestra el estado **en revisión** que acompañaba el borrador.
+**Decisión.** Leer primero el acuerdo anterior muestra el alcance que se había permitido. Leer primero el acta muestra que el envío consiguió la pausa. Después se abren las dos piezas. El equipo guarda su evidencia clínica y su reparo a la atribución en campos distintos.
 
-> **Violeta, por mensaje:** Dejaron la votación para hoy. Mandé la nota para que pararan. Sí, usé la línea del cuaderno. Quiero hablarlo con ustedes.
+**Cierre.** El comité cita a una sesión breve. Lara escribe «posición pendiente del equipo» donde antes figuraba su autorización.
 
-**Decisión.** Abrir el acuerdo anterior muestra la diferencia de alcance. Abrir primero el acta muestra el efecto conseguido, la pausa de la decisión. Ambas rutas dejan constancia de que el texto de trabajo se presentó como posición del equipo. S14 retoma la conversación.
-
-**Cierre y evidencia.** Antes de salir, cada estudiante registra dos decisiones de la guardia, una revisión y un límite del dato. En el cuaderno queda una tarea adicional de la historia, decidir de quién es cada declaración.
+**Evidencia.** Bitácora de dos decisiones de la guardia, una revisión y un límite, con el mismo criterio de la ruta académica. La undécima guardia puede abrir otro punto de mejora.
 
 ## S14 · Violeta convoca al comité barrial
 
-**Expediente** `comite-barrial` · **OA1** · **Decisión de temporada**
+**Expediente** `comite-barrial` · **OA1** · **Decisión sobre la reparación con Violeta**
 
-**Apertura.** Violeta llega antes que el comité y se sienta al otro lado de la mesa.
+**Apertura según S10.** Si se sostuvo el pacto, el comité abre leyendo la propuesta y Nora lee después el reparo escrito por la brigada. Si se impugnó, Lara presenta primero la revisión. Ferrer anuncia que la continuidad de ambas tardes se decide al cerrar esta sesión. Sin elección anterior, Nora presenta la tabla y ofrece un turno de preguntas.
 
-> **Violeta:** Cuando leyeron el borrador, pausaron la sesión. Pensé que así ganábamos tiempo.
+> **Violeta:** Quería que miraran la tabla antes de cerrar la votación. Cuando pongo mi nombre junto al de ustedes, cambia quién parece estar hablando.
 >
-> **Brigada:** Ganaste tiempo, pero les dijiste que ya habíamos llegado a esa posición.
+> **Brigada:** Sí. Y ahora tenemos que explicarle eso a gente que estaba contando con el horario.
+
+**En el caso.** El comité trabaja con datos ficticios sobre prevención, salud laboral u otro escenario del programa. La brigada propone una medida y descubre qué grupo podría quedar fuera por el horario o la forma de registro. Revisa la recomendación antes de defenderla.
+
+**Decisión persistente.** **Preparar la corrección juntas** invita a Violeta a escuchar el reparo y presentar con el equipo qué se atribuyó mal. **Dejar declaraciones separadas** conserva autoría y permite que ambas partes revisen su posición antes de volver a colaborar. En S20, Violeta entra a la sala en la primera ruta y remite su declaración firmada en la segunda.
+
+**Cierre.** El comité sostiene las dos tardes hasta el Congreso después de escuchar el alcance de los datos. Lara le pasa la tarjeta a Simón.
+
+> **Lara, si se sostuvo el pacto:** Leyeron la frase completa. La próxima quiero que me oigan a mí.
 >
-> **Violeta:** Sí. La próxima vez diré qué sostengo yo y les preguntaré qué quieren firmar ustedes. Hoy puedo partir corrigiendo el acta.
+> **Lara, si se impugnó o se recuperó el turno:** Alcancé a decirlo yo. La próxima quiero que me preguntes antes de ofrecer mi turno.
+>
+> **Simón:** Sí. Te lo voy a devolver de verdad.
 
-**En el caso.** El comité reabre la discusión con conjuntos ficticios de salud laboral, consumo problemático o prevención de ITS. La brigada elige una medida y explica a quién alcanza. A mitad de la discusión, Martín señala que una franja propuesta vuelve a dejar a algunos vecinos fuera del registro. El equipo revisa distribución, barreras de acceso y alcance de la medida.
-
-**Decisión persistente.** **Conversación conjunta** invita a Violeta a explicar el alcance de su tabla y a escuchar el reparo del equipo. **Declaraciones por separado** pide que cada parte deje su posición firmada. En S20, Violeta participa en la reunión o envía su aclaración por Archivo.
-
-**Cierre.** El comité acepta mantener las tardes de seguimiento mientras se prepara la revisión para el Congreso. Vega entrega una invitación para que la brigada también construya un expediente propio.
-
-> **Nora, al cerrar la sala:** Ya llegó la referencia del acta de distribución. Voy a cotejar la fecha con la lámina que vieron ustedes.
-
-**Evidencia.** Boletín de prevención con datos, alcance y un grupo o factor que deba considerarse para ajustar la medida.
+**Evidencia.** Boletín con propuesta, alcance y un grupo o factor que deba considerarse al revisar la medida.
 

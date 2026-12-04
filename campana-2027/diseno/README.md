@@ -1,11 +1,13 @@
 # Hospital Lumina 2027 · Documento maestro de diseño
 
-**Expedientes cruzados** es la temporada de la brigada de IV medio en Hospital Lumina. El equipo reconstruye casos, investiga por qué un informe recomienda concentrar dos tardes de seguimiento en un solo sector y decide cómo defender la corrección ante el Congreso Clínico. La experiencia se desarrolla de marzo a agosto y se organiza en 20 semanas troncales y cuatro de reserva.
+**Expedientes cruzados** es la temporada de la brigada de IV medio en Hospital Lumina. El equipo investiga el Informe 07 mientras forma lazos con Lara y Simón, enfrenta acuerdos que se tomaron a su nombre y decide cómo defender su trabajo ante el Congreso. La experiencia se desarrolla de marzo a agosto y se organiza en 20 semanas troncales y cuatro de reserva.
 
 | Documento | Qué resuelve |
 | --- | --- |
-| [Biblia narrativa y guiones](narrativa.md) | Misterio del Informe 07, personajes, pistas, 24 episodios escritos, decisiones con consecuencias y tres cierres. |
+| [Biblia narrativa y guiones](narrativa.md) | Misterio del Informe 07, amistad, traiciones, la noche del temporal y 24 episodios con tres cierres. |
 | [Forja y dirección de arte](forja-y-arte.md) | Flujo de entrada, seis fichas de avatar, referencias visuales y reglas de producción. |
+| [Sistema RPG](sistema-rpg.md) | Progresión, habilidades, ventajas, ayudas y siete decisiones con efectos concretos. |
+| [Cinemáticas y arte](cinematicas.md) | Doce secuencias, planchas de pixel art y un recorrido visual que permite probar un punto de decisión. |
 | [Inventario de assets](inventario-assets.csv) | Piezas por producir o adaptar, cantidades, nombres, prioridad, hito y criterio de entrega. |
 | [Plan de producción](produccion.md) | Arquitectura, datos, orden de trabajo, dependencias, versiones y pruebas de aula. |
 | [Ruta semanal](../ruta-semanal.md) | Objetivos, contenidos, fechas, bloques y evidencias por semana. |
@@ -73,7 +75,7 @@ Todas las mecánicas admiten una versión con botones, listas o respuesta escrit
 
 La credencial muestra el capítulo y los expedientes cerrados. Cada expediente indica **próximamente**, **disponible**, **en curso** o **evidencia lista**. Al volver, se recupera el último punto guardado. Una ausencia puede resolverse leyendo la recapitulación y haciendo la evidencia correspondiente. El cierre de un episodio anterior también se puede recuperar cuando el docente lo habilite.
 
-La historia reúne cuatro hallazgos en el archivo de la brigada. Cada hallazgo tiene una versión en el episodio y una síntesis corta para quien llegue por una ruta abreviada. Las decisiones del caso pueden cambiar la primera pista, el diálogo de retroalimentación o la hipótesis que el estudiante revisa. Las decisiones de temporada cambian cómo se usa un borrador, cómo se responde a una ruptura de confianza y qué medida interina se propone en el Congreso. Todas las rutas presentan la evidencia central y reúnen los mismos productos evaluados. [Decisiones de temporada](narrativa.md#decisiones-con-consecuencias)
+La historia reúne cuatro hallazgos en el archivo de la brigada. En la forja se elige un primer rango de habilidad. Cerrar guardias troncales abre mejoras en cuatro hitos. Cada guardia formativa incluye dos ayudas para ordenar pistas, ensayar preguntas o activar una ventaja. Las siete decisiones de temporada cambian apoyos, autorías, compañía y el desenlace. Todas las rutas presentan la evidencia central y reúnen los mismos productos evaluados. [Sistema RPG y decisiones](sistema-rpg.md)
 
 Las insignias destacan **dato pertinente**, **mecanismo explicado**, **hipótesis revisada** y **comunicación clara**. La guardia de Escudo Roto aporta una simulación de mayor tensión. El trabajo evaluado se reúne en pruebas, fichas acumulativas, bitácora y Congreso según la pauta docente. [Evaluaciones de la campaña](../README.md#evaluaciones-y-cierre)
 
@@ -81,7 +83,7 @@ Las insignias destacan **dato pertinente**, **mecanismo explicado**, **hipótesi
 
 | Paso | Experiencia observable al terminar el piloto |
 | --- | --- |
-| 1 · Recibir credencial | Elegir entre los seis avatares, elegir alias y color y ver la credencial en pantalla. |
+| 1 · Recibir credencial | Elegir entre los seis avatares, elegir alias y color, escoger una habilidad y ver la credencial en pantalla. |
 | 2 · Entrar a Lumina | Encontrar el mapa, entender la tarea y abrir la guardia de ingreso. |
 | 3 · Resolver el primer caso de Rosa | Formular una explicación de su cansancio, comparar datos de sus rutinas y registrar una observación que ayude a distinguir hipótesis. |
 | 4 · Guardar la evidencia | Cerrar el navegador, volver al punto guardado y recuperar la evidencia para compartirla. |

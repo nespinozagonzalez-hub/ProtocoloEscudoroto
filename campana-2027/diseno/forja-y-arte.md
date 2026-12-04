@@ -10,6 +10,7 @@ La forja termina con una credencial de la brigada y deja lista la entrada al pri
 | **Identidad** | Seleccionar IV A o IV B y escribir un alias de 2 a 20 caracteres. Se admiten tildes, números, espacios y guiones. | La credencial muestra curso y alias sin pedir el nombre legal. |
 | **Retrato** | Elegir cualquiera de los seis personajes. Cada tarjeta muestra el nombre de referencia y un detalle visual. | La credencial actualiza la vista previa al seleccionar. |
 | **Color** | Escoger uno de seis acentos etiquetados con nombre. | El borde y la insignia cambian de color. Una marca visible indica la selección. |
+| **Primera habilidad** | Elegir Observación, Modelado, Archivo o Comunicación. | Se ve qué hace la ventaja inicial y en qué momento se usa. |
 | **Confirmación** | Revisar la credencial y seleccionar **Entrar al hospital**. | El perfil se guarda en el dispositivo y la recepción abre el tutorial. |
 
 Los retratos y colores se eligen de forma independiente. Los seis retratos con seis colores dan 36 combinaciones visuales. Desde la credencial se pueden editar alias, retrato y color. Los cambios conservan los episodios y evidencias del perfil. En equipos compartidos, cada perfil tiene un identificador local propio. Dos personas pueden usar el mismo alias sin compartir progreso.
@@ -50,6 +51,7 @@ Como referencia de arte para producir la tanda, crear un retrato original de una
 | **Mapa** | Una planta ilustrada del hospital con seis áreas. Los controles de acceso se superponen en HTML y tienen nombres, estados y una vista en lista. |
 | **Escenarios** | Recepción, consultas, laboratorio, territorio, sala de tecnología y auditorio. Luz tenue de turno nocturno en transiciones. Fondo sencillo detrás de gráficos y consignas. |
 | **Personajes de la historia** | Retratos de Vega y Violeta con expresiones claras. Los pacientes conservan un encuadre coherente y se distinguen por rasgos e historia. La ficha del Paciente X muestra un registro anonimizado. |
+| **Elenco de novela** | Lara Mella lleva una presilla de tela verde con dos puntadas cobre. Simón Salgado tiene un broche doblado y viste una prenda interior color óxido. Esteban Ferrer se distingue por la barba canosa y el blazer pizarra. |
 | **Evidencia** | Gráficos, tablas, pedigríes y líneas de tiempo con título, unidades y respaldo textual. Se arman a partir de datos preparados para el curso. |
 | **Feedback** | Icono, etiqueta y texto breve acompañan el estado. El color apoya los avisos, cambios de hipótesis y logros. |
 | **Movimiento** | Transiciones cortas y opción de movimiento reducido. Los avisos tienen texto y pueden consultarse en el cuaderno. |
@@ -75,5 +77,5 @@ Como referencia de arte para producir la tanda, crear un retrato original de una
 4. Montar las secuencias con fondos y retratos aprobados. Guardar los maestros, exportaciones, atribuciones y guiones con los nombres del inventario.
 5. Probar en tablet y computador. Revisar legibilidad del retrato, ampliación de texto, teclado, vista de selección y descarga de recursos.
 
-[Inventario de piezas y criterios de entrega](inventario-assets.csv)
+[Inventario de piezas y criterios de entrega](inventario-assets.csv) · [Planchas de elenco y fotogramas](cinematicas.md) · [Ventajas que se eligen en la forja](sistema-rpg.md)
 

@@ -1,6 +1,6 @@
-# Capítulo 3 · La firma
+# Capítulo 3 · La silla vacía
 
-**Arco.** Después del conflicto con Violeta, la brigada aprende a distinguir una explicación biológica de una predicción. Mientras prepara su propia investigación, Archivo devuelve lo que faltaba para entender la decisión del comité. La persona que les enseñó a pedir esa evidencia tendrá que responder cuando se la pidan a ella.
+La brigada empieza a escribir su propio caso para el Congreso. Fuera de los expedientes, queda pendiente una conversación entre Lara y Simón. La noche del temporal cambia la forma de volver a esa conversación. Los actos de cada persona conservan su propia responsabilidad.
 
 [Capítulo 2](capitulo-2.md) · [Biblia de temporada](../narrativa.md) · [Capítulo 4](capitulo-4.md)
 
@@ -8,99 +8,109 @@
 
 **Expediente** `ines-proteina` · **OA2** · **Convocatoria al Congreso**
 
-**Apertura.** Vega deja una caja de tarjetas sobre la mesa. Inés ha marcado la misma frase en dos explicaciones que llegaron a su expediente.
+**Apertura.** Inés tiene dos respuestas que empiezan con «está en tus genes». Señala cuál le permite seguir preguntando por la proteína y cuál se queda en una etiqueta.
 
-> **Inés:** Las dos dicen «está en tus genes». Una explica qué cambia en una proteína. La otra se acaba ahí. ¿Cuál me permite preguntar algo mejor?
+> **Vega:** Con las tarjetas, muestren de qué dato sale cada paso del mecanismo.
+
+**En el caso.** El equipo construye un modelo de información genética, proteína, función y fenotipo. Al aparecer una observación compatible con más de un modelo, busca una comparación que favorezca una explicación. En el descanso, Lara arma una carpeta con las notas para el Congreso.
+
+> **Lara:** El sello tiene que decir Lara Mella.
 >
-> **Vega:** Arma el mecanismo con las tarjetas. Después ubica dónde estás usando un dato y dónde estás completando lo que falta.
+> **Simón:** ¿Lo pongo junto a la tarjeta del turno?
+>
+> **Lara:** Ponlo junto a lo que hice. De lo otro todavía tenemos que hablar.
 
-**En el caso.** Se prueban dos modelos de relación entre información genética, proteína, función y fenotipo. A mitad de la actividad, el equipo recibe una observación que aparece en más de una explicación. Inés pide que el estudiante muestre qué parte de su modelo se podría contrastar.
+Lara guarda un fragmento que autoriza compartir con el equipo para reconocer su trabajo. El resto queda en un sobre personal. Ninguna de las dos hojas se usa como dato para los casos.
 
-**Decisión.** Revisar primero la estructura de la proteína abre una comparación entre modelos. Revisar primero la observación abre una pregunta sobre qué mecanismo ofrece cada modelo. Las dos rutas llegan a una explicación que puede defenderse y revisarse después.
+**Decisión.** Contrastar desde la estructura abre dos modelos. Contrastar desde el fenotipo abre dos observaciones para comparar. Se deja un límite explícito en el cuaderno.
 
-**Cierre.** Vega pega en la pared la convocatoria al Congreso. Su parte superior dice «Cada equipo presenta un caso y deja sus fuentes a la vista».
+**Cierre.** Al entrar la invitación al Congreso, Lara presta su silla a alguien que llegó tarde y se queda de pie, apoyada en el respaldo.
 
-> **Vega:** Ahora construyan un expediente que otro equipo pueda revisar, incluso si llega a otra conclusión.
+> **Lara:** Ya. Guárdamela para mañana.
 
-**Evidencia.** Modelo explicado con una observación, un mecanismo y un límite. El equipo elige un ámbito para su investigación.
+**Evidencia.** Modelo con observación y mecanismo. Los equipos escogen un ámbito para su caso final.
 
 ## S16 · El expediente familiar de Lucas
 
-**Expediente** `lucas-familia` · **OA2** · **F1**
+**Expediente** `lucas-familia` · **OA2** · **F1 y Noche del temporal**
 
-**Apertura.** Lucas levanta la última página de un expediente familiar ficticio. En el árbol hay una rama con antecedentes pendientes.
+**Apertura.** Lucas muestra un árbol familiar con una rama sin información. Pide que el equipo distinga qué observa, qué supone y de qué se atreve a hablar como predicción.
 
-> **Lucas:** Alguien leyó este árbol y ya dio por hecho qué iba a pasar conmigo. ¿Qué están suponiendo de los datos que faltan?
+**En el caso.** Después de la primera predicción llega un antecedente nuevo. El equipo compara sus explicaciones y escribe qué información familiar o ambiental pediría para contrastarlas. Se guarda F1 con la pregunta de investigación, el caso ficticio y tres dimensiones. El trabajo de Lucas queda cerrado antes del cambio de escena.
+
+**Cinemática · Pasillo.** Empieza a llover fuerte. La luz del corredor cambia a ámbar. El personal mueve una camilla detrás de un biombo. La brigada sólo puede ver la marca **Ingreso 17 · Identificación pendiente** en la pantalla exterior. La cara queda fuera de cuadro. La gente de recepción pide despejar el corredor y ofrece el banco de espera. Se oye correr a un equipo del hospital, después la puerta se cierra. La escena pasa al reloj y al reflejo de la lluvia.
+
+> **Simón:** ¿Te respondió Lara lo de mañana?
 >
-> **Vega:** Haz una predicción con las condiciones que puedas explicar. Deja esas condiciones en la ficha.
+> **Brigada:** Veníamos saliendo de la junta. Le guardé la silla.
 
-**En el caso.** La brigada modela herencia y probabilidad. Cuando ya tienen una predicción, la entrevista presenta un dato que puede leerse de dos maneras. Al elegir una interpretación, el equipo debe decir qué antecedente adicional distingue las dos.
+Un tiempo después, una voz del personal comunica «La persona del Ingreso 17 falleció. El equipo está confirmando su identidad». Simón se queda en recepción. La brigada espera al otro lado del corredor.
 
-**Decisión.** Buscar primero evidencia familiar abre una nueva rama del modelo. Buscar primero contexto abre un registro que ayuda a formular una pregunta sobre ambiente. Lucas lee la frase de cierre y pide que la certeza quede escrita con la misma claridad que la predicción.
+**Decisión persistente.** **Quedarse con Simón** le da compañía y deja que Nora tome el primer contacto con el grupo. **Volver con la brigada** ayuda a que el equipo espere la confirmación sin repetir rumores. Simón queda acompañado por Nora y en S19 trae su propio recuerdo de la noche. La muerte ocurrió antes de la decisión.
 
-**Cierre.** Nora manda el aviso «Acta localizada. Revisión de correspondencia con la lámina». Vega mira el aviso, tarda un momento y vuelve a la mesa.
+**Reconocimiento.** Tras confirmar el nombre con el personal del hospital, Nora llega con un sobre cerrado. En el pliegue hay una presilla verde con dos puntadas color cobre. La cámara se queda en el objeto y en la silla.
 
-> **Vega:** La pregunta del Congreso es de ustedes. Pónganse de acuerdo sobre qué podrían revisar antes de escribir una conclusión.
+> **Nora:** Ya me confirmaron quién era. Era Lara Mella.
 
-**Evidencia.** F1 fija paciente ficticio, pregunta y tres dimensiones del caso. El pedigrí comentado queda como modelo para la investigación.
+**Cierre.** El juego espera una acción para avanzar. El cuaderno ofrece continuar en silencio, releer lo ocurrido o pasar a la recapitulación. La escena conserva exactamente la misma confirmación en texto.
+
+**Evidencia.** Pedigrí comentado y F1, ya guardados. La elección de acompañamiento queda en el registro de historia.
 
 ## S17 · Amalia y los dos ambientes
 
-**Expediente** `amalia-ambientes` · **OA2 y OA4** · **Revelación del Informe 07**
+**Expediente** `amalia-ambientes` · **OA2 y OA4** · **Lo que firmó Vega**
 
-**Apertura.** Amalia coloca sobre la mesa dos registros con antecedentes comparables y ambientes distintos.
+**Apertura.** La silla queda libre al abrir la sala. Simón llega hasta ella y elige sentarse en otro lado. Amalia despliega dos registros.
 
-> **Amalia:** Cuando cambié de entorno también cambiaron mis horarios. ¿Cómo vas a saber a cuál de las dos cosas se parece el cambio que observaste?
+> **Amalia:** También cambié horarios cuando me mudé. ¿Qué necesitas mirar para saber qué cambió primero?
+
+**En el caso.** La brigada compara ambientes con antecedentes similares. Aparece una variable de observación que se había tratado como constante. Tras revisar los datos, se registra el hallazgo **Genoma, ambiente y contexto**. Nora abre el acta de distribución del Informe 07.
+
+> **Acta:** «Circula la lámina de recomendación preliminar. La nota de alcance se revisará en la siguiente sesión. Autoriza: Dra. Elena Vega».
 >
-> **Brigada:** Podemos volver a los datos y mirar qué condiciones sí se mantuvieron comparables.
-
-**En el caso.** El contraste abre una variable que se había tratado como constante. La brigada decide qué condición controlaría y revisa su conclusión sobre interacción genoma–ambiente. Al guardar la tarjeta **Genoma, ambiente y contexto**, se actualiza la ficha del Informe 07.
-
-> **Nora, mensaje de Archivo:** El acta y la lámina tienen la misma fecha. Abran el campo «Autorización de circulación».
+> **Nora:** Ya está cotejada la fecha. Esta es la copia que recibieron en el comité.
 >
-> **Acta:** «Circula la lámina con la recomendación preliminar. La nota de alcance se revisará en la sesión siguiente. Autoriza: Dra. Vega».
->
-> **Nota adjunta:** «El recuento incluye atenciones repetidas. La cobertura observada difiere entre sectores. Se requiere homologar la comparación antes de priorizar».
+> **Vega, luego de leer:** La decisión de enviarla fue mía.
 
-**Decisión.** Leer primero el acta aclara quién autorizó la circulación. Leer primero el original permite reconocer la advertencia que quedó fuera. Antes del cierre se ven ambas piezas y la brigada registra qué prueban y qué pregunta queda abierta. Si hay un solo bloque, la escena y el registro caben tras el dato central del caso.
+**Decisión.** Leer primero el acta identifica quién autorizó. Leer primero la nota permite reconocer qué advertencia dejó de leerse. Ambas piezas quedan disponibles para una revisión común y la brigada elige qué quiere preguntarle a Vega al volver.
 
-**Cierre.** Vega lee el acta en la pantalla. La brigada reconoce la misma firma que tiene su credencial de ingreso.
+**Cierre.** Vega se queda al lado de la silla unos segundos. Recoge el informe firmado y deja la taza de Lara en el borde del mesón.
 
-> **Vega:** Sí. Yo autoricé esa versión. Después del receso les voy a responder por qué. Si quieren dejar la pregunta escrita ahora, déjenla.
+> **Vega:** Guarden esa pregunta. Después del receso voy a poder responderla completa.
 
-**Evidencia.** Gráfico comentado con una explicación biológica y una variable que hace falta controlar. El registro sobre el acta permanece en el archivo narrativo.
+**Evidencia.** Gráfico de Amalia con explicación biológica y variable a controlar. Se puede recuperar con una comparación breve. Al contar quince marcas se abre el cuarto punto de mejora.
 
 ## S18 · Cierre de expedientes
 
 **Expediente** `cierre-expedientes` · **Reserva**
 
-**Apertura.** El archivo de invierno abre tres tarjetas de síntesis. Una resume las comparaciones de contexto. Las otras muestran el Informe 07 y la autorización.
+**Apertura.** Archivo abre un cuaderno de invierno con el índice de casos, una ficha para cada avance del Congreso y una página de recuerdo del turno. Simón deja un lápiz en la recepción.
 
-> **Nora:** Hay una parte del expediente que quedó en discusión. Tu cuaderno conserva lo que observaste y la pregunta que quieres hacer al volver.
-
-**Decisión y salida.** Se puede recuperar una evidencia previa o dejar una pregunta para Vega. Si se pierde esta ventana por horario, S19 abre directamente con el acta, la nota de alcance y una recapitulación del acuerdo con Violeta. El Congreso mantiene su avance F1 disponible.
+**Decisión y salida.** Recuperar la explicación de un caso o dejar una pregunta pendiente. La recapitulación de S19 devuelve en texto la confirmación de Lara y la firma del Informe 07. El equipo puede seguir con el programa aunque esta semana no se use.
 
 ## S19 · Julia recibe un resultado de tamizaje
 
-**Expediente** `julia-tamizaje` · **OA2 y OA5** · **Decisión de temporada**
+**Expediente** `julia-tamizaje` · **OA2 y OA5** · **La madre y la carta**
 
-**Apertura.** Julia lee dos veces la leyenda de un resultado ficticio.
+**Apertura.** Julia pregunta qué puede afirmar con un resultado ficticio y qué queda por verificar. La brigada compara dos contextos y practica una explicación que pueda repetir otra persona.
 
-> **Julia:** Esto dice que hay que mirar algo con más atención. Quiero que me digan lo suficiente para entender qué saben y qué sigue siendo una pregunta.
+**En el caso.** Se abre una referencia distinta para interpretar el resultado. El grupo revisa una frase que daba por segura una conclusión. El expediente se guarda con una recomendación de información adicional, en su versión completa o breve.
+
+**Escena después del expediente.** Vega pide hablar a solas con la brigada y abre la carpeta personal de Lara. Si el jugador acompañó a Simón, él deja un mensaje sobre lo que quería decirle esa noche. Si volvió al grupo, Nora señala que el aviso que preparó permitió que todos recibieran la confirmación al mismo tiempo.
+
+> **Vega:** Lara era mi hija. Acá se presentaba como Mella, el apellido de la familia que la crió. Me pidió que dejara que su trabajo hablara.
 >
-> **Vega:** La brigada te va a responder con el contexto que tiene. Luego podemos revisar qué información pediría para explicar la incertidumbre.
-
-**En el caso.** Dos contextos muestran cómo cambia la interpretación de un mismo resultado. Para revisar su explicación, el equipo busca información de la población observada. Al cerrar la ficha, Vega pide quedarse en la sala y señala el acta abierta.
-
-> **Vega:** El comité dijo que podía retirar las dos tardes. Yo pensé que si veía una recomendación clara las iba a sostener. Sabía que había una advertencia y dejé que circulara sin ella.
+> **Brigada:** ¿Y la firma del informe?
 >
-> **Brigada:** Nos pediste que miráramos la evidencia aunque llevara tu firma.
+> **Vega:** Es mía. Quería asegurar las dos tardes. Sabía cuál era el alcance y autoricé la lámina como si pudiéramos aclararlo después.
 >
-> **Vega:** Sí. Ahora les toca decidir cómo quieren presentar lo que encontraron. Mi nombre tiene que estar en la corrección.
+> **Nora:** Lara dejó una línea que se puede leer al equipo. El resto de la carta lo guardamos en el círculo que ella indicó.
 
-**Decisión persistente.** **Declaración conjunta** ofrece que Vega reconozca su decisión en persona y que la brigada explique el dato. **Audiencia separada** pide una declaración de Vega registrada por Archivo y reserva la exposición para el equipo. La vía elegida se ensaya en S22 y llega al Congreso.
+**Decisión persistente.** **Custodiar la carta** deja el fragmento y su carpeta en Archivo con el nombre de Lara. El epílogo muestra un gesto privado. **Leer el fragmento autorizado** permite al equipo recuperar la frase «Pongan mi nombre al lado de lo que hice» y mencionar su colaboración. El grupo comparte su contribución y conserva el resto del sobre cerrado.
 
-**Cierre y evidencia.** Julia recibe una explicación de alcance y propone una pregunta de seguimiento. Su última frase aparece en el cuaderno.
+**Cierre.** La brigada vuelve a la explicación escrita para Julia. Al abrir la pantalla queda una última línea.
 
-> **Julia:** Eso sí lo puedo repetir cuando me pregunten qué entendí.
+> **Julia:** Eso sí se lo puedo contar a alguien cuando me pregunte qué entendí.
+
+**Evidencia.** Interpretación acotada del resultado de Julia y una pregunta de seguimiento. La decisión sobre la carta se guarda en el registro de historia.
 

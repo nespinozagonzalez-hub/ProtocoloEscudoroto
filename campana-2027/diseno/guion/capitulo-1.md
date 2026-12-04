@@ -1,166 +1,170 @@
 # Capítulo 1 · La hoja que falta
 
-**Arco.** La brigada aprende a comparar registros mientras reconstruye cuatro expedientes. El primer problema parece un detalle de formato. Al cerrar el capítulo, el equipo descubre que una conclusión ya circula por el hospital y que las personas que la leen esperan tomar una decisión con ella.
+Lara y Simón le hacen un espacio al jugador. La brigada aprende a revisar expedientes y consigue una intervención propia ante el comité. El último día del capítulo, esa intervención ya le importa a alguien.
 
 [Biblia de temporada](../narrativa.md) · [Capítulo 2](capitulo-2.md) · [Ruta semanal](../../ruta-semanal.md)
 
 ## S01 · Credencial de ingreso
 
-**Expediente** `ingreso` · **OA3** · **Apertura de la temporada**
+**Expediente** `ingreso` · **OA3** · **Forja y primera marca**
 
-**Apertura.** Noche en la recepción. Una impresora termina una hoja y deja otra a medio salir. En pantalla se lee *Informe 07 · Seguimiento*. Abajo aparece «Página 2 de 3» y, en el borde, «Alcance». La Dra. Vega sujeta el papel para que el recién llegado alcance a leerlo.
+**Apertura.** La impresora de recepción deja la lámina «Informe 07 · Seguimiento» a medio salir. Se ve «Página 2 de 3» y una esquina con la palabra «Alcance». Lara arrastra una silla con el pie mientras Simón pelea con la presilla de su credencial.
 
-> **Vega:** La dirección quiere saber dónde poner dos tardes de seguimiento. Esta hoja dice que empecemos por el Norte.
+> **Lara:** Llegaste. Siéntate acá. Te guardé la silla.
 >
-> **Vega:** Antes de ingresar, léeme algo que puedas afirmar con seguridad.
+> **Simón:** Si se te cae la credencial, vienes conmigo. La mía ya sobrevivió dos veces.
 >
-> **Recepción:** Elige tu credencial. El alias que escribas aparecerá en tu cuaderno.
->
-> **Vega, al confirmar la forja:** Bien, {alias}. Si encuentras algo que contradice el informe, tráemelo. Aunque lleve mi firma.
+> **Lara:** La mía se rompió de verdad. Dos puntadas y quedó mejor. Si la encuentras tirada, me la guardas.
 
-**En el caso.** Se despliegan dos registros de una guardia anterior. Una persona reportó cansancio al salir de un turno y volvió a consultar unos días después. La pantalla muestra la observación, una interpretación escrita junto a ella y un espacio para elegir qué dato pedir. Una notificación intenta cerrar el expediente con el rótulo «Revisado». Vega lo deja pendiente.
+Se ve la presilla de tela verde petróleo con dos puntadas color cobre. El jugador escoge alias, retrato, color y su primer rango de habilidad. El cuaderno recibe su credencial.
 
-> **Vega:** Si yo anoto «estaba cansada», anoté lo que me contó. Lo que escriba después tiene que venir de algún lado.
+**En el caso.** Vega le muestra una observación de cansancio y dos explicaciones posibles. En la pared, la lámina recomienda concentrar dos tardes de seguimiento en el Norte. Vega detiene la firma de cierre cuando el equipo ve que falta una condición del registro.
 
-**Decisión.** Pedir la cronología abre una franja de horarios. Pedir el contexto abre un extracto de la entrevista. Las dos acciones dejan una pregunta distinta en el cuaderno. Al cerrar, se puede revisar el otro registro.
+> **Vega:** Si encuentras algo que contradice el informe, tráemelo. Aunque lleve mi firma.
 
-**Cierre.** Se abre la puerta de Consultas. Rosa entra con un papel doblado.
+**Decisión.** Pedir cronología abre los horarios. Pedir contexto abre la entrevista. El otro dato queda a mano para el cierre. Una orientación pregunta qué observación distinguiría ambas explicaciones, con demostración de dónde se abre el menú de ayudas.
 
-> **Rosa:** ¿Tengo que contar todo de nuevo? La última vez me dijeron que la ficha ya estaba completa.
+**Cierre.** Rosa llega a Consultas. Lara deja su taza junto a la credencial del jugador.
 
-**Evidencia.** Observación, hipótesis y dato faltante en tres preguntas formativas. La versión breve conserva la credencial, un registro y una pregunta de salida.
+> **Lara:** Cuando vuelvas, la silla va a estar ahí.
+
+**Evidencia.** Observación, hipótesis y dato faltante. La primera marca se registra al cerrar la guardia.
 
 ## S02 · Rosa y la energía que falta
 
 **Expediente** `rosa-energia` · **OA3** · **C1**
 
-**Apertura.** Rosa despliega un diario con horarios de comida, actividad y descanso. Hay dos entradas para la misma semana y dos registros en la cabecera del hospital.
+**Apertura.** Rosa extiende su registro de actividades y horarios. Simón guarda un segundo lápiz para el jugador, igual que Lara le guardó un asiento.
 
-> **Rosa:** Me dijeron que cambiara lo que como. Yo anoté cuándo me pasó. Casi siempre era al final de la jornada.
+> **Rosa:** Me dijeron que cambiara lo que como. Yo anoté cuándo se me acaba la energía. La mayoría de las veces es al final de la jornada.
+
+**En el caso.** El equipo vincula nutrientes, metabolismo y ATP. Después de anotar una primera hipótesis descubre que la segunda atención corresponde a un control de Rosa. Rosa se reconoce dos veces.
+
+> **Rosa:** Ah, esa soy yo también. Volví a dejarles el papel.
+
+**Decisión.** Abrir primero alimentación muestra los intervalos entre comidas. Abrir actividad y descanso compara dos jornadas. El cuaderno guarda la pregunta elegida para que Rosa responda en S05. Ambas vistas quedan abiertas en la síntesis.
+
+**Cierre.** Simón prueba la silla de Lara. Ella lo mira sin levantarse de la suya, al lado de la ventana.
+
+> **Lara:** Esa estaba guardada.
 >
-> **Vega:** Vamos a usar sus horarios y lo que sabemos de energía celular. Empieza por una explicación que podamos contrastar.
-
-**En el caso.** El equipo conecta nutrientes, absorción, metabolismo y función del ATP. Después de que registra una hipótesis inicial, aparece la segunda entrada de la semana. Rosa aclara que una de las dos atenciones se anotó en un control.
-
-> **Rosa:** Ah, esa soy yo otra vez. Volví a dejarles el papel.
+> **Simón:** Vine a dejar un lápiz.
 >
-> **Vega:** Anota cómo cambió la ficha cuando pudiste preguntarle a Rosa.
+> **Lara:** Entonces nos entendemos.
 
-**Decisión.** Comparar primero alimentación abre el dato sobre intervalos entre comidas. Comparar primero actividad y descanso muestra el contraste entre jornadas. Cada ruta recibe una pregunta específica para probar su explicación y conserva ambos registros para la síntesis. En S05, Rosa retoma la pregunta que quedó anotada.
-
-**Cierre.** Archivo informa que el segundo registro sigue visible al volver a la ficha. El contador del Informe 07 suma dos atenciones a partir de esa historia. En el siguiente turno, Mateo deja una bitácora con horas anotadas de forma distinta.
-
-**Evidencia.** C1 relaciona un dato de Rosa con un fundamento de energía celular e indica qué falta observar.
+**Evidencia.** C1 sostiene una explicación de energía celular con un dato y una observación que permitiría contrastarla.
 
 ## S03 · El turno nocturno de Mateo
 
-**Expediente** `mateo-turno` · **OA3**
+**Expediente** `mateo-turno` · **OA3** · **Primer punto de mejora**
 
-**Apertura.** Mateo deja tres post-its pegados sobre un reloj dibujado.
+**Apertura.** Mateo entrega una cronología de turnos con dos observaciones anotadas de forma distinta.
 
-> **Mateo:** Dormí ocho horas, si sumas dos días. A mí me preguntaron «¿cuánto durmió?» y la ficha quedó con un solo número.
+> **Mateo:** Dormí ocho horas, si sumas los dos días. Cuando preguntaron cuánto dormí, cabe un número en la casilla.
+
+**En el caso.** Se grafican registros simulados de sueño, estrés y tiempo de reacción. Un dato interrumpe la primera lectura: una observación se hizo al inicio de un turno y otra avanzado el día. Se revisa la variable que podría explicar parte de la diferencia.
+
+**Decisión.** Comparar horas similares abre un contraste con menos registros. Revisar las condiciones del turno abre una objeción sobre actividad y descanso. La ficha pide justificar qué alcance conserva la explicación.
+
+**Cierre.** Simón se queda ordenando tazas. En su teléfono ve el horario de la tarde de seguimiento.
+
+> **Simón:** Mi hermana tiene libre recién a esa hora. Si concentran todo más temprano, va a seguir haciendo malabares.
 >
-> **Vega:** Ordenemos la secuencia. Después podemos preguntar qué proceso liga el sueño con el rendimiento.
+> **Lara:** Llévalo a la reunión cuando lo abran. A mí me interesa que puedan oírte decirlo tú.
 
-**En el caso.** La brigada organiza horarios y datos simulados de tiempo de reacción. A mitad del caso, Mateo señala que un registro se tomó al iniciar el turno y otro después de varias horas de actividad. Su pregunta obliga a volver a la hipótesis de sueño, estrés y regulación ya escrita.
-
-> **Mateo:** El lunes me observaron al llegar. El miércoles, cuando llevaba medio turno. ¿Qué están comparando ahí?
-
-**Decisión.** Alinear el tiempo de observación abre una vista de mediciones comparables. Marcar el estrés o la actividad como posible explicación abre las condiciones de cada registro. Se puede incorporar la segunda variable luego de ver la primera.
-
-**Cierre.** Archivo contesta una consulta sobre el Informe 07.
-
-> **Nora:** Los datos de turno están en el expediente. Para saber qué vio el comité, pide también la versión que recibió.
-
-**Evidencia.** Gráfico comentado y una variable de confusión con el mecanismo biológico en discusión.
+**Evidencia.** Gráfico comentado y variable de confusión. Al contar tres marcas, recepción ofrece elegir un segundo rango o iniciar otra habilidad.
 
 ## S04 · Clínica abierta
 
 **Expediente** `clinica-abierta` · **Reserva**
 
-**Apertura.** La consulta se libera para repasar fichas. Vega deja dos apuntes en el pizarrón.
+**Apertura.** Lara deja dos tarjetas detrás de la credencial. Una dice «Observé». La otra, «Creo que podría explicarse por…».
 
-> **Vega:** «Se cansó al final del turno». «El descanso explica el cansancio». Pon cada frase en su lugar y dime qué faltaría observar.
+> **Lara:** Puedes ordenar la ficha por mí. Después quiero que me digas qué parte todavía no cuadra.
 
-**Decisión y salida.** El jugador vuelve al registro de Rosa o al de Mateo y corrige una inferencia pendiente. El cuaderno ofrece la síntesis del expediente que elija. Si se usa la semana para recuperar C1 o la forja, la clínica funciona como acceso directo. El caso siguiente vuelve a presentar a Rosa con su control.
+**Decisión y salida.** Recuperar a Rosa o Mateo abre una práctica con la orientación y el cuaderno. Si quedan dos ayudas sin ensayar, se muestra una confirmación de prueba. El repaso permite recuperar una ficha pendiente y retoma el calendario normal.
 
 ## S05 · Rosa vuelve a control
 
 **Expediente** `rosa-control` · **OA3** · **C2**
 
-**Apertura.** Rosa trae un sobre marcado con las horas de observación.
+**Apertura.** Rosa vuelve con los horarios ordenados. Vega pone junto a Lara una taza de té y corre el azúcar hacia el otro extremo de la mesa. Lara le da las gracias sin mirar la taza.
 
-> **Rosa, si se abrió alimentación en S02:** Me quedé con lo que me preguntaste de los horarios de comida. Anoté eso primero.
+> **Rosa:** Tengo anotada la pregunta que me hicieron. Esta vez puse lo que me pasó y a qué hora.
+
+**En el caso.** Dos curvas simuladas sirven para modelar la regulación de la glicemia. Los máximos se parecen. El último tramo muestra diferencias en el regreso hacia el punto de partida. El equipo revisa cómo explicar el cambio con insulina y glucagón.
+
+**Decisión.** Usar el ascenso devuelve una pregunta sobre qué observar al final. Usar el retorno abre el contraste entre las curvas. Se puede marcar la observación y formular un dato que ayude a revisar la interpretación.
+
+**Cierre.** La brigada archiva el hallazgo **Tiempo y comparación**. Lara se va con su taza y Vega guarda la de al lado cuando oye sus pasos.
+
+> **Simón:** A cualquiera del resto le habrías ofrecido el azucarero.
 >
-> **Rosa, si se abrió descanso o se retoma el episodio:** Esta vez puse juntos el horario y cómo venía de la jornada. Así puedes decirme qué te falta.
->
-> **Vega:** Compara el punto de partida y cuánto tarda cada curva en volver hacia él.
+> **Vega:** Estoy por traer otra taza. ¿Quieres té?
 
-**En el caso.** Los estudiantes modelan la regulación de la glicemia con curvas de índice relativo. El primer dato muestra que los máximos se parecen. Al abrir el último tramo, se ve que las curvas difieren en el regreso hacia el inicio. Rosa mira la leyenda antes de mirar el resultado.
-
-> **Rosa:** Las dos suben. ¿Lo que les dice algo es cuándo cambia la curva?
-
-**Decisión.** Citar la subida inicial devuelve la pregunta de qué observar al final. Citar el regreso hacia el inicio abre un modelo de regulación con espacio para justificar el papel de insulina y glucagón. El equipo revisa su explicación y agrega un dato de contraste.
-
-**Cierre.** Vega guarda la tarjeta **Tiempo y comparación**. Llega una nota de Lía con fechas de observación ambiental que no coinciden con las horas de su relato.
-
-**Evidencia.** C2 pide conclusión, número que la respalde y límite de las curvas simuladas.
+**Evidencia.** C2 registra una conclusión, un dato de las curvas y un límite.
 
 ## S06 · Lía respira distinto
 
-**Expediente** `lia-aire` · **OA4** · **C3**
+**Expediente** `lia-aire` · **OA4** · **C3 y decisión de circulación**
 
-**Apertura.** Lía señala el recorrido que hace a pie por el sector Norte. En otra pestaña, un gráfico de calidad del aire llama la atención antes de que cargue la leyenda.
+**Apertura.** Lía dibuja el recorrido que hace temprano por el sector Norte. En pantalla se destaca un pico ambiental de otro horario.
 
-> **Lía:** Leí que habían puesto mi sector primero. ¿De qué hora son estas mediciones? Yo cruzo temprano, cuando voy al paradero.
+> **Lía:** Si se va a mostrar ese gráfico, quiero que quede cuándo me preguntaron. Así voy a poder reconocer mi historia.
+
+**En el caso.** La brigada cruza tiempos y condiciones de exposición. Al aparecer la leyenda del gráfico, debe revisar si está usando una medición comparable. Violeta pide guardar un borrador que más adelante se podrá llevar a la reunión.
+
+> **Violeta:** Puedo llevar un extracto, si me indican exactamente cuál. También podemos esperar a que el equipo revise todo.
 >
-> **Vega:** Mira cuándo se midió y luego explica qué mecanismo respiratorio haría pertinente esa comparación.
+> **Lara:** Que quede por escrito qué puede salir y qué todavía estamos conversando.
 
-**En el caso.** La primera visualización destaca un pico. A medio camino se abre la leyenda y muestra que esa medición corresponde a otra franja horaria. Lía aporta su cronología. En el expediente aparece además «Sector Norte» predeterminado en el encabezado del informe.
+**Decisión persistente.** **Mantenerlo en el equipo** deja a salvo los matices y retrasa la llegada de sus preguntas al comité. **Permitir un extracto validado** hace llegar antes lo acordado sobre los horarios, que se anota palabra por palabra. El cuaderno conserva el acuerdo para S13.
 
-**Decisión.** Restringir la comparación a los horarios coincidentes abre un rango con menos registros. Pedir información de exposición abre las condiciones que faltan. El cierre muestra una conclusión defendible para cada alcance.
+**Cierre.** Lía se lleva su recorrido marcado. Martín dejó en recepción una hoja con una casilla vacía para el Sur.
 
-> **Lía:** Si ese gráfico va al informe, pon también cuándo me preguntaron. Así puedo reconocer mi historia.
-
-**Cierre.** Lía deja su cronología al lado del gráfico. Sale con una pregunta sobre cómo se registran las observaciones de cada barrio. Al regresar a recepción, la brigada encuentra un aviso de Martín con dos fichas ambientales y una casilla vacía.
-
-**Evidencia.** C3 relaciona exposición, mecanismo respiratorio y un límite del dato. El cuaderno marca la diferencia entre lectura individual y conclusión sobre un sector.
+**Evidencia.** C3 relaciona exposición, mecanismo respiratorio y límite de la serie.
 
 ## S07 · Martín y el informe de las aguas
 
 **Expediente** `martin-aguas` · **OA4**
 
-**Apertura.** Martín extiende un croquis de dos sectores. El Norte tiene una casilla llena. En el Sur hay un espacio sin observaciones.
+**Apertura.** Martín trae dos fichas ambientales y un mapa de oficinas. La casilla vacía del Sur se aclara cuando señala dónde se notifican los avisos de ese sector.
 
-> **Martín:** Cuando dijeron que en el Sur había menos avisos, fui a preguntar. Allá los dejan en otra oficina.
+> **Martín:** Allá los dejan en otra oficina. Antes de contar, tendría que saber si juntaron los dos cuadernos.
+
+**En el caso.** El equipo compara registros y usa un modelo de escorrentía con materiales de aula. La revisión separa qué representa el modelo y qué información exigiría una afirmación sobre salud. Esteban Ferrer entra buscando la lámina del Informe 07.
+
+> **Ferrer:** Para sostener las dos tardes me piden una propuesta en la próxima sesión.
 >
-> **Vega:** Antes de comparar los informes, dime qué pregunta puedes responder con cada fuente.
+> **Lara:** Ya anotamos que queremos nuestro propio turno.
+>
+> **Ferrer, al ver la credencial de Lara:** Le pusiste dos puntadas de nuevo.
+>
+> **Lara:** Quedó firme.
 
-**En el caso.** El curso conecta escorrentía, calidad de agua y vías de exposición. El modelo de aula muestra un traslado visible con suelo y agua. A mitad del contraste, se despliega una nota que identifica dónde se tomaron las observaciones del informe. La brigada decide qué aspecto del modelo representa ese registro.
+**Decisión.** Preguntar por la ruta de exposición abre la comparación de los registros ambientales. Preguntar por el canal de notificación abre una ficha de procedencia. Ambas rutas dejan una pregunta verificable para Violeta.
 
-**Decisión.** Formular una pregunta sobre la ruta de exposición abre el contraste entre sectores. Formular una pregunta sobre el registro abre una ficha de trazabilidad de observaciones. Ambas preparan un pedido de datos a Violeta.
+**Cierre.** Nora confirma la hora en que se compararán los expedientes. Simón toma el mapa y se ofrece a representar a la brigada si hay una reunión antes.
 
-> **Nora, aviso de Archivo:** Recibí la solicitud de los dos sectores. Voy a preguntar quién definió qué cuenta como un aviso.
-
-**Cierre y evidencia.** Martín se lleva una pregunta que su comunidad podría seguir observando. La ficha de aula conserva tabla, conclusión y límite del modelo. El comité convoca a la brigada para recibir dos comparaciones justificadas.
+**Evidencia.** Tabla, conclusión y límite del modelo.
 
 ## S08 · Comité de salud y territorio
 
 **Expediente** `comite-territorio` · **OA3 y OA4** · **Prueba I**
 
-**Apertura.** En la sala hay cuatro carpetas con marcas distintas de la brigada. En la pantalla del comité queda fija la lámina del Norte con el pie «Datos preparados por Violeta».
+**Apertura.** La brigada lleva las fichas de Rosa, Mateo, Lía y Martín. Lara ensaya una frase al borde de la mesa.
 
-> **Comité:** El informe recomienda un sector. ¿Hay una comparación de sus expedientes que podamos usar para sostener esa decisión?
+> **Lara:** «Pregunten quién pudo llegar a registrarse». Eso quiero decir yo cuando nos toque.
 >
-> **Vega:** Elige algo que puedas defender aun si te piden abrir el registro original.
+> **Simón:** Te guardo el turno.
 
-**En el caso.** Cada equipo presenta primero una comparación y después su límite. Mientras se anotan los reparos, llega la decisión de seguir revisando el informe sin cambiar la recomendación preliminar. La lámina vuelve a circular como material para la siguiente sesión.
+**En el caso.** El comité presenta la recomendación preliminar con el pie «Datos preparados por Violeta». El equipo elige exponer un desajuste temporal o un problema de registro. La sala pide una comparación más antes de cambiar el informe. Nora registra una intervención oral de la brigada para la siguiente discusión.
 
-**Decisión.** Mostrar el desajuste temporal de Rosa y Lía orienta la pregunta siguiente hacia ventanas de observación. Mostrar los canales de registro de Martín orienta la pregunta hacia quién entra en el recuento. En ambos casos, la brigada deja una solicitud de revisión.
+**Decisión.** Mostrar tiempos destaca la ventana de observación. Mostrar canales destaca qué personas quedaron fuera. Se prepara una solicitud distinta a Violeta con el criterio que el equipo quiere sostener.
 
-**Cierre.** Violeta espera fuera del comité y mira la pantalla.
+**Cierre.** Simón se ofrece a llevar la solicitud antes de la hora de comité. Lara pone la credencial sobre la silla que había guardado para ensayar su intervención.
 
-> **Violeta:** Esa tabla lleva mi nombre. En mi copia tenía una línea más.
+> **Lara:** Si piden que alguien explique mi frase, me esperas.
 
-**Evidencia.** La discusión cierra el capítulo. La prueba escrita usa un expediente nuevo con gráfico y explicación de mecanismo.
+**Evidencia.** Cierre de capítulo y Prueba I en un caso nuevo. Al cerrar la séptima guardia se abre un punto de mejora.
 
