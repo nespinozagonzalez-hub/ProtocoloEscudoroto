@@ -4,6 +4,7 @@ Electivo de Ciencias para la Salud de IV medio en Pumahue Curauma. La campaña s
 
 - [Ruta de las 24 semanas con contenidos, casos y evidencias](ruta-semanal.md)
 - [Planificador docente descargable](plan-docente.html)
+- [Documento maestro de diseño y producción del mundo](diseno/README.md)
 - [Simulador Escudo Roto V3.3](../index.html)
 
 ## Objetivo de la campaña
