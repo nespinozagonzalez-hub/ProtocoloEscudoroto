@@ -1,93 +1,95 @@
-# Biblia narrativa · Expedientes cruzados
+# Biblia de temporada · Expedientes cruzados
 
-## Premisa
+Hospital Lumina recibe a una brigada escolar justo cuando debe decidir dónde abrir dos tardes de seguimiento comunitario. El **Informe 07** recomienda concentrarlas en el sector Norte. La Dra. Vega les encarga revisar la evidencia antes del Congreso Clínico. Al principio, la brigada cree que está revisando los expedientes de otros. En mayo descubre que alguien ya está hablando en su nombre. Antes del receso de invierno averigua quién autorizó el informe y qué estaba tratando de proteger.
 
-La dirección de Hospital Lumina encarga a una brigada de estudiantes revisar un informe de guardia antes del Congreso Clínico. El informe reúne datos de consultas, ambiente y laboratorio. Una conclusión preliminar da por hecho que algunos registros son comparables. Al reconstruir los expedientes, la brigada descubre por qué esa comparación era apresurada y qué evidencia falta para sostener cada explicación.
+> **Dra. Vega, primer turno.** «Si encuentras algo que contradice el informe, tráemelo. Aunque lleve mi firma».
 
-El misterio se resuelve a través del trabajo científico. Quién observó, cuándo, en qué condiciones y con qué herramienta son preguntas que cambian lo que puede afirmarse. Los pacientes tienen historias propias. La investigación las cruza para aprender a evaluar la evidencia.
+## Guiones y referencias
 
-> **Dra. Vega, guardia de ingreso.** «El informe ya tiene una conclusión. Quiero que averigüen cuánto nos permite afirmar lo que hay en el expediente».
-
-## Personajes y cruces
-
-| Personaje | Qué quiere saber o conseguir | Vínculo con otros expedientes |
+| Capítulo | Semanas | Guion |
 | --- | --- | --- |
-| **Dra. Vega** | Formar a la brigada y preparar un informe que el comité pueda defender. | Presenta la credencial y abre los capítulos. En el Congreso vuelve a leer la primera hipótesis de la brigada. |
-| **Violeta** | Saber cómo comparar lo que ocurre en barrios con poblaciones y registros distintos. | Recibe las preguntas sobre aire y agua de Lía y Martín. Introduce el módulo de vigilancia y convoca el comité barrial. |
-| **Rosa** | Entender por qué su energía fluctúa durante la jornada. | Sus registros incompletos abren la investigación. Regresa con un control en S05 y aporta un contraste que se recupera en el Congreso. |
-| **Mateo** | Explicar el cansancio y los cambios en su rendimiento durante un turno nocturno. | Su cronología obliga a distinguir horarios, síntomas y condiciones de observación. Permite revisar cómo se leyó el registro de Rosa. |
-| **Lía y Martín** | Relacionar lo que observan en sus entornos con preguntas sobre aire, agua o suelo. | Sus fichas reúnen evidencia ambiental. Violeta las usa para pedir mejores comparaciones en lugar de contar registros aislados. |
-| **Camila** | Recibir una explicación clara sobre su consulta y la evidencia disponible. | Su caso presenta la primera decisión de comunicación de Escudo Roto. |
-| **Valentina y Don Raúl** | Entender qué significa el cambio entre dos informes de sus respectivos expedientes. | Los estudiantes comparan qué dato apoya una explicación, cuándo conviene revisarla y qué información sigue faltando. |
-| **Bruno y Paciente X** | Ser considerados con los antecedentes que realmente están documentados. | Aparecen en la guardia integrada. El expediente agregado del hospital vuelve a observarse tras contrastar ambos registros. |
-| **Inés y Lucas** | Comprender la relación entre variación biológica, función de una proteína e información familiar. | Sus casos preparan la discusión de Amalia sobre por qué una predicción depende del contexto. |
-| **Amalia** | Entender qué cambia al comparar experiencias en dos ambientes. | Vincula los casos de genética con la revisión de variables ambientales que comenzó con Lía. |
-| **Julia** | Entender qué puede concluir de un resultado de tamizaje y qué queda abierto. | Conecta la incertidumbre genética con la evaluación de tecnologías. Vuelve como referencia de comunicación en las defensas. |
+| **1 · La hoja que falta** | S01–S08 · Marzo y abril | [Guion completo](guion/capitulo-1.md) |
+| **2 · En nombre de la brigada** | S09–S14 · Abril a junio | [Guion completo](guion/capitulo-2.md) |
+| **3 · La firma** | S15–S19 · Junio y julio | [Guion completo](guion/capitulo-3.md) |
+| **4 · Lo que queda por escrito** | S20–S24 · Julio y agosto | [Guion completo](guion/capitulo-4.md) |
 
-La brigada es protagonista. Las seis opciones de retrato representan reclutas con distintas apariencias. Cada estudiante elige cómo responder y qué rol practica. La voz de cada avatar puede limitarse a su tarjeta de presentación.
+[Referencias de series y ficción interactiva](referencias-narrativas.md) · [Ruta académica y evidencias](../ruta-semanal.md) · [Documento maestro del juego](README.md)
 
-## Cuatro hallazgos para el informe final
+## Qué está en juego
 
-| Hallazgo | Cómo se gana en la historia | Dónde reaparece |
+El programa contacta a pacientes que deben retomar un control y les ofrece citas en dos tardes de seguimiento. Vega defiende la continuidad de ese espacio. El comité quiere la recomendación antes de asignar las dos tardes. El expediente colectivo está incompleto y los barrios se registraron de maneras distintas. **Si el informe queda como está, una comunidad podría esperar más sólo porque su presencia está peor registrada.**
+
+La otra decisión es quién puede hablar por la brigada. Violeta, su aliada, usa un borrador del equipo para frenar una votación adelantada. Vega, su mentora, lleva meses sosteniendo que todo informe debe declarar sus límites. Cuando se abre el archivo, el grupo descubre que ella autorizó presentar una lámina que dejaba fuera una advertencia central.
+
+## Lo que ocurrió antes del ingreso
+
+1. Violeta preparó una tabla de atenciones anotadas en dos sectores. Su versión de trabajo incluía una nota de alcance. Había seguimientos repetidos y grupos observados de tamaños distintos.
+2. El comité pidió una lámina breve antes de decidir dónde concentrar dos tardes del programa. Vega autorizó circular la tabla y la recomendación provisional con la nota de alcance fuera de la lámina. Esperaba retener las horas y aclarar el dato después.
+3. La versión que circuló quedó archivada como parte del Informe 07. La tabla original, la nota técnica y el acta que autorizó su circulación quedaron en Archivo. El nombre de Violeta quedó visible como responsable de la tabla.
+4. Al entrar la brigada, Vega conserva una última oportunidad de llevar una corrección al Congreso. Dice que quiere que se ponga a prueba el informe y se reserva su papel en la primera decisión.
+
+Durante S13, **Violeta envía una nota de trabajo bajo el encabezado «Posición de la brigada»**. Quiere que el comité pause la decisión. La nota contiene una pregunta todavía en revisión y el equipo había acordado cómo validar cualquier resumen. La escena hace visible el límite que cruzó. En S17 queda probada la autorización de Vega y en S19 ella explica su motivo. La brigada decide cómo llevar ambas responsabilidades al cierre.
+
+## Personajes, lealtades y voces
+
+| Personaje | Qué quiere | Cómo habla y cómo cambia |
 | --- | --- | --- |
-| **Orden de los datos** | Rosa y Mateo muestran que los cambios de horario alteran cómo se interpreta una observación. | Violeta pide declarar la ventana de tiempo antes de comparar barrios. |
-| **Denominador y tipo de registro** | El comité distingue visitas, personas y población observada al revisar el informe de guardia. | La brigada recupera ese criterio al contrastar expedientes familiares y resultados de tamizaje. |
-| **Genoma, ambiente y contexto** | Inés, Lucas y Amalia muestran qué explica la evidencia de herencia y qué cambia al considerar el entorno. | La ficha de Julia pide explicar el alcance de una predicción. |
-| **Límite de la herramienta** | Julia y el comité de tecnologías separan la pregunta del caso, la información que aporta la prueba y el límite de su interpretación. | Cada equipo usa al menos un límite explícito al defender su expediente en el Congreso. |
+| **Dra. Vega** | Sostener las tardes de seguimiento y formar una brigada capaz de defender evidencia. | Hace preguntas cortas y habla con verbos directos. Pasa de proteger la decisión a responder por ella. Reconoce su firma antes de ofrecer reparación. |
+| **Violeta** | Evitar una asignación basada en registros que se compararon mal. | Corrige palabras concretas y usa humor seco. Confunde tener razón sobre una tabla con poder representar al equipo. Aprende a declarar desde qué rol habla. |
+| **Nora Leiva, Archivo** | Dejar un rastro verificable de qué documento leyó cada persona. | Sus intervenciones son breves, casi siempre por aviso escrito. Usa fechas, versiones y nombres de campos. Su imagen es la firma de Archivo y la ficha de documento. |
+| **La brigada** | Resolver los casos y decidir qué cuenta como una posición propia. | El alias aparece en el saludo y en la credencial. El jugador elige cómo preguntar, contrastar y comunicar. Su postura queda en el cuaderno. |
+| **Rosa, Mateo, Lía y Martín** | Entender experiencias que quedaron simplificadas al registrarlas. | Cada uno conoce algo de su propia historia que el informe deja fuera. Sus detalles de tiempo, trabajo y acceso se recuperan cuando cambia la escala. |
+| **Camila, Valentina, Don Raúl, Bruno y Paciente X** | Recibir explicaciones que respeten lo que se sabe de su expediente. | Hacen visible el costo de una conclusión prematura. Los cinco expedientes se cruzan en la guardia existente de Escudo Roto. |
+| **Inés, Lucas, Amalia y Julia** | Entender una diferencia biológica y el grado de certeza con que puede explicarse. | Preguntan de vuelta al equipo. Julia lleva esa exigencia al desenlace al pedir una frase que pueda repetir con sus propias palabras. |
 
-El archivo de la brigada muestra los cuatro hallazgos como tarjetas consultables. Las escenas troncales entregan la información central y las recapitulaciones permiten recuperarla al retomar la historia.
+El comité aparece en actas, avisos y una voz de sala. Los seis avatares comparten los mismos eventos y pueden expresar cualquiera de las posturas disponibles. El arco personal depende de lo que elija la brigada.
 
-## Secuencia de los 24 turnos
+## Pistas que cambian de significado
 
-Las claves de episodio son referencias de producción. La fecha y el orden visible por curso se asignan desde la planificación. Los turnos de reserva ofrecen recuperación o un cierre breve.
-
-| Semana y episodio | Escena y revelación | Qué aporta a la historia |
+| Siembra | Qué parece al principio | Cuándo cobra sentido |
 | --- | --- | --- |
-| **S01 · ingreso** | Vega recibe a la brigada. El informe inicial reúne dos observaciones y una conclusión. El estudiante decide qué registro pedir antes de firmar la credencial. | Se abre el archivo y queda anotada la primera pregunta. |
-| **S02 · rosa-energia** | El registro de Rosa ubica su cansancio al final de la jornada. Al cruzar los horarios de actividad y descanso, aparecen dos interpretaciones plausibles. | La brigada pide comparar momentos equivalentes. El razonamiento se recoge en C1. |
-| **S03 · mateo-turno** | Mateo aporta una cronología de turnos y reacciones. El dato adicional muestra que el tiempo de observación cambia entre registros. | Surge una variable de confusión. El equipo revisa también cómo interpretó el expediente de Rosa. |
-| **S04 · clinica-abierta** | Recepción abre un turno de repaso. Vega permite revisar un expediente ya visto. | Se recupera una observación o una ficha. |
-| **S05 · rosa-control** | Rosa vuelve y trae dos curvas simuladas. El equipo compara las fases y propone un mecanismo de regulación. | Se cierra el primer hallazgo con una evidencia que diferencia hipótesis. C2. |
-| **S06 · lia-aire** | Lía señala un cambio en su rutina al aire libre. Aparece una serie ambiental con medidas de días y horas distintos. | La brigada detecta que debe alinear el tiempo del registro y la exposición. C3. |
-| **S07 · martin-aguas** | Martín trae un informe de dos sectores. El equipo compara exposiciones, observa un modelo de escorrentía y formula una pregunta para contrastar. | Violeta recibe una pregunta ambiental investigable y el grupo documenta los límites del modelo. |
-| **S08 · comite-territorio** | El comité recibe los expedientes de Rosa, Mateo, Lía y Martín. Pide justificar qué comparación acepta y cuál requiere más datos. | Cierra el primer capítulo. La Prueba I usa otro expediente y los mismos criterios de razonamiento. |
-| **S09 · violeta-vigilancia** | Dos barrios parecen distintos por número de registros. Violeta revela el tamaño de la población y distingue personas de visitas. | Se reescribe la lectura del informe de guardia. C4 registra tasa, comparación y dato faltante. |
-| **S10 · camila-prevencion** | Camila recibe dos mensajes de prevención y pide una explicación. El equipo elige qué puede sostener con lo observado. | Se abre Escudo Roto con una primera decisión de comunicación. |
-| **S11 · valentina-raul** | Llegan informes simulados de Valentina y Don Raúl. Un resultado obliga a revisar la hipótesis que la brigada había defendido. | Se practica la lectura de evidencia que luego exige la guardia integrada. |
-| **S12 · pase-guardia** | La brigada recibe las fichas de los turnos anteriores y recupera una decisión clave. | Ventana para completar una evidencia o retomar la simulación. |
-| **S13 · paciente-x** | Escudo Roto vuelve a cruzar a Camila, Valentina y Don Raúl con Bruno y el Paciente X. La brigada tiene que registrar un cambio de interpretación. | Se reúne la bitácora evaluada y queda documentada la conclusión que cambia al leer un informe. |
-| **S14 · comite-barrial** | Violeta pide elegir una medida de prevención con los datos disponibles y señalar a quién podría dejar fuera. | El segundo capítulo entrega una propuesta comunitaria respaldada y el hallazgo sobre denominadores. |
-| **S15 · ines-proteina** | Inés recibe dos modelos que intentan conectar una diferencia de proteína con una observación. La brigada justifica cuál tiene mayor sustento. | Vega abre el Congreso y pide preparar una pregunta propia que conecte mecanismos y evidencia. |
-| **S16 · lucas-familia** | Un árbol familiar ficticio ofrece antecedentes parciales. Un miembro del equipo defiende una predicción y otro señala un dato faltante. | Cada equipo registra F1, su paciente ficticio, la pregunta y tres dimensiones. |
-| **S17 · amalia-ambientes** | Registros de dos ambientes muestran resultados distintos para antecedentes comparables. El equipo propone cómo controlar una variable. | La brigada incorpora el tercer hallazgo, la interacción entre antecedentes y contexto. |
-| **S18 · cierre-expedientes** | El archivo de invierno reúne las preguntas que cada equipo quiere retomar. | Sirve como reserva y deja una síntesis de retorno. |
-| **S19 · julia-tamizaje** | Julia lleva un resultado ficticio y pregunta qué significa en su situación. El equipo revisa el alcance del indicador y el contexto. | Abre la pregunta que seguirá en el capítulo de tecnología. |
-| **S20 · elegir-imagen** | Dos áreas proponen informes distintos para una misma pregunta. La brigada compara utilidad y alcance, y evalúa acceso. | Se registra C5. En F2 cada equipo reúne fuentes y presenta su explicación preliminar. |
-| **S21 · comite-tecnologias** | El comité compara tecnologías a partir de sus fichas y entrega un dato que incomoda la primera elección. | Se registra C6 y se completa el hallazgo sobre los límites de las herramientas. |
-| **S22 · junta-expedientes** | Otro equipo audita el borrador y señala qué evidencia podría debilitarlo. | F3 se revisa antes de la defensa. La Prueba II aplica genética y evaluación tecnológica a una situación nueva. |
-| **S23 · congreso** | Los equipos presentan su caso y responden qué cambió desde su primera hipótesis. Vega devuelve el informe de guardia ya revisado. | Cierre principal. El archivo muestra los cuatro hallazgos y cada equipo defiende su conclusión o la pregunta prioritaria que queda abierta. |
-| **S24 · archivo-lumina** | La brigada puede volver al comité, recuperar una defensa o dejar una reflexión. | Segunda oportunidad de entrega y acceso al epílogo de S23. |
+| S01 · «Página 2 de 3» y un borde que dice **Alcance** | Un formato incompleto de la presentación. | S11 devuelve la nota técnica completa. S17 muestra qué versión autorizó Vega. |
+| S02 · Rosa dice que figura dos veces | Un seguimiento dentro de un caso de metabolismo. | S09 distingue atenciones de personas registradas. |
+| S03 · Dos observaciones en momentos distintos | Un detalle del turno de Mateo. | S06 y S09 exigen fijar la ventana antes de comparar. |
+| S06 y S07 · Horarios y formas diferentes de acceder al seguimiento | Particularidades de Lía y Martín. | S14 muestra las consecuencias de asignar recursos según el volumen registrado. |
+| S08 · La lámina aprobada dice «datos preparados por Violeta» | La analista parece responsable de todo el documento. | S11 separa autoría de la tabla y autorización de circulación. S17 revela la segunda firma. |
+| S10 · Se acuerda un margen de uso para el borrador | Una formalidad entre personas que confían. | S13 el comité presenta una nota de trabajo como si expresara una posición acordada. |
+| S15 · Dos modelos sirven para explicar parte del mismo caso | La brigada necesita buscar un contraste. | S22 exige que cada equipo muestre qué dato podría cambiar su explicación. |
+| S19 · Julia pide una frase que pueda usar al salir | Una pregunta sobre tamizaje. | S23 pide explicar la conclusión y su límite en lenguaje comprensible. |
 
-## Decisiones que vale la pena representar
+Los cuatro hallazgos del cuaderno siguen el trabajo del curso. **Tiempo y comparación** en S05, **denominador** en S09, **contexto** en S17 y **límites de la herramienta** en S21. Los turnos de reserva practican o recapitulan. Cada revelación central se presenta en una semana troncal.
 
-| Momento | Opción y consecuencia en la escena | Evidencia equivalente |
+## Decisiones con consecuencias
+
+Las elecciones del caso cambian el dato que se abre primero, la retroalimentación o la hipótesis que vuelve a verse. Hay además cuatro decisiones que modifican escenas de la temporada.
+
+| Momento | Elección | Consecuencia que se ve en pantalla |
 | --- | --- | --- |
-| **Rosa S02** | Pedir primero actividad y descanso abre esa comparación. Pedir primero alimentación abre la otra. Antes del cierre se habilitan ambas pestañas. | Hipótesis inicial, dato relevante y siguiente comparación propuesta. |
-| **Violeta S09** | Presentar primero el recuento abre la pregunta «¿cuántas personas podíamos observar?». Presentar primero la tasa abre «¿qué personas quedaron fuera de este registro?». | Comparación justificada y límite del registro. |
-| **Amalia S17** | Enfatizar ambiente abre el contraste entre contextos. Enfatizar antecedentes familiares activa la pregunta por variables confundentes. | Modelo revisado con dato, mecanismo y límite. |
-| **Congreso S23** | El equipo declara una conclusión respaldada o entrega una pregunta prioritaria con un diseño de contraste. El comité comenta la coherencia de la decisión. | La misma pauta evalúa mecanismo, evidencia, alternativa y comunicación. |
+| **S10 · Uso del borrador** | **Interno** o **resumen autorizado**. | S13 muestra qué se había acordado. Con la segunda opción aparece la comparación entre el resumen validado y la nota que circuló. |
+| **S14 · Respuesta a Violeta** | **Conversación conjunta** o **declaraciones por separado**. | En S20 Violeta participa en la reunión o envía su aclaración firmada. El comité recibe las dos conclusiones con sus autorías en ambos recorridos. |
+| **S19 · Respuesta a Vega** | **Declaración conjunta** o **audiencia separada**. | S22 ensaya quién habla primero. En S23 Vega reconoce su responsabilidad en la sala o su declaración abre el acta. La brigada conserva su propia voz. |
+| **S23 · Cómo cerrar el informe** | **Rectificación**, **disenso registrado** o **revisión independiente**. | Cambian la medida interina, el texto del acta y el mensaje que llega al cuaderno. |
 
-Los errores orientan la revisión. Una pista adicional ofrece un dato concreto que el estudiante puede comparar y vuelve a abrir la decisión con su hipótesis inicial a la vista. Escudo Roto se usa como simulador de tensión y su bitácora puede completarse con las fichas de aula.
+Cuando un turno se recupera más tarde, el expediente muestra la escena troncal con el resumen de lo ocurrido. Una elección anterior sin registro usa diálogo neutral y ofrece acción en la escena actual. El cuaderno guarda el acuerdo y la consecuencia, junto con la evidencia académica correspondiente. Cada ruta presenta la tabla original, la nota de alcance y la firma de la autorización.
 
-## Cinco secuencias de transición
+### Tres cierres
 
-| Momento | Tres viñetas y línea de diálogo | Recurso principal |
-| --- | --- | --- |
-| **S01 · Ingreso** | Puerta de recepción, informe en manos de Vega, credencial en pantalla. «Tu primera hipótesis es un punto de partida. Vamos a ver qué dato la puede cambiar». | Recepción, Vega, tarjeta del informe. |
-| **S09 · Cambio de escala** | Fichas de Lía y Martín, dos barrios en la mesa, tabla de vigilancia de Violeta. «Antes de comparar estos números, veamos a quién representan». | Territorio y vigilancia, Violeta, gráfico accesible. |
-| **S15 · Abrir el Congreso** | Archivo de guardia, modelo de proteína, invitación del comité. «Ahora les toca construir un expediente que otra brigada pueda revisar». | Laboratorio, Vega, tarjeta de convocatoria. |
-| **S20 · Evaluar tecnología** | Consulta de Julia, dos informes, pregunta pendiente. «¿Qué información aporta cada opción a la pregunta que tenemos?». | Sala de tecnología, Julia, fichas de comparación. |
-| **S23 · Cierre** | Brigada en el auditorio, informe inicial junto a la revisión, archivo actualizado. «Se nota el trabajo en lo que pudieron explicar y en lo que decidieron seguir investigando». | Auditorio, Vega, cuatro tarjetas del archivo. |
+| Cierre | Decisión del comité y última imagen |
+| --- | --- |
+| **Rectificación** | Se adjunta la corrección al Informe 07 y se asigna una tarde piloto a cada sector durante el siguiente período de observación. El archivo muestra la lámina original junto a su corrección. |
+| **Disenso registrado** | Las dos tardes continúan durante un período provisional. El acta distingue la propuesta del comité y la posición de la brigada sobre qué debe verificarse antes de concentrarlas. El cuaderno conserva ambas firmas en renglones distintos. |
+| **Revisión independiente** | Se mantiene una tarde abierta a ambos sectores y se reserva la segunda mientras Archivo coordina el contraste de registros. La brigada deja al siguiente equipo una pregunta verificable, un dato que falta y un criterio de comparación. |
 
-Cada secuencia dura hasta 45 segundos y se entrega como tres imágenes o capas con texto HTML. Tiene transcripción, botón **Saltar** y resumen accesible desde el cuaderno. Las expresiones de pacientes, diálogos y registros se escriben como ficción del curso.
+La verdad del expediente es común. Lo que el jugador elige es quién lo acompaña, cómo se atribuye la responsabilidad y qué acción interina puede defender. Las fichas, pruebas, bitácora de Escudo Roto y Congreso se evalúan con sus pautas. Las escenas de relación quedan en el recorrido narrativo.
+
+## Ritmo de novela RPG en aula
+
+| Momento | Uso en la semana |
+| --- | --- |
+| **Apertura** | Una escena de hasta dos minutos plantea una situación concreta y deja una pregunta. Después se trabaja el contenido que hará falta en el caso. |
+| **Durante el caso** | Una llegada, objeción, llamada de Archivo o cambio de versión interrumpe la primera interpretación. El jugador toma una decisión después de consultar evidencia. |
+| **Cierre** | Se completa la ficha o bitácora y aparece una imagen, mensaje o frase que cobra sentido esa misma semana o abre la siguiente. |
+| **Recapitulación** | El cuaderno ofrece tres datos y un conflicto pendiente. Una ausencia puede recuperarse en clase con esa síntesis. |
+
+Las cinco secuencias de transición se usan en S01, S09, S15, S20 y S23. Se montan con escenarios, retratos, documentos y diálogo de los guiones. El resto funciona con planos quietos, mensajes de Archivo y cambios de expresión o foco en la interfaz. En S13 el giro aparece al regreso de Escudo Roto al cuaderno. S23 contiene el final completo y S24 lo deja disponible para recuperar o comentar. [Plan de producción](produccion.md)
 

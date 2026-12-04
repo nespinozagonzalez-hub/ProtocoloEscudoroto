@@ -91,9 +91,9 @@ En un sitio público, la publicación por curso organiza qué se muestra en la i
 | --- | --- |
 | Identidad | Código de episodio, capítulo, área, título y OA. La agenda asocia el expediente a una semana. |
 | Teoría | Propósito de aprendizaje, modelo o ejemplo resuelto y referencia de consulta. |
-| Contexto | Quién es el personaje, qué observa y qué decisión necesita tomar la brigada. |
+| Contexto | Escena de apertura, qué observa el personaje, qué ocurre en medio del caso y qué deja planteado el cierre. |
 | Hipótesis y evidencias | Dos explicaciones plausibles cuando corresponda, datos iniciales, nueva evidencia, preguntas de contraste y un límite. |
-| Retroalimentación | Comentario por alternativa, explicación biológica y síntesis accesible después del caso. |
+| Retroalimentación | Comentario por alternativa, explicación biológica y síntesis accesible después del caso. Las decisiones de temporada incluyen la escena posterior que cambia y el diálogo para quien no tenga una elección guardada. |
 | Evaluación | Evidencia observable, rúbrica o criterios, modalidad individual o grupal y fecha en la ruta semanal. |
 | Presentación | Recursos usados, textos alternativos y vista imprimible. |
 | Modalidades | Tiempo completo y formato breve con una pregunta, dato central y evidencia equivalente. |
@@ -109,6 +109,7 @@ Las actividades se reutilizan por tipo. El contenido de cada episodio aporta sus
 | **Guardado y retorno** | Recargar durante el caso conserva el último punto registrado. Se exporta un respaldo y se restaura en otro perfil de prueba. |
 | **Datos científicos** | Un docente revisa coherencia, unidades, escalas, hipótesis plausibles y correspondencia entre dato, mecanismo y pauta. |
 | **Control por curso** | IV A e IV B pueden tener episodios distintos. Mover una semana conserva las evidencias e informa qué actividad queda activa. |
+| **Continuidad de la historia** | S13 distingue los dos acuerdos de S10 y el retorno sin decisión registrada. En S20 y S22 se prueban las dos posturas previas. Los tres cierres de S23 muestran su acta y una escena final. S24 permite recuperar el epílogo. |
 | **Accesibilidad** | Navegación completa con teclado y con toque, foco visible, texto ampliable, controles con nombre y transcripciones en secuencias. |
 | **Rendimiento** | Cargar sólo los recursos del inicio y del episodio abierto. Meta de hasta 1,5 MB en recursos iniciales, a revisar en tablets del colegio. |
 | **Versión breve y aula** | Resolver un caso con un bloque y con ficha impresa. La pauta permite evaluar la misma evidencia de salida. |
